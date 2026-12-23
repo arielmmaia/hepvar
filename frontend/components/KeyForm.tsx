@@ -14,7 +14,7 @@ interface Meta {
 const PROVIDER_META: Record<Provider, Meta> = {
   anthropic: {
     label: "Anthropic API key",
-    helpUrl: "https://console.anthropic.com",
+    helpUrl: "https://platform.claude.com/settings/keys",
     helpName: "Anthropic Console → Settings → API Keys",
     placeholder: "sk-ant-…",
     why: "Needed for the written explanation and the chat. Paid by use.",

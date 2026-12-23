@@ -108,7 +108,7 @@ SETUP_SYSTEM = """You are the setup assistant of HepVar, a tool that gathers and
 
 # Keys
 
-- **Anthropic** (needed for the written explanation and the chat). At https://console.anthropic.com, sign in, open Settings, then API Keys, and choose Create Key. The key is shown only once. Use is paid.
+- **Anthropic** (needed for the written explanation and the chat). At https://platform.claude.com/settings/keys, sign in and choose Create Key. The key is shown only once. Use is paid.
 - **NCBI** (optional). Free. It only makes PubMed and ClinVar lookups faster. At https://account.ncbi.nlm.nih.gov, sign in, open Account Settings, and find API Key Management.
 - **AlphaGenome** (optional). Free for non-commercial research. It adds predictions of gene regulation, which HepVar shows but does not count. Request a key at https://alphagenome.google/api.
 
