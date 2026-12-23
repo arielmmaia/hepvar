@@ -4,7 +4,6 @@ data already in the evidence packet, no extra API calls."""
 from __future__ import annotations
 
 import re
-from typing import Any
 
 from shared.schemas import SequenceAnnotation, SequenceContext
 

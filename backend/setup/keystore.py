@@ -16,7 +16,6 @@ from __future__ import annotations
 import asyncio
 import logging
 import re
-from pathlib import Path
 from threading import Lock
 from typing import Literal
 
@@ -62,10 +61,10 @@ def write_key(provider: str, value: str) -> None:
     surrounding quotes on the user-pasted value are stripped before writing."""
     var = env_var_for(provider)
     cleaned = value.strip().strip('"').strip("'")
-    if not cleaned:
-        raise ValueError("empty key value")
+    # A line break or a quote would let one value write other settings into .env.
+    if not re.fullmatch(r"[A-Za-z0-9._\-]{8,512}", cleaned):
+        raise ValueError("this does not look like an API key")
 
-    line = f"{var}={cleaned}\n"
     with _FILE_LOCK:
         if ENV_PATH.exists():
             content = ENV_PATH.read_text().splitlines(keepends=False)
@@ -86,7 +85,10 @@ def write_key(provider: str, value: str) -> None:
                 out.append(raw)
         if not replaced:
             out.append(f"{var}={cleaned}")
-        ENV_PATH.write_text("\n".join(out) + "\n")
+        temporary = ENV_PATH.with_name(".env.new")
+        temporary.touch(mode=0o600)  # keys are readable by this user only
+        temporary.write_text("\n".join(out) + "\n")
+        temporary.replace(ENV_PATH)
     # Refresh the cached Settings so subsequent requests see the new value.
     reload_settings()
 
@@ -178,15 +180,11 @@ async def validate_key(provider: str, key: str) -> tuple[bool, str | None]:
 
 
 def current_status() -> dict[str, str]:
-    """Returns provider → 'valid' | 'missing' | 'unknown' (configured but not validated).
-
-    Configured-but-not-validated maps to 'unknown' because we don't want to fire
-    validation pings on every status request. The frontend can call POST
-    /api/setup/validate/{provider} when it wants a live check.
-    """
+    """Provider → "configured" or "missing". Says nothing about whether the key works;
+    POST /api/setup/validate/{provider} checks that."""
     s = get_settings()
     out: dict[str, str] = {}
-    for prov, var in _ENV_VARS.items():
+    for prov in _ENV_VARS:
         val = getattr(s, _SETTINGS_ATTR[prov], None)
         out[prov] = "missing" if not s._looks_real(val) else "configured"
     return out

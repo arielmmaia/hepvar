@@ -107,7 +107,11 @@ def _hit(*, title: str, abstract: str | None, names: list[str], **fields) -> Lit
 
 
 def _strip_tags(text: str | None) -> str | None:
-    return html.unescape(re.sub(r"<[^>]+>", " ", text)).strip() if text else None
+    """Plain text. PubMed sends markup escaped (&lt;i&gt;), Europe PMC sends it as is."""
+    if not text:
+        return None
+    text = re.sub(r"</?(?:i|b|em|strong|u|sub|sup)>", "", html.unescape(text), flags=re.I)
+    return re.sub(r"\s+", " ", re.sub(r"</?[a-z][^<>]*>", " ", text, flags=re.I)).strip()
 
 
 def _year(value) -> int | None:
@@ -159,7 +163,7 @@ async def search_pubmed(queries: list[str], names: list[str]) -> list[Literature
     docs = (await ncbi_get("esummary.fcgi", {"db": "pubmed", "id": ",".join(keep)})).get("result") or {}
     return [
         _hit(
-            title=docs[i].get("title") or "", abstract=None, names=names, pmid=i,
+            title=_strip_tags(docs[i].get("title")) or "", abstract=None, names=names, pmid=i,
             doi=next((a["value"] for a in docs[i].get("articleids") or [] if a.get("idtype") == "doi"), None),
             journal=docs[i].get("fulljournalname") or docs[i].get("source"),
             year=_year(docs[i].get("pubdate")), language=_language((docs[i].get("lang") or ["eng"])[0]),
@@ -204,25 +208,31 @@ def deduplicate(hits: list[LiteratureHit]) -> list[LiteratureHit]:
     return list(seen.values())
 
 
-async def search_literature(v: VariantInput, ann: VEPAnnotation | None) -> list[LiteratureHit]:
+class Hits(list):
+    """Search results; `incomplete` names an index that did not answer."""
+    incomplete: str | None = None
+
+
+async def search_literature(v: VariantInput, ann: VEPAnnotation | None) -> Hits:
     gene, queries, names = (ann.gene_symbol if ann else None), build_queries(ann), variant_names(ann)
     if not gene:
-        return []
+        return Hits()
 
     async def fetcher() -> dict:
         epmc, pubmed = await asyncio.gather(
             search_europepmc(gene, queries, names), search_pubmed(queries, names), return_exceptions=True)
-        for name, r in (("Europe PMC", epmc), ("PubMed", pubmed)):
-            if isinstance(r, Exception):
-                log.warning("%s search failed: %s", name, r)
+        missing = [name for name, r in (("Europe PMC", epmc), ("PubMed", pubmed)) if isinstance(r, Exception)]
         if isinstance(epmc, Exception) and isinstance(pubmed, Exception):
             raise epmc
         hits = [h for r in (epmc, pubmed) if not isinstance(r, Exception) for h in r]
         ranked = rank(deduplicate(hits), gene, _disease_terms(gene))
-        return {"hits": [h.model_dump() for h in ranked]}
+        found = {"hits": [h.model_dump() for h in ranked]}
+        return {**found, "error": f"{missing[0]} did not answer"} if missing else found
 
     raw = await cached_fetch(
         variant_key_str=variant_key(v.chrom, v.pos, v.ref, v.alt, v.assembly),
         source="literature", fetcher=fetcher,
     )
-    return [LiteratureHit(**h) for h in raw.get("hits") or []]
+    hits = Hits(LiteratureHit(**h) for h in raw.get("hits") or [])
+    hits.incomplete = raw.get("error")
+    return hits

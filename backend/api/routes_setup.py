@@ -8,7 +8,6 @@ from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
 from backend.setup.keystore import (
-    Provider,
     current_status,
     validate_key,
     write_key,
@@ -28,7 +27,7 @@ class StatusResponse(BaseModel):
     anthropic: str  # "missing" | "configured"
     ncbi: str
     alphagenome: str
-    all_ready: bool
+    ready: bool  # the written explanation can run; the other two keys are optional
 
 
 class SaveResponse(BaseModel):
@@ -45,7 +44,7 @@ async def setup_status() -> StatusResponse:
         anthropic=s.get("anthropic", "missing"),
         ncbi=s.get("ncbi", "missing"),
         alphagenome=s.get("alphagenome", "missing"),
-        all_ready=all(v == "configured" for v in s.values()),
+        ready=s.get("anthropic") == "configured",
     )
 
 

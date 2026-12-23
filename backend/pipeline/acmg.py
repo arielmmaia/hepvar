@@ -320,16 +320,19 @@ def _compare_with_clinvar(cv: ClinVarRecord | None, label: str) -> tuple[str, st
     return "disagrees", record + " It comes from a single laboratory; check its reasoning on the ClinVar page."
 
 
-def _confidence(ev: EvidencePacket, points: int, label: str, s: _Score) -> tuple[str, str]:
+def _confidence(ev: EvidencePacket, points: int, label: str, by_frequency: bool, agreement: str) -> tuple[str, str]:
     """How firmly the label stands. This is not the probability that the variant is pathogenic."""
     failed = [x.name for x in ev.sources if x.status == "error" and x.name in ("gnomad", "clinvar", "structure", "uniprot")]
     if failed:
         return "Low", f"Could not be reached: {', '.join(failed)}."
-    if s.has("BA1"):
+    if agreement == "disagrees" and (ev.clinvar.star_rating or 0) >= 2:
+        return "Low", "A well-reviewed ClinVar classification differs from it."
+    if by_frequency:
         return "High", "The frequency alone settles it."
-    if label_for(points + 1) != label or label_for(points - 1) != label:
-        return "Medium", "One point more or less would change the category."
-    return "High", "It would take at least two points to change the category."
+    near = label_for(points + 1) != label or label_for(points - 1) != label
+    if label == "VUS":
+        return "Low", "One point could change it." if near else "Public evidence alone does not settle it."
+    return ("Medium", "One point could change it.") if near else ("High", "It would take at least two points to change it.")
 
 
 def _to_next(points: int, label: str) -> str | None:
@@ -358,7 +361,7 @@ def classify(ev: EvidencePacket) -> ACMGResult:
     points = s.points
     label = "Benign" if s.has("BA1") else label_for(points)
     agreement, message = _compare_with_clinvar(ev.clinvar, label)
-    confidence, reason = _confidence(ev, points, label, s)
+    confidence, reason = _confidence(ev, points, label, s.has("BA1"), agreement)
     if panel is None:
         s.notes.append(f"{ann.gene_symbol or 'This gene'} is not in HepVar's liver panel, so its inheritance and "
                        "disease mechanism were not taken into account.")

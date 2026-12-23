@@ -175,6 +175,7 @@ def test_clinvar_is_compared_not_counted():
     r = classify(packet(clinvar=clinvar("Pathogenic")))
     assert r.score == 0 and r.clinvar_agreement == "disagrees"
     assert "rely on ClinVar" in r.clinvar_message
+    assert r.confidence == "Low"
 
 
 @pytest.mark.parametrize("record, expected", [
@@ -213,4 +214,4 @@ def test_missing_patient_evidence_is_named():
 def test_one_point_short_is_said():
     site = {"functional_site": "A-loop", "functional_site_source": "Kim 2006"}
     r = classify(packet(am=0.9645, gnomad=ABSENT, structure=site))
-    assert (r.score, r.label, r.points_to_next, r.confidence) == (5, "VUS", "1 point short of Likely Pathogenic", "Medium")
+    assert (r.score, r.label, r.points_to_next, r.confidence) == (5, "VUS", "1 point short of Likely Pathogenic", "Low")

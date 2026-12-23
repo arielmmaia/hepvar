@@ -17,9 +17,10 @@ from backend.pipeline.liver_context import fetch_liver_context
 from backend.pipeline.sequence_context import build_sequence_context
 from backend.pipeline.structure import analyse_structure
 from backend.pipeline.variant import VariantError
-from backend.reasoning.synthesizer import stream_synthesis
+from backend.reasoning.claude import ClaudeError
+from backend.reasoning.synthesizer import parse_sections, stream_synthesis
 from shared.schemas import (
-    EvidencePacket, Report, SourceResult, SynthesisSection, VariantInput, VEPAnnotation,
+    EvidencePacket, Report, SourceResult, VariantInput, VEPAnnotation,
 )
 
 
@@ -72,10 +73,12 @@ class _Run:
                 raise
             return None
         elapsed = int((time.time() - started) * 1000)
-        status = "ok" if _has_content(data) else "missing"
+        incomplete = getattr(data, "incomplete", None)
+        status = "partial" if incomplete else "ok" if _has_content(data) else "missing"
         self.sources.append(SourceResult(
-            name=name, status=status, confidence="high" if status == "ok" else "missing", elapsed_ms=elapsed))
-        await self.emit({"type": "step", "name": name, "status": status,
+            name=name, status=status, confidence="high" if status == "ok" else status, error=incomplete,
+            elapsed_ms=elapsed))
+        await self.emit({"type": "step", "name": name, "status": status, "error": incomplete,
                          "data": _summarise_for_event(data), "elapsed_ms": elapsed})
         return data
 
@@ -149,71 +152,34 @@ async def gather_evidence(entered: VariantInput, emit: Emitter) -> EvidencePacke
 
 async def run_pipeline(variant: VariantInput, emit: Emitter) -> Report:
     """Run everything. Raises VariantError or PipelineError when no report can be made."""
-    await emit({"type": "step", "name": "pipeline", "status": "running",
-                "data": {"message": "HepVar pipeline started for "
-                          f"{variant.chrom}:{variant.pos} {variant.ref}>{variant.alt} ({variant.assembly})"}})
+    await emit({"type": "step", "name": "pipeline", "status": "running", "data": variant.model_dump()})
     ev = await gather_evidence(variant, emit)
 
-    synthesis = SynthesisSection()
-    raw_md_parts: list[str] = []
-    thinking_parts: list[str] = []
+    written: list[str] = []
+    thinking: list[str] = []
+    synthesis_error = None
+    await emit({"type": "step", "name": "synthesis", "status": "running"})
     try:
-        await emit({"type": "step", "name": "synthesis", "status": "running"})
-        async for chunk in stream_synthesis(ev):
-            text = chunk.get("text") or ""
-            if chunk["kind"] == "thinking_delta":
-                thinking_parts.append(text)
-                await emit({"type": "thinking_delta", "text": text})
-            elif chunk["kind"] == "reasoning_delta":
-                raw_md_parts.append(text)
-                await emit({"type": "reasoning_delta", "text": text})
-        synthesis = _parse_sections("".join(raw_md_parts))
+        async for kind, text in stream_synthesis(ev):
+            (thinking if kind == "thinking" else written).append(text)
+            await emit({"type": "thinking_delta" if kind == "thinking" else "reasoning_delta", "text": text})
         await emit({"type": "step", "name": "synthesis", "status": "ok"})
-    except Exception as exc:
-        log.warning("synthesis failed: %s", exc)
-        await emit({"type": "step", "name": "synthesis", "status": "error", "error": str(exc)})
+    except ClaudeError as exc:
+        # The evidence and the classification stand on their own, so the report goes ahead.
+        synthesis_error = str(exc)
+    except Exception:
+        log.exception("synthesis failed")
+        synthesis_error = "The explanation could not be written. The details are in the server log."
+    if synthesis_error:
+        await emit({"type": "step", "name": "synthesis", "status": "error", "error": synthesis_error})
 
+    markdown = "".join(written)
     return Report(
         job_id="",  # filled in by the route
         variant=variant,
         evidence=ev,
-        synthesis=synthesis,
-        raw_synthesis_markdown="".join(raw_md_parts) or None,
-        thinking_log="".join(thinking_parts) or None,
+        synthesis=parse_sections(markdown),
+        synthesis_error=synthesis_error,
+        raw_synthesis_markdown=markdown or None,
+        thinking_log="".join(thinking) or None,
     )
-
-
-def _parse_sections(md: str) -> SynthesisSection:
-    """Coarse heading-based parse (fallback when the model emits prose without delimiters)."""
-    headings = [
-        ("verdict", ["VERDICT"]),
-        ("evidence_synthesis", ["EVIDENCE SYNTHESIS", "SYNTHESIS"]),
-        ("conflict_resolution", ["CONFLICT RESOLUTION", "CONFLICTS"]),
-        ("evidence_gaps", ["EVIDENCE GAPS", "META-COGNITION", "GAPS"]),
-        ("clinical_recommendation", ["CLINICAL RECOMMENDATION", "RECOMMENDATION", "NEXT STEPS"]),
-    ]
-    out = SynthesisSection()
-    lines = md.splitlines()
-    current = None
-    buf: dict[str, list[str]] = {k: [] for k, _ in headings}
-
-    def detect(line: str) -> str | None:
-        u = line.strip().lstrip("#*- ").upper().rstrip(":")
-        for key, keys in headings:
-            for k in keys:
-                if u.startswith(k):
-                    return key
-        return None
-
-    for line in lines:
-        h = detect(line)
-        if h:
-            current = h
-            continue
-        if current:
-            buf[current].append(line)
-    for k, _ in headings:
-        text = "\n".join(buf[k]).strip()
-        if text:
-            setattr(out, k, text)
-    return out

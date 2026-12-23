@@ -373,15 +373,7 @@ class Report(BaseModel):
     variant: VariantInput
     evidence: EvidencePacket
     synthesis: SynthesisSection | None = None
+    synthesis_error: str | None = None  # why the written explanation is missing or incomplete
     raw_synthesis_markdown: str | None = None
     thinking_log: str | None = None
     generated_at: datetime = Field(default_factory=utcnow)
-
-
-class StepEvent(BaseModel):
-    type: Literal["step", "reasoning_delta", "thinking_delta", "synthesis_section", "done", "error"]
-    name: str | None = None
-    status: EvidenceStatus | None = None
-    data: dict[str, Any] | None = None
-    text: str | None = None
-    section: str | None = None
