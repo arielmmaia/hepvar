@@ -9,6 +9,12 @@ const LANG_LABEL: Record<string, { flag: string; name: string; tone: string }> =
   fr: { flag: "🇫🇷", name: "French", tone: "bg-oxblood/10 text-oxblood" },
 };
 
+const languageName = new Intl.DisplayNames(["en"], { type: "language", fallback: "none" });
+
+function nameOf(code: string) {
+  try { return languageName.of(code) ?? "Other language"; } catch { return "Other language"; }
+}
+
 export function LiteratureList({ hits }: { hits: LiteratureHit[] }) {
   if (!hits || hits.length === 0) {
     return <p className="text-muted text-sm italic serif-italic">No literature hits across PubMed and Europe PMC.</p>;
@@ -20,7 +26,7 @@ export function LiteratureList({ hits }: { hits: LiteratureHit[] }) {
     </p>
     <ul className="divide-y hairline">
       {hits.slice(0, 12).map((h) => {
-        const lang = LANG_LABEL[h.language] ?? { flag: "", name: h.language, tone: LANG_LABEL.en.tone };
+        const lang = LANG_LABEL[h.language] ?? { flag: "", name: nameOf(h.language), tone: LANG_LABEL.en.tone };
         const url = h.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${h.pmid}/` : h.doi ? `https://doi.org/${h.doi}` : "#";
         return (
           <li key={(h.pmid ?? h.doi ?? h.title) + h.title} className="py-3">

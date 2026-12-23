@@ -123,6 +123,26 @@ class TranscriptConsequence(BaseModel):
     aa_alt: str | None = None  # 1-letter
 
 
+class TranscriptStructure(BaseModel):
+    """Exon lengths in reading order. Decides whether a shortened transcript survives."""
+    exon_lengths: list[int]
+    cds_start: int   # bases of the transcript before the start codon
+    cds_length: int  # including the stop codon
+
+    @property
+    def last_junction(self) -> int:
+        return sum(self.exon_lengths[:-1])
+
+    @property
+    def protein_length(self) -> int:
+        return self.cds_length // 3 - 1
+
+    def coding_bases(self, exon: int) -> tuple[int, int]:
+        """First and last coding base of an exon (counted from 1), as positions in the coding sequence."""
+        start = sum(self.exon_lengths[:exon - 1]) - self.cds_start
+        return max(1, start + 1), min(self.cds_length, start + self.exon_lengths[exon - 1])
+
+
 class VEPAnnotation(BaseModel):
     gene_symbol: str | None = None
     transcript_id: str | None = None
@@ -140,6 +160,7 @@ class VEPAnnotation(BaseModel):
     spliceai: SpliceAIScores | None = None
     exon: str | None = None    # "25/28"
     intron: str | None = None
+    structure: TranscriptStructure | None = None  # only for variants that may destroy the transcript
     aa_change: dict[str, Any] | None = None  # {ref, alt, position, ref1letter, alt1letter}
     aa_substitution: AASubstitution | None = None
     transcripts: list[TranscriptConsequence] = Field(default_factory=list)
@@ -177,6 +198,8 @@ class PopulationCount(BaseModel):
 class GnomadFreq(BaseModel):
     """Exome and genome counts are added together, not compared."""
     found: bool = False
+    # Only looked up when the variant was not found: the share of people with at least 20 reads here.
+    covered: float | None = None
     ac: int | None = None
     an: int | None = None
     af_global: float | None = None

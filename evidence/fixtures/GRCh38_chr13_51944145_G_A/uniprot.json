@@ -11,9 +11,9 @@
   "uniProtkbId": "ATP7B_HUMAN",
   "entryAudit": {
     "firstPublicDate": "1994-06-01",
-    "lastAnnotationUpdateDate": "2026-01-28",
+    "lastAnnotationUpdateDate": "2026-11-04",
     "lastSequenceUpdateDate": "2009-06-16",
-    "entryVersion": 250,
+    "entryVersion": 253,
     "sequenceVersion": 4
   },
   "annotationScore": 5.0,
@@ -1529,6 +1529,27 @@
         }
       },
       "description": "Disordered",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "SAM",
+          "id": "MobiDB-lite"
+        }
+      ]
+    },
+    {
+      "type": "Compositional bias",
+      "location": {
+        "start": {
+          "value": 230,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 249,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Polar residues",
       "evidences": [
         {
           "evidenceCode": "ECO:0000256",
@@ -15393,7 +15414,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 428,
+          "value": 426,
           "modifier": "EXACT"
         }
       },
@@ -16254,7 +16275,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 857,
+          "value": 858,
           "modifier": "EXACT"
         }
       },
@@ -16943,7 +16964,7 @@
       "type": "Beta strand",
       "location": {
         "start": {
-          "value": 1178,
+          "value": 1177,
           "modifier": "EXACT"
         },
         "end": {
@@ -19867,6 +19888,10 @@
           {
             "database": "PubMed",
             "id": "10051024"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1136/jmg.36.2.174"
           }
         ],
         "title": "The His1069Gln mutation in the ATP7B gene in Russian patients with Wilson disease.",
@@ -19906,6 +19931,10 @@
           {
             "database": "PubMed",
             "id": "10544227"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1136/jmg.36.11.833"
           }
         ],
         "title": "Mutation analysis in patients of Mediterranean descent with Wilson disease: identification of 19 novel mutations.",
@@ -20581,7 +20610,7 @@
           },
           {
             "database": "DOI",
-            "id": "10.1046/j.1529-8817.2005.00171.x"
+            "id": "10.1046/j.1469-1809.2005.00171.x"
           }
         ],
         "title": "Wilson disease: high prevalence in a mountainous area of Crete.",
@@ -21690,7 +21719,7 @@
       "properties": [
         {
           "key": "NucleotideSequenceId",
-          "value": "NM_001330578.1"
+          "value": "NM_001330578.2"
         }
       ]
     },
@@ -21700,7 +21729,7 @@
       "properties": [
         {
           "key": "NucleotideSequenceId",
-          "value": "NM_001330579.1"
+          "value": "NM_001330579.2"
         }
       ]
     },
@@ -21780,7 +21809,7 @@
         },
         {
           "key": "Chains",
-          "value": "A=486-633"
+          "value": "A=485-633"
         }
       ]
     },
@@ -21983,136 +22012,6 @@
       ]
     },
     {
-      "database": "PDBsum",
-      "id": "2ARF",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "2EW9",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "2KOY",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "2LQB",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "2N7Y",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "2ROP",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "6A71",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "6A72",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7XUK",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7XUM",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7XUN",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7XUO",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8IOY",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
       "database": "AlphaFoldDB",
       "id": "P35670",
       "properties": [
@@ -22183,6 +22082,16 @@
       ]
     },
     {
+      "database": "MDposit",
+      "id": "P35670",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
       "database": "SMR",
       "id": "P35670",
       "properties": [
@@ -22198,7 +22107,7 @@
       "properties": [
         {
           "key": "Interactions",
-          "value": "69"
+          "value": "70"
         }
       ]
     },
@@ -22219,6 +22128,16 @@
         {
           "key": "Interactions",
           "value": "34"
+        }
+      ]
+    },
+    {
+      "database": "NDEx",
+      "id": "IQUERY-CP-ATP7B",
+      "properties": [
+        {
+          "key": "Evidences",
+          "value": "2 NDEx IQuery Curated Pathways"
         }
       ]
     },
@@ -22462,7 +22381,7 @@
       "properties": [
         {
           "key": "antibodies",
-          "value": "528 antibodies from 38 providers"
+          "value": "590 antibodies from 41 providers"
         }
       ]
     },
@@ -22520,6 +22439,36 @@
         }
       ],
       "isoformId": "P35670-2"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000873567.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000543626.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000123191.19"
+        }
+      ],
+      "isoformId": "P35670-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000911501.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000581560.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000123191.19"
+        }
+      ],
+      "isoformId": "P35670-1"
     },
     {
       "database": "GeneID",
@@ -22656,7 +22605,7 @@
       "properties": [
         {
           "key": "ExpressionPatterns",
-          "value": "Low tissue specificity"
+          "value": "Tissue enhanced (intestine)"
         }
       ]
     },
@@ -22762,7 +22711,7 @@
     },
     {
       "database": "OMA",
-      "id": "PNSWISG",
+      "id": "ACDRQPG",
       "properties": [
         {
           "key": "Fingerprint",
@@ -22982,6 +22931,27 @@
     },
     {
       "database": "GO",
+      "id": "GO:0005737",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:cytoplasm"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "EXP:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "9307043"
+        }
+      ]
+    },
+    {
+      "database": "GO",
       "id": "GO:0005794",
       "properties": [
         {
@@ -23004,7 +22974,14 @@
         },
         {
           "key": "GoEvidenceType",
-          "value": "TAS:Reactome"
+          "value": "EXP:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "9307043"
         }
       ]
     },
@@ -23060,14 +23037,14 @@
         },
         {
           "key": "GoEvidenceType",
-          "value": "HTP:FlyBase"
+          "value": "EXP:UniProtKB"
         }
       ],
       "evidences": [
         {
-          "evidenceCode": "ECO:0006056",
+          "evidenceCode": "ECO:0000269",
           "source": "PubMed",
-          "id": "34800366"
+          "id": "9600907"
         }
       ]
     },
@@ -23185,11 +23162,11 @@
     },
     {
       "database": "GO",
-      "id": "GO:0043682",
+      "id": "GO:0140581",
       "properties": [
         {
           "key": "GoTerm",
-          "value": "F:P-type divalent copper transporter activity"
+          "value": "F:P-type monovalent copper transporter activity"
         },
         {
           "key": "GoEvidenceType",
@@ -23206,15 +23183,22 @@
     },
     {
       "database": "GO",
-      "id": "GO:0140581",
+      "id": "GO:1990880",
       "properties": [
         {
           "key": "GoTerm",
-          "value": "F:P-type monovalent copper transporter activity"
+          "value": "P:cellular detoxification of copper ion"
         },
         {
           "key": "GoEvidenceType",
-          "value": "IEA:UniProtKB-EC"
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "16472602"
         }
       ]
     },
@@ -23242,14 +23226,7 @@
         },
         {
           "key": "GoEvidenceType",
-          "value": "IDA:UniProtKB"
-        }
-      ],
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0000314",
-          "source": "PubMed",
-          "id": "16472602"
+          "value": "IBA:GO_Central"
         }
       ]
     },
@@ -23276,20 +23253,6 @@
     },
     {
       "database": "GO",
-      "id": "GO:0051649",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:establishment of localization in cell"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:Ensembl"
-        }
-      ]
-    },
-    {
-      "database": "GO",
       "id": "GO:0006878",
       "properties": [
         {
@@ -23304,34 +23267,6 @@
     },
     {
       "database": "GO",
-      "id": "GO:0006882",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:intracellular zinc ion homeostasis"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:Ensembl"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0007595",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:lactation"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:Ensembl"
-        }
-      ]
-    },
-    {
-      "database": "GO",
       "id": "GO:0034220",
       "properties": [
         {
@@ -23341,20 +23276,6 @@
         {
           "key": "GoEvidenceType",
           "value": "TAS:Reactome"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0051604",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:protein maturation"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:Ensembl"
         }
       ]
     },
@@ -23386,41 +23307,6 @@
           "evidenceCode": "ECO:0000314",
           "source": "PubMed",
           "id": "16939419"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0051208",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:sequestering of calcium ion"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IDA:UniProtKB"
-        }
-      ],
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0000314",
-          "source": "PubMed",
-          "id": "16472602"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0075523",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:viral translational frameshifting"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:UniProtKB-KW"
         }
       ]
     },
@@ -24070,6 +23956,7 @@
       "Transmembrane": 8,
       "Domain": 6,
       "Region": 2,
+      "Compositional bias": 1,
       "Active site": 1,
       "Binding site": 14,
       "Modified residue": 4,

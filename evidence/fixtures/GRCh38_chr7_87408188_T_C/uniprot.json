@@ -13,9 +13,9 @@
   "uniProtkbId": "MDR3_HUMAN",
   "entryAudit": {
     "firstPublicDate": "1991-05-01",
-    "lastAnnotationUpdateDate": "2026-01-28",
+    "lastAnnotationUpdateDate": "2026-11-04",
     "lastSequenceUpdateDate": "2007-02-20",
-    "entryVersion": 232,
+    "entryVersion": 235,
     "sequenceVersion": 2
   },
   "annotationScore": 5.0,
@@ -5305,7 +5305,7 @@
           "modifier": "EXACT"
         }
       },
-      "description": "Loss of floppase activity. Strongly reduce the ATPase activity.",
+      "description": "Loss of floppase activity. Strongly reduces the ATPase activity.",
       "evidences": [
         {
           "evidenceCode": "ECO:0000269",
@@ -6828,7 +6828,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1157,
+          "value": 1158,
           "modifier": "EXACT"
         }
       },
@@ -8056,7 +8056,7 @@
         "volume": "27"
       },
       "referencePositions": [
-        "STRUCTURE BY ELECTRON MICROSCOPY (3.20 ANGSTROMS) IN COMPLEX WITH ATP",
+        "STRUCTURE BY ELECTRON MICROSCOPY IN COMPLEX WITH ATP",
         "FUNCTION",
         "CATALYTIC ACTIVITY (ISOFORM 2)",
         "MUTAGENESIS OF GLU-558; VAL-985; HIS-989 AND ALA-990",
@@ -9175,6 +9175,28 @@
     },
     {
       "database": "RefSeq",
+      "id": "NP_001432546.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001445617.1"
+        }
+      ],
+      "isoformId": "P21439-2"
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001432548.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001445619.1"
+        }
+      ],
+      "isoformId": "P21439-3"
+    },
+    {
+      "database": "RefSeq",
       "id": "NP_061337.1",
       "properties": [
         {
@@ -9268,46 +9290,6 @@
       ]
     },
     {
-      "database": "PDBsum",
-      "id": "6S7P",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7NIU",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7NIV",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7NIW",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
       "database": "AlphaFoldDB",
       "id": "P21439",
       "properties": [
@@ -9373,7 +9355,7 @@
       "properties": [
         {
           "key": "Interactions",
-          "value": "6"
+          "value": "7"
         }
       ]
     },
@@ -9394,6 +9376,16 @@
         {
           "key": "Interactions",
           "value": "5"
+        }
+      ]
+    },
+    {
+      "database": "NDEx",
+      "id": "IQUERY-CP-ABCB4",
+      "properties": [
+        {
+          "key": "Evidences",
+          "value": "5 NDEx IQuery Curated Pathways"
         }
       ]
     },
@@ -9434,6 +9426,26 @@
         {
           "key": "GenericName",
           "value": "Dexniguldipine"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB14067",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Dofequidar"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB04881",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Elacridar"
         }
       ]
     },
@@ -9645,7 +9657,7 @@
       "properties": [
         {
           "key": "antibodies",
-          "value": "222 antibodies from 33 providers"
+          "value": "274 antibodies from 36 providers"
         }
       ]
     },
@@ -9718,6 +9730,81 @@
         }
       ],
       "isoformId": "P21439-2"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866024.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536083.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000005471.20"
+        }
+      ],
+      "isoformId": "P21439-2"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866031.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536090.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000005471.20"
+        }
+      ],
+      "isoformId": "P21439-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866032.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536091.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000005471.20"
+        }
+      ],
+      "isoformId": "P21439-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866035.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536094.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000005471.20"
+        }
+      ],
+      "isoformId": "P21439-2"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000964815.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000634874.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000005471.20"
+        }
+      ],
+      "isoformId": "P21439-1"
     },
     {
       "database": "GeneID",
@@ -9981,7 +10068,7 @@
     },
     {
       "database": "OMA",
-      "id": "YEMCLGQ",
+      "id": "AAAVMMW",
       "properties": [
         {
           "key": "Fingerprint",
@@ -10005,7 +10092,7 @@
       "properties": [
         {
           "key": "Number of GO annotations",
-          "value": "7 GO annotations based on evolutionary models"
+          "value": "4 GO annotations based on evolutionary models"
         }
       ]
     },
@@ -10045,7 +10132,7 @@
       "properties": [
         {
           "key": "PathwayName",
-          "value": "ABC-family proteins mediated transport"
+          "value": "ABC-family protein mediated transport"
         }
       ]
     },
@@ -10297,34 +10384,6 @@
     },
     {
       "database": "GO",
-      "id": "GO:0005925",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "C:focal adhesion"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IDA:HPA"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0046581",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "C:intercellular canaliculus"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:Ensembl"
-        }
-      ]
-    },
-    {
-      "database": "GO",
       "id": "GO:0016020",
       "properties": [
         {
@@ -10354,21 +10413,14 @@
         },
         {
           "key": "GoEvidenceType",
-          "value": "IEA:UniProtKB-SubCell"
+          "value": "EXP:UniProtKB"
         }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0005654",
-      "properties": [
+      ],
+      "evidences": [
         {
-          "key": "GoTerm",
-          "value": "C:nucleoplasm"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IDA:HPA"
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "23468132"
         }
       ]
     },
@@ -10382,7 +10434,7 @@
         },
         {
           "key": "GoEvidenceType",
-          "value": "IDA:HPA"
+          "value": "IDA:UniProtKB"
         }
       ],
       "evidences": [
@@ -10422,7 +10474,7 @@
         },
         {
           "key": "GoEvidenceType",
-          "value": "IEA:UniProtKB-KW"
+          "value": "IEA:InterPro"
         }
       ]
     },
@@ -10437,6 +10489,20 @@
         {
           "key": "GoEvidenceType",
           "value": "IEA:InterPro"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0140326",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:ATPase-coupled intramembrane lipid carrier activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "ISS:UniProtKB"
         }
       ]
     },
@@ -10489,11 +10555,11 @@
     },
     {
       "database": "GO",
-      "id": "GO:0005548",
+      "id": "GO:0120014",
       "properties": [
         {
           "key": "GoTerm",
-          "value": "F:phospholipid transporter activity"
+          "value": "F:phospholipid transfer activity"
         },
         {
           "key": "GoEvidenceType",

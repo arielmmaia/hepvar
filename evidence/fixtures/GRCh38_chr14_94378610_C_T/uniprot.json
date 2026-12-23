@@ -20,9 +20,9 @@
   "uniProtkbId": "A1AT_HUMAN",
   "entryAudit": {
     "firstPublicDate": "1986-07-21",
-    "lastAnnotationUpdateDate": "2026-01-28",
+    "lastAnnotationUpdateDate": "2026-11-04",
     "lastSequenceUpdateDate": "1996-10-01",
-    "entryVersion": 291,
+    "entryVersion": 294,
     "sequenceVersion": 3
   },
   "annotationScore": 5.0,
@@ -2940,7 +2940,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "7NPL"
+          "id": "7AEL"
         }
       ]
     },
@@ -2994,7 +2994,28 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 160,
+          "value": 156,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "8PI2"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 157,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 161,
           "modifier": "EXACT"
         }
       },
@@ -3045,7 +3066,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "1ATU"
+          "id": "9HUD"
         }
       ]
     },
@@ -3428,7 +3449,7 @@
       ]
     },
     {
-      "type": "Turn",
+      "type": "Beta strand",
       "location": {
         "start": {
           "value": 337,
@@ -3444,7 +3465,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "1QMB"
+          "id": "4PYW"
         }
       ]
     },
@@ -3536,11 +3557,11 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 374,
+          "value": 372,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 376,
+          "value": 375,
           "modifier": "EXACT"
         }
       },
@@ -3549,19 +3570,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "1OPH"
+          "id": "8PI2"
         }
       ]
     },
     {
-      "type": "Beta strand",
+      "type": "Helix",
       "location": {
         "start": {
-          "value": 379,
+          "value": 378,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 383,
+          "value": 381,
           "modifier": "EXACT"
         }
       },
@@ -3570,7 +3591,28 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "1OPH"
+          "id": "3CWM"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 382,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 386,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5NBV"
         }
       ]
     },
@@ -5388,7 +5430,7 @@
         "volume": "177"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (3.0 ANGSTROMS)"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5422,7 +5464,7 @@
         "volume": "2"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (3.0 ANGSTROMS)"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5455,7 +5497,7 @@
         "volume": "377"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (3.46 ANGSTROMS) OF 25-418"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5487,7 +5529,7 @@
         "volume": "3"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.9 ANGSTROMS) OF 26-418"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5520,7 +5562,7 @@
         "volume": "4"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.7 ANGSTROMS) OF 45-418"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5551,7 +5593,7 @@
         "volume": "275"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.9 ANGSTROMS) OF 26-418"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5582,7 +5624,7 @@
         "volume": "407"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.6 ANGSTROMS) OF 48-418 IN COMPLEX WITH BOVINE PRSS1",
+        "X-RAY CRYSTALLOGRAPHY IN COMPLEX WITH BOVINE PRSS1",
         "INTERACTION WITH BOVINE PRSS1"
       ]
     },
@@ -5620,7 +5662,7 @@
         "volume": "9"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (3.0 ANGSTROMS) OF 44-418"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5652,7 +5694,7 @@
         "volume": "9"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.0 ANGSTROMS)"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5685,7 +5727,7 @@
         "volume": "306"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.1 ANGSTROMS) OF 25-418"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5717,7 +5759,7 @@
         "volume": "277"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.2 ANGSTROMS) OF 25-418"
+        "X-RAY CRYSTALLOGRAPHY"
       ]
     },
     {
@@ -5749,7 +5791,7 @@
         "volume": "278"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.3 ANGSTROMS) OF 26-418 OF VARIANT PITTSBURGH ARG-382"
+        "X-RAY CRYSTALLOGRAPHY OF VARIANT PITTSBURGH ARG-382"
       ]
     },
     {
@@ -7153,7 +7195,7 @@
       "properties": [
         {
           "key": "NucleotideSequenceId",
-          "value": "NM_000295.4"
+          "value": "NM_000295.5"
         }
       ],
       "isoformId": "P01009-1"
@@ -7771,6 +7813,24 @@
     },
     {
       "database": "PDB",
+      "id": "6I3Z",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.10 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=26-377, B=378-418"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
       "id": "6I4V",
       "properties": [
         {
@@ -8076,432 +8136,38 @@
       ]
     },
     {
-      "database": "PDBsum",
-      "id": "1ATU",
+      "database": "PDB",
+      "id": "9HUD",
       "properties": [
         {
-          "key": "Description",
-          "value": "-"
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.42 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/C=26-378, B/D=379-418"
         }
       ]
     },
     {
-      "database": "PDBsum",
-      "id": "1D5S",
+      "database": "PDB",
+      "id": "9VDI",
       "properties": [
         {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1EZX",
-      "properties": [
+          "key": "Method",
+          "value": "X-ray"
+        },
         {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1HP7",
-      "properties": [
+          "key": "Resolution",
+          "value": "2.60 A"
+        },
         {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1IZ2",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1KCT",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1OO8",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1OPH",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1PSI",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1QLP",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1QMB",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "2D26",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "2QUG",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "3CWL",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "3CWM",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "3DRM",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "3DRU",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "3NDD",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "3NDF",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "3NE4",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "3T1P",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "4PYW",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "5IO1",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "5NBU",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "5NBV",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "6HX4",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "6I4V",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "6I7U",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "6IAY",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "6ROD",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7AEL",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7API",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7NPK",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7NPL",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8API",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8P4J",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8P4U",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8PI2",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8QZ5",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8R13",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8R21",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "9API",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "9GGP",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
+          "key": "Chains",
+          "value": "A/B=47-418"
         }
       ]
     },
@@ -8556,6 +8222,26 @@
       ]
     },
     {
+      "database": "EMDB",
+      "id": "EMD-52659",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MDposit",
+      "id": "P01009",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
       "database": "PCDDB",
       "id": "P01009",
       "properties": [
@@ -8581,7 +8267,7 @@
       "properties": [
         {
           "key": "Interactions",
-          "value": "174"
+          "value": "176"
         }
       ]
     },
@@ -8621,17 +8307,17 @@
       "properties": [
         {
           "key": "Interactions",
-          "value": "107"
+          "value": "109"
         }
       ]
     },
     {
-      "database": "MINT",
-      "id": "P01009",
+      "database": "NDEx",
+      "id": "IQUERY-CP-SERPINA1",
       "properties": [
         {
-          "key": "Description",
-          "value": "-"
+          "key": "Evidences",
+          "value": "7 NDEx IQuery Curated Pathways"
         }
       ]
     },
@@ -8787,11 +8473,11 @@
     },
     {
       "database": "GlyConnect",
-      "id": "20",
+      "id": "P01009",
       "properties": [
         {
           "key": "glycosylation",
-          "value": "101 N-Linked glycans (4 sites), 3 O-Linked glycans (2 sites)"
+          "value": "105 N-Linked glycans (4 sites), 3 O-Linked glycans (2 sites)"
         }
       ]
     },
@@ -8801,7 +8487,7 @@
       "properties": [
         {
           "key": "glycosylation",
-          "value": "10 sites, 101 glycans"
+          "value": "10 sites, 266 glycans"
         }
       ]
     },
@@ -8811,7 +8497,7 @@
       "properties": [
         {
           "key": "glycosylation",
-          "value": "12 sites, 263 N-linked glycans (5 sites), 4 O-linked glycans (6 sites)"
+          "value": "11 sites, 263 N-linked glycans (5 sites), 4 O-linked glycans (6 sites)"
         }
       ]
     },
@@ -9014,7 +8700,7 @@
       "properties": [
         {
           "key": "antibodies",
-          "value": "3 sequenced antibodies"
+          "value": "4 sequenced antibodies"
         }
       ]
     },
@@ -9024,7 +8710,7 @@
       "properties": [
         {
           "key": "antibodies",
-          "value": "1809 antibodies from 51 providers"
+          "value": "1974 antibodies from 54 providers"
         }
       ]
     },
@@ -9045,6 +8731,16 @@
         {
           "key": "Description",
           "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "YCharOS",
+      "id": "P01009",
+      "properties": [
+        {
+          "key": "antibodies",
+          "value": "Tested 18 antibodies from 9 manufacturers"
         }
       ]
     },
@@ -9205,6 +8901,516 @@
         {
           "key": "ProteinId",
           "value": "ENSP00000490054.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866514.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536573.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866515.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536574.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866516.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536575.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866517.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536576.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866518.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536577.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866519.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536578.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866520.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536579.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866521.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536580.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866522.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536581.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866523.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536582.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866524.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536583.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866525.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536584.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866526.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536585.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866527.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536586.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866528.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536587.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866529.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536588.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866530.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536589.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866531.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536590.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866532.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536591.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866533.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536592.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866534.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536593.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866535.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536594.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866536.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536595.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866537.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536596.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866538.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536597.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866539.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536598.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866540.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536599.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866541.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536600.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000866542.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000536601.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000959498.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000629557.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000959499.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000629558.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000959500.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000629559.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000959501.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000629560.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000197249.15"
+        }
+      ],
+      "isoformId": "P01009-1"
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000959503.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000629562.1"
         },
         {
           "key": "GeneId",
@@ -9464,7 +9670,7 @@
     },
     {
       "database": "OMA",
-      "id": "MEIMPMS",
+      "id": "ACCKIAS",
       "properties": [
         {
           "key": "Fingerprint",
@@ -9488,7 +9694,7 @@
       "properties": [
         {
           "key": "Number of GO annotations",
-          "value": "3 GO annotations based on evolutionary models"
+          "value": "2 GO annotations based on evolutionary models"
         }
       ]
     },
@@ -9847,20 +10053,6 @@
         },
         {
           "key": "GoEvidenceType",
-          "value": "TAS:Reactome"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0005615",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "C:extracellular space"
-        },
-        {
-          "key": "GoEvidenceType",
           "value": "IDA:UniProtKB"
         }
       ],
@@ -10000,34 +10192,6 @@
       ]
     },
     {
-      "database": "GO",
-      "id": "GO:0006953",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:acute-phase response"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:UniProtKB-KW"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0007596",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:blood coagulation"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:UniProtKB-KW"
-        }
-      ]
-    },
-    {
       "database": "CDD",
       "id": "cd02056",
       "properties": [
@@ -10048,20 +10212,6 @@
         {
           "key": "Description",
           "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "FunFam",
-      "id": "2.30.39.10:FF:000003",
-      "properties": [
-        {
-          "key": "EntryName",
-          "value": "alpha-1-antitrypsin isoform X1"
-        },
-        {
-          "key": "MatchStatus",
-          "value": "1"
         }
       ]
     },
@@ -10316,8 +10466,8 @@
       "Natural variant": 38,
       "Mutagenesis": 1,
       "Sequence conflict": 14,
-      "Turn": 8,
-      "Helix": 13,
+      "Turn": 7,
+      "Helix": 16,
       "Beta strand": 22
     },
     "uniParcId": "UPI000000CBEC"

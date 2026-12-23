@@ -119,7 +119,9 @@ def _year(value) -> int | None:
     return int(m.group()) if m else None
 
 
-_LANG3 = {"eng": "en", "por": "pt", "spa": "es", "ita": "it", "fre": "fr", "fra": "fr"}
+# PubMed's three-letter codes whose first two letters are not the two-letter code.
+_LANG3 = {"por": "pt", "spa": "es", "fre": "fr", "chi": "zh", "ger": "de", "jpn": "ja", "pol": "pl", "tur": "tr",
+          "cze": "cs", "dut": "nl", "gre": "el", "per": "fa", "rum": "ro", "slo": "sk", "swe": "sv", "ukr": "uk"}
 
 
 def _language(code: str | None) -> str:

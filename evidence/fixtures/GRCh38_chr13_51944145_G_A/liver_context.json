@@ -1,11 +1,10 @@
 {
-  "gtex": null,
-  "hpa": null,
+  "gtex": 8.51694,
   "reactome": [
     "Ion transport by P-type ATPases"
   ],
   "kegg": [
-    "Platinum drug resistance - Homo sapiens (human)",
-    "Mineral absorption - Homo sapiens (human)"
+    "Platinum drug resistance",
+    "Mineral absorption"
   ]
 }

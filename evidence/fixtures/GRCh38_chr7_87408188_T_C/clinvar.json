@@ -1,1 +1,31 @@
-{}
+{
+  "records": [
+    {
+      "accession": "VCV004995810",
+      "title": "NM_000443.4(ABCB4):c.3128A>C (p.Tyr1043Ser)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026-02-27",
+      "conditions": [
+        "ABCB4-related disorder"
+      ],
+      "spdis": [
+        "NC_000007.14:87408187:T:G"
+      ]
+    },
+    {
+      "accession": "VCV004846675",
+      "title": "NM_000443.4(ABCB4):c.3127T>C (p.Tyr1043His)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026-04-14",
+      "conditions": [
+        "Familial intrahepatic cholestasis",
+        "Low phospholipid associated cholelithiasis"
+      ],
+      "spdis": [
+        "NC_000007.14:87408188:A:G"
+      ]
+    }
+  ]
+}

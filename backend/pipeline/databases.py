@@ -5,6 +5,7 @@ so that the report can say "unavailable" and never mistakes silence for "no reco
 """
 from __future__ import annotations
 
+import logging
 import math
 import re
 from typing import Any
@@ -21,6 +22,9 @@ from shared.schemas import (
 )
 
 
+log = logging.getLogger(__name__)
+
+
 # ---------- gnomAD ----------
 
 GNOMAD_URL = "https://gnomad.broadinstitute.org/api"
@@ -32,6 +36,14 @@ query VariantInfo($variantId: String!, $datasetId: DatasetId!) {
     rsid
     exome { ac an af populations { id ac an } homozygote_count hemizygote_count flags }
     genome { ac an af populations { id ac an } homozygote_count hemizygote_count flags }
+  }
+}
+"""
+
+COVERAGE_QUERY = """
+query Coverage($chrom: String!, $pos: Int!) {
+  region(chrom: $chrom, start: $pos, stop: $pos, reference_genome: GRCh38) {
+    coverage(dataset: gnomad_r4) { exome { pos over_20 } genome { pos over_20 } }
   }
 }
 """
@@ -67,35 +79,51 @@ def faf95(ac: int, an: int) -> float:
 
 
 @retry(stop=stop_after_attempt(3), wait=wait_exponential_jitter(initial=1, max=8), reraise=True)
-async def _gnomad_post(variant_id: str) -> dict:
+async def _gnomad_post(query: str, variables: dict) -> dict:
     async with httpx.AsyncClient(timeout=30) as c:
-        r = await c.post(
-            GNOMAD_URL,
-            json={"query": GNOMAD_QUERY, "variables": {"variantId": variant_id, "datasetId": "gnomad_r4"}},
-        )
+        r = await c.post(GNOMAD_URL, json={"query": query, "variables": variables})
         r.raise_for_status()
-        body = r.json()
+        return r.json()
+
+
+async def _gnomad_variant(v: VariantInput) -> dict:
+    chrom = bare_chrom(v.chrom)
+    body = await _gnomad_post(
+        GNOMAD_QUERY, {"variantId": f"{chrom}-{v.pos}-{v.ref}-{v.alt}", "datasetId": "gnomad_r4"})
     if not (body.get("data") or {}).get("variant"):
         messages = [str(e.get("message", "")) for e in body.get("errors") or []]
         if not any("not found" in m.lower() for m in messages):
             raise RuntimeError(f"gnomAD query failed: {'; '.join(messages) or 'empty response'}")
+        # "Never seen" only means "rare" if people were actually sequenced here.
+        try:
+            body["covered"] = coverage_at(await _gnomad_post(COVERAGE_QUERY, {"chrom": chrom, "pos": v.pos}), v.pos)
+        except Exception as exc:
+            log.warning("gnomAD coverage lookup failed: %s", exc)
+            body["error"] = "coverage could not be read"  # keeps the incomplete answer out of the cache
     return body
+
+
+def coverage_at(body: dict, pos: int) -> float:
+    """The better covered of exomes and genomes. gnomAD returns a window around the position."""
+    coverage = body["data"]["region"]["coverage"]
+    return max((b["over_20"] or 0 for which in ("exome", "genome") for b in coverage.get(which) or []
+                if b["pos"] == pos), default=0.0)
 
 
 async def fetch_gnomad(v: VariantInput) -> GnomadFreq:
     raw = await cached_fetch(
         variant_key_str=variant_key(v.chrom, v.pos, v.ref, v.alt, v.assembly),
         source="gnomad",
-        fetcher=lambda: _gnomad_post(f"{bare_chrom(v.chrom)}-{v.pos}-{v.ref}-{v.alt}"),
+        fetcher=lambda: _gnomad_variant(v),
     )
-    return summarise_gnomad((raw.get("data") or {}).get("variant"))
+    return summarise_gnomad((raw.get("data") or {}).get("variant"), raw.get("covered"))
 
 
-def summarise_gnomad(var: dict | None) -> GnomadFreq:
+def summarise_gnomad(var: dict | None, covered: float | None = None) -> GnomadFreq:
     if not var:
-        return GnomadFreq(notes=(
-            "Not seen in gnomAD v4.1. HepVar does not check sequencing coverage at this position, "
-            "so confirm on the gnomAD site that it was well covered."
+        return GnomadFreq(covered=covered, notes=(
+            "Whether gnomAD sequenced this position well enough to have seen it could not be checked."
+            if covered is None else f"{covered:.0%} of people in gnomAD were read at least 20 times at this position."
         ))
 
     counts: dict[str, list[int]] = {}
@@ -185,9 +213,10 @@ def _slim_clinvar(doc: dict) -> dict:
         "title": doc.get("title"),
         "significance": germ.get("description"),
         "review_status": germ.get("review_status") or "",
-        "last_evaluated": germ.get("last_evaluated"),
+        "last_evaluated": (germ.get("last_evaluated") or "").split(" ")[0].replace("/", "-") or None,
         "conditions": list(dict.fromkeys(
-            t["trait_name"] for t in germ.get("trait_set") or [] if t.get("trait_name"))),
+            t["trait_name"] for t in germ.get("trait_set") or []
+            if t.get("trait_name") not in (None, "", "not provided", "not specified"))),
         "spdis": [x.get("canonical_spdi") for x in doc.get("variation_set") or []],
     }
 

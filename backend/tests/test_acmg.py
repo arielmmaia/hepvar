@@ -10,12 +10,12 @@ from backend.pipeline.annotate import parse_hgvs_p
 from backend.pipeline.genes import panel_entry
 from shared.schemas import (
     ClinVarNeighbour, ClinVarRecord, EvidencePacket, GnomadFreq, LiteratureHit, LiverContext, SourceResult,
-    SpliceAIScores, StructuralAnalysis, VariantInput, VEPAnnotation,
+    SpliceAIScores, StructuralAnalysis, TranscriptStructure, VariantInput, VEPAnnotation,
 )
 
 
 VARIANT = VariantInput(chrom="chr7", pos=87408188, ref="T", alt="C")
-ABSENT = GnomadFreq()
+ABSENT = GnomadFreq(covered=0.99)
 
 
 def common(af: float) -> GnomadFreq:
@@ -51,8 +51,16 @@ def test_points_and_posterior_agree():
     assert posterior(6) == pytest.approx(0.90, abs=0.001)  # rounding here used to turn 6 points into VUS
     assert posterior(10) == pytest.approx(0.994, abs=0.001)
     assert [label_for(p) for p in (10, 9, 6, 5, 0, -1, -2, -6, -7)] == [
-        "Pathogenic", "Likely Pathogenic", "Likely Pathogenic", "VUS", "VUS", "VUS",
+        "Pathogenic", "Likely Pathogenic", "Likely Pathogenic", "VUS", "VUS", "Likely Benign",
         "Likely Benign", "Likely Benign", "Benign"]
+
+
+def test_likely_benign_at_minus_one_needs_two_lines_of_evidence():
+    rare_and_silent = classify(packet(consequence="synonymous_variant", hgvs_p="p.Ala1=", gnomad=ABSENT,
+                                      ann={"spliceai": SpliceAIScores(max_delta=0.0)}))
+    one_weak_prediction = classify(packet(am=0.15))
+    assert (rare_and_silent.score, rare_and_silent.label) == (-1, "Likely Benign")
+    assert (one_weak_prediction.score, one_weak_prediction.label) == (-1, "VUS")
 
 
 def test_no_evidence_is_uncertain_not_likely_benign():
@@ -75,6 +83,22 @@ def test_functional_paper_about_another_variant_is_ignored():
 
 
 # ---------- population ----------
+
+@pytest.mark.parametrize("covered, reason", [(0.4, "only 40% of people"), (None, "could not be checked")])
+def test_absence_counts_only_where_people_were_sequenced(covered, reason):
+    r = classify(packet(gnomad=GnomadFreq(covered=covered)))
+    assert applied(r) == {}
+    assert [(c.code, c.applied) for c in r.criteria] == [("PM2", False)]
+    assert reason in r.criteria[0].rationale
+
+
+def test_gene_panel_survives_a_failed_expression_lookup():
+    ev = packet(gene="ATP7B", consequence="stop_gained", hgvs_p="p.Arg100Ter", ann={"exon": "2/21"})
+    expected = applied(classify(ev))
+    ev.liver_context = None
+    assert "PVS1" in expected
+    assert applied(classify(ev)) == expected
+
 
 def test_common_variant_is_benign_for_recessive_genes_too():
     r = classify(packet(gnomad=common(0.07)))
@@ -142,19 +166,50 @@ def test_splicing_predictions():
     deep = {**quiet, "hgvs_c": "ENST1:c.100+50A>G"}
     near = {**quiet, "hgvs_c": "ENST1:c.100+4A>G"}
     assert applied(classify(packet(consequence="intron_variant", hgvs_p=None, ann=deep))) == {"BP4": -1, "BP7": -1}
-    assert applied(classify(packet(consequence="intron_variant", hgvs_p=None, ann=near))) == {}
+    assert applied(classify(packet(consequence="intron_variant", hgvs_p=None, ann=near))) == {"BP4": -1}
 
 
 # ---------- loss of function ----------
 
+# ATP7B, ENST00000242839: 21 exons, 1465 residues. The last junction lies after c.4124.
+ATP7B = TranscriptStructure(
+    exon_lengths=[164, 1234, 258, 164, 162, 77, 175, 234, 92, 128, 155, 135, 195, 183, 169, 144, 143, 204, 118, 103, 2361],
+    cds_start=113, cds_length=4398)
+
+
+@pytest.mark.parametrize("consequence, hgvs_p, points", [
+    ("stop_gained", "p.Arg100Ter", 8),
+    ("stop_gained", "p.Arg1350Ter", 8),             # second-to-last exon, more than 50 bases before its end
+    ("stop_gained", "p.Arg1370Ter", 2),             # same exon, too close to its end
+    ("frameshift_variant", "p.Val872GlyfsTer6", 8),
+    ("frameshift_variant", "p.Arg1340SerfsTer40", 2),  # starts early enough, but the new stop is in the last exon
+])
+def test_pvs1_for_a_new_stop(consequence, hgvs_p, points):
+    r = classify(packet(gene="ATP7B", consequence=consequence, hgvs_p=hgvs_p, ann={"structure": ATP7B}))
+    assert applied(r) == {"PVS1": points}
+
+
+@pytest.mark.parametrize("consequence, intron, points", [
+    ("splice_donor_variant", "2/20", 8),      # exon 2, 1234 bases: frame lost
+    ("splice_acceptor_variant", "1/20", 8),   # the same exon from its other side
+    ("splice_donor_variant", "13/20", 2),     # exon 13, 195 bases: frame kept, 4% of the protein
+    ("splice_donor_variant", "20/20", 2),     # exon 20: frame lost, but only at the very end
+    ("splice_acceptor_variant", "20/20", 2),  # last exon
+    ("splice_donor_variant", "1/20", 4),      # the first exon cannot be skipped
+])
+def test_pvs1_for_a_lost_splice_site(consequence, intron, points):
+    r = classify(packet(gene="ATP7B", consequence=consequence, hgvs_p=None,
+                        ann={"structure": ATP7B, "intron": intron, "spliceai": SpliceAIScores(max_delta=1.0)}))
+    assert applied(r) == {"PVS1": points}
+
+
 @pytest.mark.parametrize("kw, points", [
     (dict(consequence="frameshift_variant", ann={"exon": "9/18"}), 8),
-    (dict(consequence="stop_gained", hgvs_p="p.Arg50Ter", ann={"exon": "18/18"}, uniprot={"length": 100}), 4),
-    (dict(consequence="stop_gained", hgvs_p="p.Arg98Ter", ann={"exon": "18/18"}, uniprot={"length": 100}), 2),
-    (dict(consequence="splice_donor_variant", hgvs_p=None, ann={"spliceai": SpliceAIScores(max_delta=1.0)}), 4),
+    (dict(consequence="stop_gained", hgvs_p="p.Arg50Ter", ann={"exon": "17/18"}), 2),
+    (dict(consequence="splice_donor_variant", hgvs_p=None, ann={"intron": "3/17"}), 4),
     (dict(consequence="start_lost", hgvs_p="p.Met1Val"), 1),
 ])
-def test_pvs1_strength(kw, points):
+def test_pvs1_without_the_exon_lengths(kw, points):
     assert applied(classify(packet(gene="SLC25A13", **kw))) == {"PVS1": points}
 
 

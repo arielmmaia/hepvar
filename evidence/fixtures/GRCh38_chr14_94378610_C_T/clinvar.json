@@ -1,10 +1,104 @@
 {
-  "clinical_significance": "Pathogenic",
-  "review_status": "criteria provided, single submitter",
-  "star_rating": 1,
-  "conditions": [
-    "Alpha-1-antitrypsin deficiency"
-  ],
-  "last_evaluated": "2018/03/16 00:00",
-  "accession": "VCV000626304"
+  "records": [
+    {
+      "accession": "VCV004979259",
+      "title": "NM_000295.5(SERPINA1):c.1095C>G (p.Asp365Glu)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "last_evaluated": "2026-02-03",
+      "conditions": [
+        "Alpha-1-antitrypsin deficiency",
+        "SERPINA1-related disorder"
+      ],
+      "spdis": [
+        "NC_000014.9:94378610:G:C"
+      ]
+    },
+    {
+      "accession": "VCV001989795",
+      "title": "NM_000295.5(SERPINA1):c.1097A>G (p.Glu366Gly)",
+      "significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2022-05-10",
+      "conditions": [
+        "Alpha-1-antitrypsin deficiency"
+      ],
+      "spdis": [
+        "NC_000014.9:94378608:T:C"
+      ]
+    },
+    {
+      "accession": "VCV001492979",
+      "title": "NM_000295.5(SERPINA1):c.1096G>C (p.Glu366Gln)",
+      "significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2023-09-09",
+      "conditions": [
+        "Alpha-1-antitrypsin deficiency"
+      ],
+      "spdis": [
+        "NC_000014.9:94378609:C:G"
+      ]
+    },
+    {
+      "accession": "VCV000626304",
+      "title": "NM_000295.4(SERPINA1):c.[1096G>A;35T>C]",
+      "significance": "Pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2018-03-16",
+      "conditions": [
+        "Alpha-1-antitrypsin deficiency"
+      ],
+      "spdis": [
+        "NC_000014.9:94378609:C:T",
+        "NC_000014.9:94383202:A:G"
+      ]
+    },
+    {
+      "accession": "VCV000315023",
+      "title": "NM_000295.5(SERPINA1):c.1095C>T (p.Asp365=)",
+      "significance": "Conflicting classifications of pathogenicity",
+      "review_status": "criteria provided, conflicting classifications",
+      "last_evaluated": "2025-02-28",
+      "conditions": [
+        "Inborn genetic diseases",
+        "SERPINA1-related disorder",
+        "Alpha-1-antitrypsin deficiency"
+      ],
+      "spdis": [
+        "NC_000014.9:94378610:G:A"
+      ]
+    },
+    {
+      "accession": "VCV000219357",
+      "title": "NM_000295.5(SERPINA1):c.1094A>T (p.Asp365Val)",
+      "significance": "Conflicting classifications of pathogenicity",
+      "review_status": "criteria provided, conflicting classifications",
+      "last_evaluated": "2024-04-11",
+      "conditions": [
+        "Alpha-1-antitrypsin deficiency"
+      ],
+      "spdis": [
+        "NC_000014.9:94378611:T:A"
+      ]
+    },
+    {
+      "accession": "VCV000017967",
+      "title": "NM_001127701.1(SERPINA1):c.1096G>A (p.Glu366Lys)",
+      "significance": "Pathogenic/Likely pathogenic; risk factor",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "last_evaluated": "2026-11-01",
+      "conditions": [
+        "SERPINA1-related disorder",
+        "Neurodevelopmental disorder",
+        "Inborn genetic diseases",
+        "Alpha-1-antitrypsin deficiency",
+        "Chronic obstructive pulmonary disease",
+        "See cases"
+      ],
+      "spdis": [
+        "NC_000014.9:94378609:C:T"
+      ]
+    }
+  ]
 }

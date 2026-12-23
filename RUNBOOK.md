@@ -35,6 +35,16 @@ HepVar reads them from the environment or from `.env`. [`.env.example`](.env.exa
 
 Do this only for variants that may be public: `evidence/fixtures/` is part of the repository.
 
+## Comparing with ClinVar
+
+After changing a rule in `backend/pipeline/acmg.py`, check what it does to variants whose classification is agreed on:
+
+```bash
+python -m backend.scripts.benchmark 60 2028
+```
+
+This scores 60 pathogenic and 60 benign variants drawn at random from ClinVar and takes about four minutes. The second number picks the draw: use a new one to judge a rule, because a rule tuned on one sample always looks good on it. The result is written to `evidence/benchmark/`.
+
 ## If something does not work
 
 | What you see | What to do |

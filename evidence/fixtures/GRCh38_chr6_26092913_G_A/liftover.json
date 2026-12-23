@@ -1,6 +1,4 @@
 {
-  "target_assembly": "GRCh37",
   "target_pos": 26093141,
-  "target_chrom": "6",
-  "wrong_assembly_gene": "HFE"
+  "wrong_assembly_gene": "H2BC4"
 }

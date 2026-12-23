@@ -1,0 +1,58 @@
+{
+  "records": [
+    {
+      "accession": "VCV004846633",
+      "title": "NM_000443.4(ABCB4):c.524C>A (p.Thr175Lys)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026-04-14",
+      "conditions": [
+        "Familial intrahepatic cholestasis"
+      ],
+      "spdis": [
+        "NC_000007.14:87452955:G:T"
+      ]
+    },
+    {
+      "accession": "VCV000385804",
+      "title": "NM_000443.4(ABCB4):c.525G>A (p.Thr175=)",
+      "significance": "Conflicting classifications of pathogenicity",
+      "review_status": "criteria provided, conflicting classifications",
+      "last_evaluated": "2025-11-06",
+      "conditions": [],
+      "spdis": [
+        "NC_000007.14:87452954:C:T"
+      ]
+    },
+    {
+      "accession": "VCV000288718",
+      "title": "NM_000443.4(ABCB4):c.524C>T (p.Thr175Met)",
+      "significance": "Conflicting classifications of pathogenicity",
+      "review_status": "criteria provided, conflicting classifications",
+      "last_evaluated": "2026-04-14",
+      "conditions": [
+        "Low phospholipid associated cholelithiasis",
+        "Familial intrahepatic cholestasis"
+      ],
+      "spdis": [
+        "NC_000007.14:87452955:G:A"
+      ]
+    },
+    {
+      "accession": "VCV000013691",
+      "title": "NM_000443.4(ABCB4):c.523A>G (p.Thr175Ala)",
+      "significance": "Benign/Likely benign",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "last_evaluated": "2026-09-01",
+      "conditions": [
+        "Familial intrahepatic cholestasis",
+        "Low phospholipid associated cholelithiasis",
+        "Cholestasis, intrahepatic, of pregnancy, 3",
+        "Progressive familial intrahepatic cholestasis type 3"
+      ],
+      "spdis": [
+        "NC_000007.14:87452956:T:C"
+      ]
+    }
+  ]
+}

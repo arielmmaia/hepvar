@@ -1,92 +1,6 @@
 {
   "hits": [
     {
-      "pmid": "38752605",
-      "doi": "10.1111/jdv.20098",
-      "title": "Dermatologic manifestations of hereditary hemochromatosis: A systematic review.",
-      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-      "year": 2025,
-      "abstract": "Hereditary hemochromatosis (HH) is a genetic disorder leading to excessive iron absorption, impacting multiple organs, notably the skin, nails and mucosae. The objective of this study is to elucidate the dermatologic manifestations, associated symptoms, pathophysiology and management recommendations of HH. We searched five primary databases (PubMed, Embase, Cochrane Library, Scopus and Web of Science) up to April 2023. Non-English articles were included to minimize language bias. The studies were evaluated using Oxford Centre for Evidence-based Medicine standards, with adherence to PRISMA guidelines. Inaccessible articles were directly sourced from authors. Out of the initial 1582 publications from 1904 to 2023, 22 studies (19 in English, 2 in French and 1 in German) were selected. Most reports were from the USA, UK and France and were predominantly case reports, covering 148 patients with skin symptoms related to hereditary hemochromatosis. We collected data on the cutaneous findings and, when available, their histopathological features. The current study highlights the scope, variety and traits of dermatologic symptoms in hereditary hemochromatosis, pinpointing research gaps and areas for future exploration. Our review accentuates the diverse dermatological manifestations of hereditary hemochromatosis, notably hyperpigmentation, hypertrichosis and resistant pruritus, often linked to excessive iron deposition and subsequent impairment of skin cell function. We also found controversial evidence indicating that skin cancers seem to be associated with hereditary hemochromatosis. Porphyria cutanea tarda and hereditary hemochromatosis were frequently reported together. Given hereditary hemochromatosis's genetic nature, early identification in one individual can substantially guide familial care and preemptive interventions. Clinicians should prioritize hereditary hemochromatosis as a differential when patients present with specific dermatological symptoms, especially in sun-exposed regions. A rigorous assessment ensures accurate diagnosis, facilitating optimal management for both the patient and their family.",
-      "language": "fr",
-      "relevance_score": 5.5,
-      "matched_aliases": [],
-      "is_case_report": true,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41595494",
-      "doi": "10.3390/genes17010074",
-      "title": "<i>TMPRSS6</i> Non-Coding Variants in the Expression of Iron Refractory Iron Deficiency Anemia in Monoallelic Subjects.",
-      "journal": "Genes",
-      "year": 2026,
-      "abstract": "<h4>Background</h4>Iron-refractory iron deficiency anemia (IRIDA) is a rare hereditary disorder caused by pathogenic variants in <i>TMPRSS6</i>, characterized by microcytic anemia, low circulating iron levels, and inappropriately high hepcidin levels. Although IRIDA is typically an autosomal recessive disorder, some individuals with a monoallelic pathogenic exonic <i>TMPRSS6</i> variant exhibit the phenotype, suggesting additional contributing factors. The mechanisms underlying monoallelic IRIDA remain unclear, complicating diagnosis. This study aimed to investigate the potential role of non-coding <i>TMPRSS6</i> variants and polygenic inheritance in monoallelic IRIDA.<h4>Methods</h4>We performed full-gene sequencing of <i>TMPRSS6</i> in a cohort of 27 subjects, including 6 families (7 symptomatic monoallelic, 7 asymptomatic monoallelic, and 4 wild-type subjects) and 9 isolated symptomatic monoallelic subjects. Whole-exome sequencing of other iron-regulating genes was conducted to evaluate polygenic inheritance. Non-coding variants were assessed for inheritance patterns using family segregation analysis, when available, and for pathogenic potential using in silico prediction tools.<h4>Results</h4>Sequencing identified 219 non-coding variants, of which 31 (14 <i>trans-</i>inherited and 17 with unknown inheritance) were exclusive to symptomatic subjects. Two <i>trans-</i>inherited variants (rs80140288 (c.229+945C>T) and rs146953827 (c.230-938_230-937del)) were predicted to affect splicing, while two additional variants (rs78987624 (c.-7001G>A) and rs117575523 (c.*503C>G)) were located in regulatory regions (with unknown inheritance). Whole-exome sequencing did not support polygenic involving other iron-regulating genes.<h4>Conclusions</h4>This study highlights four candidate non-coding variants that may contribute to IRIDA expression in monoallelic subjects, offering new insights into its genetic basis. Functional validation is required to confirm their role in disease pathogenesis, refine genotype-phenotype correlations, and improve diagnostic accuracy in monoallelic IRIDA.",
-      "language": "en",
-      "relevance_score": 5.0,
-      "matched_aliases": [
-        "HFE Cys282Tyr"
-      ],
-      "is_case_report": false,
-      "is_functional_study": true
-    },
-    {
-      "pmid": "41968586",
-      "doi": "10.1111/liv.70646",
-      "title": "Clinical Exome Sequencing in Unexplained Hyperferritinemia Reveals Digenic and Oligogenic Inheritance Beyond Iron Homeostasis.",
-      "journal": "Liver international : official journal of the International Association for the Study of the Liver",
-      "year": 2026,
-      "abstract": "<h4>Background and aims</h4>Hyperferritinemia encompasses heterogeneous genetic etiologies beyond HFE-related hemochromatosis. Current guidelines recommend testing for rare hemochromatosis genes, yet no consensus exists on comprehensive genomic approaches. We aimed to characterise the genetic landscape of unexplained hyperferritinemia using clinical exome sequencing (CES) and evaluate genotype-phenotype correlations across functional pathways.<h4>Methods</h4>In this retrospective study (2019-2024), consecutive patients with unexplained hyperferritinemia after exclusion of secondary causes underwent CES. Patients with known HFE p.Cys282Tyr homozygosity were not referred for CES. Variant filtering was performed using the Genomics England panel for iron metabolism and the French network for rare liver diseases panel, combined with phenotype-driven analysis based on Human Phenotype Ontology annotations for iron-related phenotypes. Genes were categorised into four pathways: systemic iron sensing, iron transport and storage, hepatic metabolism and erythropoiesis.<h4>Results</h4>Among 108 patients, CES identified at least one variant in 72 (66.7%), including 44 (40.7%) with likely pathogenic or pathogenic (LP/P) variants. HFE was the most frequently affected gene, followed by SERPINA1, ATP7B, and CP. Among patients without monogenic HFE alterations (n\u2009=\u200957), 21 (36.8%) carried variants, mainly affecting CP, ATP7B, SERPINA1 or GBA. Digenic or oligogenic inheritance was observed in 30.6% (22/72) of patients overall and in 20.5% (9/44) of those carrying LP/P variants, most frequently involving HFE-SERPINA1 and HFE-ATP7B combinations. Cross-pathway combinations occurred in 17 of 22 digenic patients (77.3%). The systemic iron sensing group exhibited significantly higher serum iron (p\u2009=\u20090.009) and transferrin saturation (p\u2009=\u20090.008).<h4>Conclusions</h4>CES reveals genetic heterogeneity beyond the traditional Mendelian framework, with frequent non-HFE gene involvement and digenic inheritance and should be considered after exclusion of HFE p.Cys282Tyr homozygosity.",
-      "language": "en",
-      "relevance_score": 5.0,
-      "matched_aliases": [
-        "HFE p.Cys282Tyr"
-      ],
-      "is_case_report": false,
-      "is_functional_study": true
-    },
-    {
-      "pmid": "41300832",
-      "doi": "10.3390/genes16111381",
-      "title": "Clinical and Molecular Clues to Diagnosing Hereditary Hyperferritinemia-Cataract Syndrome: Case Report and Literature Review.",
-      "journal": "Genes",
-      "year": 2025,
-      "abstract": "<b>Background</b><b>:</b> Hereditary hyperferritinemia-cataract syndrome (HHCS) is a rare autosomal dominant disorder characterized by persistently elevated serum ferritin and early-onset bilateral cataracts in the absence of systemic iron overload. It is caused by pathogenic variants in the iron-responsive element (IRE) of the <i>FTL</i> gene, leading to dysregulated L-ferritin synthesis. <b>Methods:</b> We evaluated a 12-year-old Czech girl with markedly elevated serum ferritin identified incidentally during workup for abdominal pain. Clinical assessment included biochemical, radiological, ophthalmological, and genetic testing of the proband and available family members. <b>Results:</b> Magnetic resonance imaging excluded systemic iron overload, while ophthalmological evaluation revealed bilateral cataracts. Family history indicated multiple affected relatives across three generations. Genetic testing confirmed a heterozygous <i>FTL</i> c.-168G>C variant. Additional screening for common <i>HFE</i> variants revealed heterozygous H63D in several family members, with no impact on ferritin or hepcidin levels. Beyond this case, we provide a comprehensive review of HHCS, including molecular mechanisms, an updated overview of reported <i>FTL</i> mutations, and ophthalmological features that distinguish HHCS cataracts from other congenital cataracts. <b>Conclusions:</b> This report underscores the translational relevance of combining molecular diagnostics, clinical evaluation, and family screening to improve recognition and management of HHCS, and to prevent misdiagnosis and unnecessary iron-depletion therapy.",
-      "language": "en",
-      "relevance_score": 4.6,
-      "matched_aliases": [
-        "HFE AND (\"case report\" OR mutation OR variant)"
-      ],
-      "is_case_report": true,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "40763936",
-      "doi": "10.1111/cge.70035",
-      "title": "Pathogenic Variants in Mennonites From Southern Brazil: Implications for Preventive Measures in Public Health.",
-      "journal": "Clinical genetics",
-      "year": 2026,
-      "abstract": "The Mennonite population has a unique history of 500\u2009years of genetic isolation shaped by at least three demographic bottlenecks, founder effects, inbreeding, epidemics, and migrations. To evaluate their susceptibility for monogenic diseases (MD), we performed whole-exome sequencing on 325 volunteers from two South Brazilian Mennonite settlements (one urban and another rural). We identified 23 pathogenic variants (P) and 27 likely P, with 22.8% accounting for endocrine, nutritional, and metabolic MDs, 17.5% for developmental anomalies, and 10.5% for nervous system MDs. HFE rs1800562 causing hereditary hemochromatosis presented the highest frequency (7.54%), followed by BTD rs13078881 for biotinidase deficiency (7.08%), FLG rs61816761 for ichthyosis vulgaris and atopic dermatitis (3.38%), and FANCM rs147021911 for Fanconi anemia (3.08%). Genomic and genealogical analysis confirmed their European origin, with very low consanguinity and high heterozygosity coefficients, confirming a random selection of refugees that emigrated from widespread settlements in Russia to Brazil in 1930. There was also a slight deviation to Native Americans for self-reported admixed Mennonites. Even so, founder effects occurred for 96% of P, whose frequencies differed from non-Finnish Europeans, Amish, and Brazilian populations. These findings highlight the genetic risks in this population, reinforcing the importance of genetic counseling, screening programs, and Personalized and Preventive Medicine strategies to mitigate health risks associated with inherited conditions.",
-      "language": "pt",
-      "relevance_score": 4.1,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "39157504",
-      "doi": "10.13107/jocr.2024.v14.i08.4626",
-      "title": "Potential Correlation between Kienb\u00f6ck's Disease and Hereditary Hemochromatosis: A Case Report.",
-      "journal": "Journal of orthopaedic case reports",
-      "year": 2024,
-      "abstract": "<h4>Introduction</h4>Avascular necrosis of the lunate bone has been extensively researched, although the etiology of the condition remains controversial. Even though many treatments for the disease exist, a better understanding of the pathophysiology can improve our decision-making between preventive and therapeutic measures. Various hematological disorders have been found to predispose for Kienb\u00f6ck's disease. On the other hand, there has not yet been any reference in literature to a relationship between this condition and hereditary hemochromatosis (HH).<h4>Case report</h4>We present two cases of Kienb\u00f6ck's disease in two patients who are third-degree relatives and diagnosed with HH. A 61-year-old Caucasian female patient with type 1 HH presented with symptomatic Kienb\u00f6ck's disease on the left side. The patient is a third-degree relative of a 51-year-old male Caucasian patient with Kienbock's disease on the right side, known as having the same hereditary hematological condition.<h4>Conclusion</h4>Our findings suggest a potential correlation between the aforementioned conditions. The prevalence of these coexisting pathologies should be studied further.",
-      "language": "en",
-      "relevance_score": 4.0,
-      "matched_aliases": [
-        "HFE Cys282Tyr"
-      ],
-      "is_case_report": true,
-      "is_functional_study": false
-    },
-    {
       "pmid": "40433503",
       "doi": "10.1002/jha2.70054",
       "title": "Sporadic Porphyria Cutanea Tarda, Cutaneous Sarcoidosis, and Compound Heterozygosity of HFE Mutations Cys282Tyr and His63Asp-A Case Report.",
@@ -94,154 +8,44 @@
       "year": 2025,
       "abstract": "Porphyria cutanea tarda (PCT) is caused by inherited or acquired defects of uroporphyrinogen decarboxylase (UROD) in the heme biosynthetic pathway. Altered iron homeostasis via hemochromatosis gene (HFE) mutations is one of many susceptibility factors associated with the sporadic form of PCT. Though sarcoidosis is not commonly associated with PCT, prior reports of hepatic sarcoidosis postulated that hepatic granulomas affect UROD activity by direct interference or immunological mechanisms. Here we describe a case of acquired PCT in the setting of (HFE):c.845G>A (p.Cys282Tyr) and (HFE):c.187C>G (p.His63Asp) compound heterozygosity, hepatic steatosis, and cutaneous sarcoidosis.",
       "language": "en",
-      "relevance_score": 3.85,
+      "relevance_score": 13.93,
       "matched_aliases": [
-        "HFE Cys282Tyr"
+        "HFE AND \"Cys282Tyr\"",
+        "HFE AND \"c.845G>A\""
       ],
+      "mentions_variant": true,
       "is_case_report": true,
       "is_functional_study": false
     },
     {
-      "pmid": "41727736",
-      "doi": "10.1016/j.rmcr.2026.102382",
-      "title": "A rare case report of decompensated cirrhosis from hereditary hemochromatosis following lung transplant in a person with cystic fibrosis.",
-      "journal": "Respiratory medicine case reports",
-      "year": 2026,
-      "abstract": "A 33-year-old woman with cystic fibrosis following bilateral sequential cadaveric lung transplantation experienced prolonged intermittent liver enzyme elevation. An abdominal ultrasound revealed increased hepatic echogenicity and cirrhotic features, warranting further investigation with iron studies and liver biopsy, which confirmed hereditary hemochromatosis. This rare case underscores the importance of considering hereditary hemochromatosis post lung transplantation irrespective of not receiving multiple blood products or iron replacement.",
-      "language": "en",
-      "relevance_score": 3.68,
-      "matched_aliases": [
-        "HFE AND (\"case report\" OR mutation OR variant)"
-      ],
-      "is_case_report": true,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "38542306",
-      "doi": "10.3390/ijms25063334",
-      "title": "HFE Mutations in Neurodegenerative Disease as a Model of Hormesis.",
-      "journal": "International journal of molecular sciences",
-      "year": 2024,
-      "abstract": "Common variants in the iron regulatory protein HFE contribute to systematically increased iron levels, yet the effects in the brain are not fully characterized. It is commonly believed that iron dysregulation is a key contributor to neurodegenerative disease due to iron's ability to catalyze reactive oxygen species production. However, whether HFE variants exacerbate or protect against neurodegeneration has been heavily debated. Some claim that mutated HFE exacerbates oxidative stress and neuroinflammation, thus predisposing carriers to neurodegeneration-linked pathologies. However, H63D HFE has also been shown to slow the progression of multiple neurodegenerative diseases and to protect against environmental toxins that cause neurodegeneration. These conflicting results showcase the need to further understand the contribution of HFE variants to neurodegenerative disease heterogeneity. Data from mouse models consistently demonstrate robust neuroprotection against toxins known to increase the risk of neurodegenerative disease. This may represent an adaptive, or hormetic, response to increased iron, which leaves cells better protected against future stressors. This review describes the current research regarding the contribution of HFE variants to neurodegenerative disease prognosis in the context of a hormetic model. To our knowledge, this is the first time that a hormetic model for neurodegenerative disease has been presented.",
-      "language": "pt",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "40016373",
-      "doi": "10.1007/s12687-025-00782-7",
-      "title": "Experiences of stigmatization and its impacts among individuals living with hereditary diseases and family members in Portugal: an exploratory study.",
-      "journal": "Journal of community genetics",
-      "year": 2025,
-      "abstract": "Stigma is defined as the perception of an undesirable attribute that leads to discrimination against individuals and groups. Stigmatisation is often triggered due to visible physical or cognitive differences. Although the literature consistently highlights the (fear of) stigmatisation as a significant concern among individuals living with hereditary conditions, no studies in Portugal have specifically provided evidence on this issue. This study aims to address this gap by examining the experiences and impact of stigma on individuals and families affected by hereditary diseases in Portugal. After receiving ethics approval, a total of 216 participants, including affected individuals, asymptomatic carriers and family members from families with a range of hereditary conditions, were recruited through patient support associations. Participants completed an online questionnaire via Limesurvey. Data were analysed through Exploratory Factor Analysis (EFA), median comparison tests, and thematic analysis. Of the participants, 78.7% were women, 55.6% had a university degree, and 20.4% were aged between 42 and 47 years. Findings indicate that stigma impacts individuals across various domains, including social interactions, institutional settings, the workplace, and healthcare. EFA identified a bi-factorial model of stigma, comprising Stigma Experiences and Perceived Support subscales, and the overall scale demonstrated high internal consistency (\u03b1\u2009=\u2009.879). Women and younger participants reported higher levels of stigma. Religiosity and humor emerged as key coping strategies. This study is the first in Portugal to assess stigma among individuals living with hereditary conditions. Our findings contributed to validating a measurement instrument, identified sociodemographic variations, and examined the psychosocial dimensions of stigma among affected patients. These findings highlight the need for comprehensive strategies to address and mitigate stigma, improve support systems, and enhance the well-being and healthcare experiences of individuals and families impacted by hereditary diseases.",
-      "language": "pt",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "39738661",
-      "doi": "10.1038/s41598-024-83678-9",
-      "title": "Semantic aware enhanced event causality identification.",
-      "journal": "Scientific reports",
-      "year": 2024,
-      "abstract": "Event Causality Identification (ECI) aims to predict causal relations between events in a text. Existing research primarily focuses on leveraging external knowledge such as knowledge graphs and dependency trees to construct explicit structured features to enrich event representations. However, this approach underestimates the semantic features of the original input sentences and performs poorly in capturing implicit causal relations. Therefore, this paper proposes a new framework based on Hierarchical Feature Extraction and Prompt-aware Attention (HFEPA) to address the issues above. On the one hand, we introduce a Hierarchical Feature Extraction (HFE) module to extract two kinds of features based on the input sentences: event mention level and segment level, enriching the semantic information of events through the interaction between event pairs and different segments. On the other hand, we design a Prompt-aware Attention (PAA) module that utilizes implicit causal knowledge in pre-trained language models to capture potential relationship information between events. This information is then combined with the contextual information of the text sequence to enhance the model's ability to identify implicit causal relations between events. Additionally, this task faces challenges in the Chinese domain due to the limited scale of annotated datasets, leading to relatively slow research progress. To address this issue, we propose a new Chinese ECI dataset (Chinese News Causality), aiming to solve the current data scarcity problem in the Chinese domain. This dataset contains 25,629 event mentions and 5,569 causal event pairs, making it, to our knowledge, the largest Chinese dataset to date. We evaluate the effectiveness of HFEPA on both the EventStoryLine and Chinese News Causality datasets, and experimental results show that HFEPA significantly outperforms previous methods. The CNC dataset is available at https://github.com/twinkle121/CNC .",
-      "language": "es",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41942437",
-      "doi": "10.1038/s41467-026-71367-2",
-      "title": "Osteoarthritis and analgesic consumption in haemochromatosis HFE C282Y homozygotes with normal or low iron parameters.",
-      "journal": "Nature communications",
-      "year": 2026,
-      "abstract": "We studied 132,525 Danish general population individuals to examine whether risk of osteoarthritis and/or use of pain-relieving medication was increased in haemochromatosis C282Y homozygotes with normal or low plasma iron, transferrin saturation, or ferritin. We genotyped all 132,525 individuals for the HFE C282Y and H63D variants. During a median follow-up of 40 years, 31,636 individuals had osteoarthritis. Risk of osteoarthritis was increased even in C282Y homozygotes with normal or low plasma iron (hazard ratio:1.37;95% confidence interval:1.12-1.68 compared to non-carriers with normal/low iron), transferrin saturation (1.55;1.10-2.16), or ferritin (1.96;1.11-3.45). Here we show that risk of osteoarthritis is increased in those C282Y homozygotes not usually recommended for genotyping according to clinical guidelines, challenging the presumption that the increased risk of osteoarthritis is mainly caused by systemic iron accumulation. Indeed, C282Y homozygotes with normal or low ferritin levels had a particularly high cumulative incidence of any osteoarthritis (24% at age 60 years, 60% at age 80 years).",
-      "language": "en",
-      "relevance_score": 2.6,
-      "matched_aliases": [
-        "HFE C282Y"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41951274",
-      "doi": "10.1016/j.jhepr.2026.101781",
-      "title": "Genetic and lifestyle modifiers of haemochromatosis-related clinical outcomes in HFE C282Y homozygotes.",
-      "journal": "JHEP reports : innovation in hepatology",
-      "year": 2026,
-      "abstract": "<h4>Background & aims</h4>The iron overload disease haemochromatosis is primarily caused by HFE p.C282Y homozygosity, yet penetrance of clinical outcomes (including liver disease/cancer) varies. We aimed to estimate the effect of genetic and lifestyle factors on disease penetrance and expressivity in HFE C282Y homozygotes.<h4>Methods</h4>We analysed 2,893 C282Y homozygous UK Biobank participants (n = 1,295 male). We ascertained haemochromatosis from medical records, liver disease/cancer, osteoarthritis, joint replacement surgeries, and dementia diagnoses. We derived polygenic scores (PGS) for iron biomarkers, including hepcidin and transferrin saturation (TSAT). Sex-stratified logistic regression assessed associations with clinical outcomes. We used time-to-event regression estimating effects of age, lifestyle, and PGS, and estimated effects of rare HFE variants using whole-genome sequencing data.<h4>Results</h4>In male HFE C282Y homozygotes, higher TSAT PGS increased the likelihood of diagnosis of haemochromatosis, and separately any clinical consequence (odds ratio [OR]<sub>top-vs-bottom-PGS-quintile</sub> = 1.83, 95% CI: 1.26-2.66, p = 0.001). Cumulative incidence of assessed haemochromatosis clinical outcomes in men by age 80 years was 64.5% (highest quintile) vs. 51.6% (lowest) (p for difference = 0.025). In women, TSAT PGS increased haemochromatosis likelihood (cumulative incidence: 45.3% vs. 23.3% [highest/lower quintile], p = 0.00001) but not liver disease. PGS for other iron biomarkers was not significantly associated with clinical outcomes. Rare heterozygous predicted loss-of-function variants in HFE increased haemochromatosis likelihood in non-C282Y homozygotes (aggregate OR = 14.8, 95% CI 4.7-41.1, p = 0.003), highlighting the importance of sequencing undiagnosed individuals to find rare causes of haemochromatosis.<h4>Conclusion</h4>Higher genetically predicted TSAT significantly increased risk of clinical outcomes in HFE C282Y homozygotes. Combined with modifiable lifestyle factors, genetic information could refine risk stratification and personalise iron monitoring, following validation.<h4>Impact and implications</h4>There is a pressing clinical need to understand the wide variation in clinical outcomes observed in HFE C282Y homozygotes. Higher genetically predicted TSAT significantly increased the risk of clinical outcomes, including liver and musculoskeletal complications, in HFE C282Y homozygotes, highlighting non-HFE genetic influence on disease penetrance. These results are relevant for physicians and researchers, because combining genetic factors (TSAT PGS) with demographic and lifestyle factors provided the highest prediction accuracy for haemochromatosis and related clinical outcomes. Practically, integrating polygenic risk assessments with existing patient care pathways could enhance precision therapies by enabling the earlier, targeted management of high-risk HFE C282Y homozygotes, although external validation of these predictive models is required before clinical adoption.",
-      "language": "en",
-      "relevance_score": 2.6,
-      "matched_aliases": [
-        "HFE C282Y"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
       "pmid": null,
-      "doi": "10.1101/2025.08.22.25334187",
-      "title": "Genetic and lifestyle modifiers of haemochromatosis-related clinical outcomes in HFE C282Y homozygotes: prospective cohort study in UK Biobank",
+      "doi": "10.64898/2026.08.19.26360796",
+      "title": "Radiographically identified vertebral fractures in haemochromatosis-associated HFE C282Y homozygotes in the UK Biobank",
       "journal": null,
-      "year": 2025,
-      "abstract": "<h4>Background</h4>  The iron overload disease haemochromatosis is primarily caused by HFE p.C282Y homozygosity, yet penetrance of clinical outcomes (including liver disease/cancer) varies. We estimated the effect of genetic and lifestyle factors on disease penetrance and expressivity in C282Y homozygotes. <h4>Methods</h4>  We analysed 2,893 C282Y homozygous UK Biobank participants (n=1,295 male). We ascertained haemochromatosis from medical records, liver disease/cancer, osteoarthritis, joint replacement surgeries, and dementia diagnoses. We derived polygenic scores (PGS) for iron biomarkers including hepcidin and transferrin saturation (TSAT). Sex-stratified logistic regression assessed associations with clinical outcomes. We used time-to-event regression estimating effects of age, lifestyle, and PGS. We estimated effects of rare HFE variants using whole genome sequencing data. <h4>Results</h4>  In male HFE C282Y homozygotes, higher TSAT PGS increased likelihood of diagnosis of haemochromatosis, and separately any clinical consequence (OR top-vs-bottom-PGS-quintile =1.83, 95%CI: 1.26-2.66, p=0.001). Cumulative incidence of assessed haemochromatosis clinical outcomes in men by age 80 was 64.5% (highest quintile) versus 51.6% (lowest) (p-value for difference=0.025). In females, TSAT PGS increased haemochromatosis likelihood (cumulative incidence: 45.3% vs. 23.3% [highest/lower quintile], p=0.00001) but not liver disease. PGS for other iron biomarkers were not significantly associated with clinical outcomes. Rare heterozygous predicted loss-of-function variants in HFE increased haemochromatosis likelihood in non-C282Y homozygotes (aggregate-OR=14.8, 95%CI 4.7-41.1, p=0.003), highlighting the importance of sequencing undiagnosed individuals to find rare causes of haemochromatosis. <h4>Conclusion</h4>  Higher genetically predicted transferrin saturation significantly increased risk of clinical outcomes in HFE C282Y homozygotes. Combined with modifiable lifestyle factors, genetic information could refine risk stratification and personalise iron monitoring, following validation.",
-      "language": "en",
-      "relevance_score": 2.6,
-      "matched_aliases": [
-        "HFE C282Y"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": null,
-      "doi": "10.1101/2025.03.18.25324165",
-      "title": "Chondrocalcinosis and the haemochromatosis linked<i>HFE</i>C282Y homozygous variant in the UK Biobank",
-      "journal": null,
-      "year": 2025,
-      "abstract": "<h4>Background</h4> C282Y genetic homozygosity is the main cause of the iron-overload disorder haemochromatosis. Musculoskeletal pain and arthropathy are common in haemochromatosis, but less is known about chondrocalcinosis (cartilage calcification) with the C282Y variant, especially in the community. We assessed knee chondrocalcinosis in iDXA (dual-energy X-ray absorptiometer) images from UK Biobank volunteers by HFE genotype. <h4>Methods</h4> Data were from 236 European genetic ancestry C282Y homozygotes and 236 age, sex, and BMI-matched controls with no C282Y alleles (48-80 years, mean 64.6, SD \u00b17.6). 435 of 472 participants had relevant left and right knee iDXA imaging. Evidence of chondrocalcinosis was assessed by an experienced reporting radiographer blind to genotype to ensure unbiased and objective evaluation. Logistic regression models were age, sex and BMI matched. <h4>Results</h4> Knee chondrocalcinosis was present in 15.9% (14/88) of C282Y homozygous males and <5.9% (<5/84) of males without variants (OR=7.76, 95% CI: 1.71\u201335.25, p=0.008). 57.1% (8/14) of the male homozygotes with knee chondrocalcinosis reported knee pain during the previous three months, but <28.6% also had a haemochromatosis diagnosis. In females, 6.0% (8/134) of C282Y homozygotes had knee chondrocalcinosis, vs <3.9% (<5/129) without variants. However, the odds of chondrocalcinosis were not significantly higher in C282Y homozygotes (OR=1.98, 95% CI: 0.58-6.76, p=0.273), therefore a larger sample size may be required to detect a smaller effect in female homozygotes. <h4>Conclusion</h4> In this community genotyped sample, male C282Y homozygotes had a markedly increased odds of knee chondrocalcinosis. Evaluation of serum ferritin levels to identify possible haemochromatosis may be justified in knee chondrocalcinosis management.",
-      "language": "en",
-      "relevance_score": 2.6,
-      "matched_aliases": [
-        "HFE C282Y"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41633988",
-      "doi": "10.1038/s41467-025-65511-7",
-      "title": "The landscape of hereditary haemochromatosis risk and diagnosis across the British Isles and Ireland.",
-      "journal": "Nature communications",
       "year": 2026,
-      "abstract": "Hereditary haemochromatosis is caused by pathogenic variants in the homoeostatic iron regulator gene HFE. Outcomes include liver cancer, cirrhosis and arthropathy, but penetrance is incomplete. Here, we use genetic data from >400,000 subjects to determine the genetic risk across 29 regions of the British Isles and Ireland. Northwest Irish and Outer Hebrideans are at the highest risk (1/54 - 1/62 carry the major risk genotype), Mainland Scots are also at increased risk (1/117), declining to 1/212 in Southern England. We also assessed the prevalence of clinically diagnosed haemochromatosis in >63 million people in NHS England and identified 70,365 cases. White Irish individuals have the highest prevalence (3.7x white British). Among white British, prevalence varied 11-fold from 1/1972 in parts of Kent to 1/177 in Liverpool. Discrepancies between genetic risks and prevalences of clinical diagnoses for Birmingham, Cumbria, Northumberland and Durham suggest under-diagnosis in these regions. We show heightened genetic risk of haemochromatosis in people of Northwest Irish and Hebridean ancestry and suggest health-economic modelling of community screening should be targeted to these priority areas.",
+      "abstract": "Purpose Haemochromatosis due to HFE -C282Y homozygosity can lead to excess iron absorption and is typically associated with liver malignancy, plus widespread arthritis. Recent evidence suggests that limb fractures are more common, but little is known about vertebral effects. This study investigated the association of vertebral compression fractures, assessed with intelligent dual-energy X-ray absorptiometry (iDXA), and HFE genotype in a large community cohort. Methods UK Biobank data from 227 European genetic ancestry C282Y homozygotes (mean 64.6 years) and 234 age, sex, and BMI-matched controls without common HFE haemochromatosis variants were included. Lateral vertebral assessment scans (iDXA, GE-Lunar) were acquired at imaging reassessment (2014-2020) and reviewed, blind to genotype, for radiological evidence of vertebral fracture. Matched logistic regression models assessed associations between C282Y homozygosity and vertebral fractures. Results 78 vertebral fractures (16.9%) were identified within 461 participants. Male C282Y homozygotes had increased odds of vertebral fracture (n=22/89, 24.7%) compared to participants without HFE alleles (n=9/90, 10.0%); Odds Ratio [OR]: 2.95, 95%CI: 1.28\u20136.85, p=0.01. The association persisted after excluding individuals with a diagnosis of haemochromatosis (OR: 3.37, 95% CI: 1.41\u20138.10, p=0.007). No excess fracture risk was observed in female C282Y homozygotes (n=23/138, 16.7%) vs those without HFE alleles (n=24/144, 16.7%); OR: 0.99, 95%CI: 0.53-1.87, p=1.00. Conclusion In this community-based imaging study, male HFE C282Y homozygotes had a markedly higher likelihood of vertebral fractures than those without HFE variants. These findings support further evaluation of vertebral fracture assessment in C282Y homozygous men to ensure prompt treatment to prevent future fracture if appropriate.",
       "language": "en",
-      "relevance_score": 2.6,
+      "relevance_score": 13.0,
       "matched_aliases": [
-        "HFE p.Cys282Tyr"
+        "HFE AND \"C282Y\""
       ],
+      "mentions_variant": true,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "40440589",
-      "doi": "10.1212/wnl.0000000000213743",
-      "title": "Haemochromatosis Genotypes and Incident Dementia in a Prospective Study of Older Adults.",
-      "journal": "Neurology",
-      "year": 2025,
-      "abstract": "<h4>Background and objectives</h4>Variants in the homeostatic iron regulator (<i>HFE</i>) gene are prevalent among individuals of European ancestry and have been linked to an increased risk of dementia. This study aimed to evaluate the effects of <i>HFE</i> p.Cys282Tyr and p.His63Asp variants on serum ferritin levels and the incidence of dementia in a cohort of initially healthy older adults.<h4>Method</h4>This prospective longitudinal study used data from the Aspirin in Reducing Events in the Elderly trial. Participants had no history of cardiovascular disease, dementia, or cognitive decline at enrollment. Genotyping for <i>HFE</i> p.Cys282Tyr and p.His63Asp variants was conducted using microarrays, and baseline serum ferritin concentrations were measured in peripheral blood samples. Dementia diagnoses were confirmed by an adjudication committee over a median follow-up of 6.4 years. Associations were evaluated using Cox proportional hazards models adjusted for related covariates.<h4>Results</h4>The study included 12,174 unrelated, healthy participants of European ancestry aged 70 years or older, comprising 5,583 men (45.9%) and 6,591 women (54.1%). The median age was 73.7 years (interquartile range [IQR]: 71.6-76.9) for men and 73.9 years (IQR: 71.7-77.5) for women. Compared with the wild-type group, men with p.Cys282Tyr+/+ (<i>p</i> = 0.048) and p.Cys282Tyr+/p.His63Asp + genotypes (<i>p</i> < 0.001) had significantly higher baseline ferritin levels. Women with p.His63Asp+/+ (<i>p</i> = 0.015) and p.Cys282Tyr+/p.His63Asp+ (<i>p</i> < 0.001) genotypes also exhibited elevated ferritin levels. No significant association was observed between baseline serum ferritin levels and dementia risk. However, men with p.His63Asp+/+ genotype had a significantly higher risk of incident dementia (adjusted hazard ratio = 2.39, 95% CI 1.25-4.57, <i>p</i> = 0.009) compared with those without <i>HFE</i> variations. This association was not observed in women.<h4>Discussion</h4>Among initially healthy older adults, <i>HFE</i> p.His63Asp homozygosity was associated with a higher risk of incident dementia in men but not women. These findings highlight a potential sex-specific genetic risk factor for dementia and warrant further research into the underlying mechanisms linking p.His63Asp and dementia.",
+      "pmid": "42971884",
+      "doi": "10.1016/j.ard.2026.10.3166",
+      "title": "The impact of HFE genotypes and iron loading on joint disease: evidence for HFE-associated arthropathy without genetic haemochromatosis.",
+      "journal": "Annals of the rheumatic diseases",
+      "year": 2026,
+      "abstract": "Objectives This study aims to determine the association of recognised HFE genotypes with arthropathy fulfilling European Alliance of Associations for Rheumatology (EULAR) haemochromatosis arthropathy (HA) classification criteria (CC), and the contributory role of iron loading. Methods We analysed 373 participants from the EULAR HA inception cohorts: group 1, C282Y homozygous with significant iron overload (n = 154); group 2A, C282Y homozygous without significant iron overload (n = 27); group 2B, other HFE genotypes irrespective of iron status (n = 72); group 3 (osteoarthritis/calcium pyrophosphate arthropathy controls without iron overload (n = 120). Group 2 were selected from rheumatology patients with persistent unexplained joint pain, potential HA, and/or pre-existing genotyping. Between-group comparisons and genotype-stratified analyses were performed. In group 2, associations among ferritin, transferrin saturation, and HA-CC fulfilment were assessed using regression analyses. Results HA-CC were fulfilled in 71.4% of group 1, 22.2% group 2A, 43.1% group 2B, and 6.7% group 3 (P < .001 all comparisons). Compared with group 3, group 2 demonstrated significantly higher prevalence of HA-CC fulfilment and 5 HA-CC features (P < .003 all items), including participants with H63D variants. Ferritin levels and transferrin saturation were not associated with HA-CC fulfilment odds ratio (OR) 1.000 per 1 \u00b5g/L increase, 95% CI: 1.000-1.001, P = .28; OR 0.98 per 1% increase, 95% CI: 0.96-1.01, P = .14, respectively). Conclusions A substantial proportion of individuals without haemochromatosis but carrying HFE genotypes fulfil EULAR HA-CC, without an association with ferritin levels or transferrin saturation. This supports a potential iron-independent contribution of HFE variants to arthropathy. Although 'haemochromatosis arthropathy' is found in people with genetic haemochromatosis, 'HFE associated arthropathy without genetic haemochromatosis' describes metacarpophalangeal and/or ankle joint disease with any HFE genotype.",
       "language": "en",
-      "relevance_score": 2.6,
+      "relevance_score": 13.0,
       "matched_aliases": [
-        "HFE p.Cys282Tyr"
+        "HFE AND \"C282Y\""
       ],
+      "mentions_variant": true,
       "is_case_report": false,
       "is_functional_study": false
     },
@@ -251,27 +55,13 @@
       "title": "Common conditions associated with hereditary haemochromatosis genetic variants: cohort study in UK Biobank.",
       "journal": "BMJ (Clinical research ed.)",
       "year": 2019,
-      "abstract": "<h4>Objective</h4>To compare prevalent and incident morbidity and mortality between those with the <i>HFE</i> p.C282Y genetic variant (responsible for most hereditary haemochromatosis type 1) and those with no p.C282Y mutations, in a large UK community sample of European descent.<h4>Design</h4>Cohort study.<h4>Setting</h4>22 centres across England, Scotland, and Wales in UK Biobank (2006-10).<h4>Participants</h4>451\u2009243 volunteers of European descent aged 40 to 70 years, with a mean follow-up of seven years (maximum 9.4 years) through hospital inpatient diagnoses and death certification.<h4>Main outcome measure</h4>Odds ratios and Cox hazard ratios of disease rates between participants with and without the haemochromatosis mutations, adjusted for age, genotyping array type, and genetic principal components. The sexes were analysed separately as morbidity due to iron excess occurs later in women.<h4>Results</h4>Of 2890 participants homozygous for p.C282Y (0.6%, or 1 in 156), haemochromatosis was diagnosed in 21.7% (95% confidence interval 19.5% to 24.1%, 281/1294) of men and 9.8% (8.4% to 11.2%, 156/1596) of women by end of follow-up. p.C282Y homozygous men aged 40 to 70 had a higher prevalence of diagnosed haemochromatosis (odds ratio 411.1, 95% confidence interval 299.0 to 565.3, P<0.001), liver disease (4.30, 2.97 to 6.18, P<0.001), rheumatoid arthritis (2.23, 1.51 to 3.31, P<0.001), osteoarthritis (2.01, 1.71 to 2.36, P<0.001), and diabetes mellitus (1.53, 1.16 to 1.98, P=0.002), versus no p.C282Y mutations (n=175\u2009539). During the seven year follow-up, 15.7% of homozygous men developed at least one incident associated condition versus 5.0% (P<0.001) with no p.C282Y mutations (women 10.1% <i>v</i> 3.4%, P<0.001). Haemochromatosis diagnoses were more common in p.C282Y/p.H63D heterozygotes, but excess morbidity was modest.<h4>Conclusions</h4>In a large community sample, <i>HFE</i> p.C282Y homozygosity was associated with substantial prevalent and incident clinically diagnosed morbidity in both men and women. As p.C282Y associated iron overload is preventable and treatable if intervention starts early, these findings justify re-examination of options for expanded early case ascertainment and screening.",
+      "abstract": "Objective To compare prevalent and incident morbidity and mortality between those with the HFE p.C282Y genetic variant (responsible for most hereditary haemochromatosis type 1) and those with no p.C282Y mutations, in a large UK community sample of European descent. Design Cohort study. Setting 22 centres across England, Scotland, and Wales in UK Biobank (2006-10). Participants 451 243 volunteers of European descent aged 40 to 70 years, with a mean follow-up of seven years (maximum 9.4 years) through hospital inpatient diagnoses and death certification. Main outcome measure Odds ratios and Cox hazard ratios of disease rates between participants with and without the haemochromatosis mutations, adjusted for age, genotyping array type, and genetic principal components. The sexes were analysed separately as morbidity due to iron excess occurs later in women. Results Of 2890 participants homozygous for p.C282Y (0.6%, or 1 in 156), haemochromatosis was diagnosed in 21.7% (95% confidence interval 19.5% to 24.1%, 281/1294) of men and 9.8% (8.4% to 11.2%, 156/1596) of women by end of follow-up. p.C282Y homozygous men aged 40 to 70 had a higher prevalence of diagnosed haemochromatosis (odds ratio 411.1, 95% confidence interval 299.0 to 565.3, P<0.001), liver disease (4.30, 2.97 to 6.18, P<0.001), rheumatoid arthritis (2.23, 1.51 to 3.31, P<0.001), osteoarthritis (2.01, 1.71 to 2.36, P<0.001), and diabetes mellitus (1.53, 1.16 to 1.98, P=0.002), versus no p.C282Y mutations (n=175 539). During the seven year follow-up, 15.7% of homozygous men developed at least one incident associated condition versus 5.0% (P<0.001) with no p.C282Y mutations (women 10.1% v 3.4%, P<0.001). Haemochromatosis diagnoses were more common in p.C282Y/p.H63D heterozygotes, but excess morbidity was modest. Conclusions In a large community sample, HFE p.C282Y homozygosity was associated with substantial prevalent and incident clinically diagnosed morbidity in both men and women. As p.C282Y associated iron overload is preventable and treatable if intervention starts early, these findings justify re-examination of options for expanded early case ascertainment and screening.",
       "language": "en",
-      "relevance_score": 2.6,
+      "relevance_score": 13.0,
       "matched_aliases": [
         "HFE AND (\"Hereditary haemochromatosis type 1\")"
       ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "42005156",
-      "doi": "10.7759/cureus.105412",
-      "title": "Irony of Iron Overload: Hereditary Hemochromatosis Complicated by Alcoholic Hepatitis, Gastrointestinal Bleeding, and Intramuscular Hematoma.",
-      "journal": "Cureus",
-      "year": 2026,
-      "abstract": "Hereditary hemochromatosis (HH) is an autosomal recessive disorder characterized by excessive iron absorption and accumulation. The\u00a0<i>HFE</i>\u00a0gene C282Y mutation is most commonly implicated, while the H63D variant is less penetrant and rarely causes significant iron overload. However, alcohol use accelerates hepatic iron accumulation and worsens liver injury, creating a complex interplay between genetic and environmental factors. A 47-year-old woman with chronic heavy alcohol use presented with progressive jaundice and generalized weakness. Laboratory evaluation revealed markedly elevated aspartate aminotransferase (AST) of 542 U/L, alanine aminotransferase (ALT) of 185 U/L, total bilirubin of 22.2 mg/dL, and ferritin of 17,741 ng/mL. Imaging demonstrated hepatomegaly with coarse echotexture suggestive of cirrhosis. Genetic testing identified heterozygosity for the H63D variant of the <i>HFE</i> gene. She was initially treated for severe alcoholic hepatitis with oral prednisolone based on an elevated Maddrey's Discriminant Function (MDF) score of 73.4; however, therapy was discontinued after the Lille score exceeded 0.45 at day 7, indicating poor response to corticosteroids. Her hospital course was complicated by recurrent gastrointestinal (GI) bleeding due to esophageal ulceration, esophageal varices, portal hypertensive gastropathy, and a Dieulafoy lesion requiring endoscopic clipping and band ligation. She also developed a large intramuscular hematoma in the left vastus lateralis muscle, requiring interventional drainage and multiple blood transfusions. She was ultimately discharged to a subacute rehabilitation facility for alcohol detoxification with plans for close outpatient follow-up with gastroenterology\u00a0and hepatology. This case highlights the paradoxical coexistence of extreme hyperferritinemia with severe anemia in advanced liver disease complicated by recurrent hemorrhage. The markedly elevated ferritin likely reflected a combination of hepatic inflammation, alcohol-related injury, and dysregulated iron metabolism rather than primary genetic hemochromatosis. Although the H63D variant alone rarely leads to significant clinical disease, chronic alcohol use may contribute to worsening hepatic dysfunction and iron imbalance. Additionally, the presence of multiple GI bleeding sources and a spontaneous intramuscular hematoma illustrates the complex hemostatic disturbances associated with advanced cirrhosis. Early recognition of atypical bleeding manifestations in patients with decompensated liver disease is essential to guide timely intervention and improve clinical outcomes.",
-      "language": "en",
-      "relevance_score": 2.6,
-      "matched_aliases": [
-        "HFE AND (\"case report\" OR mutation OR variant)"
-      ],
+      "mentions_variant": true,
       "is_case_report": false,
       "is_functional_study": false
     },
@@ -283,88 +73,335 @@
       "year": 2026,
       "abstract": "Non-transfusional iron overload (IOL) in hereditary spherocytosis (HS) is poorly documented compared with other red blood cell disorders. We studied 13 HS adults with confirmed IOL to identify potential genetic factors. Using a next-generation sequencing panel of 46 genes related to HS, anaemia and iron metabolism, we found no association between IOL and the genes involved in HS nor the HFE:p.(Cys282Tyr) variant responsible for hereditary haemochromatosis. However, potential genetic factors contributing to IOL were identified in some patients, including variants in HJV (haemojuvelin), SLC40A1 (ferroportin), PKLR (pyruvate kinase), ABCG5 and ABCB8, highlighting the need for larger studies.",
       "language": "en",
-      "relevance_score": 2.47,
+      "relevance_score": 12.94,
       "matched_aliases": [
-        "HFE Cys282Tyr"
+        "HFE AND \"Cys282Tyr\""
       ],
+      "mentions_variant": true,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "41488822",
-      "doi": "10.14740/gr2100",
-      "title": "&lt;i&gt;HFE&lt;/i&gt;-C282Y/C282Y Hemochromatosis Patients Have Lower Serum Transferrin and Strong Negative Correlations Between Iron, Ferritin, and Transferrin Saturation Versus Transferrin Compared With &lt;i&gt;HFE&lt;/i&gt;-wt/wt Wild-Type Subjects.",
-      "journal": "Gastroenterology research",
-      "year": 2025,
-      "abstract": "<h4>Background</h4><i>HFE</i>-C282Y/C282Y hemochromatosis patients have lower serum transferrin levels than normal individuals, but the reason for this discrepancy has drawn little scientific attention and remains unclarified. The objective of this study was to examine transferrin levels and their correlations with other biochemical iron status markers in Danish patients with the C282Y/C282Y variant and compare with corresponding correlations in a population of healthy Danes with the <i>HFE</i>-wt/wt genotype.<h4>Methods</h4>The study comprised 21 patients (11 men) who completed a questionnaire about age, number of years with hemochromatosis, and at least 10 consecutive blood sample results, including ferritin, iron, transferrin and transferrin saturation (TSAT). The control group consisted of 958 persons (441 men).<h4>Results</h4>The findings were comparable in both genders: 1) All but one patient had significantly lower transferrin levels than controls; 2) Serum iron and ferritin showed negative correlations with transferrin; 3) TSAT displayed strong negative correlations with transferrin; 4) Positive correlations were present between iron and ferritin, iron and TSAT, and ferritin and TSAT.<h4>Conclusions</h4>Hemochromatosis patients had lower transferrin levels than controls, contributing to a higher TSAT; the explanation for this remains unsolved. Patients displayed negative correlations between iron and ferritin vs. transferrin, as well as negative correlations between TSAT and transferrin, suggesting that high TSAT levels may accelerate the degradation of transferrin. In <i>HFE</i>-patients, transferrin metabolism is not clarified, and the potential influence of the C282Y/C282Y variant is unknown. Contrary to \"normal\" metabolism, which is primarily regulated by iron levels, many patients maintain low transferrin and high TSAT even after iron depletion. It would be valuable to explore whether this decrease in transferrin reflects reduced hepatic synthesis or increased degradation. There is a need for further investigation of this important dilemma in <i>HFE</i>-hemochromatosis.",
+      "pmid": "12464008",
+      "doi": "10.1042/bj20021607",
+      "title": "The haemochromatosis protein HFE induces an apparent iron-deficient phenotype in H1299 cells that is not corrected by co-expression of beta 2-microglobulin.",
+      "journal": "The Biochemical journal",
+      "year": 2003,
+      "abstract": "HFE, an atypical MHC class I type molecule, has a critical, yet still elusive function in the regulation of systemic iron metabolism. HFE mutations are linked to hereditary haemochromatosis type 1, a common autosomal recessive disorder of iron overload. Most patients are homozygous for a C282Y point mutation that abrogates the interaction of HFE with beta(2)-microglobulin (beta(2)M) and, thus, impairs its proper processing and expression on the cell surface. An H63D substitution is also associated with disease. To investigate the function of HFE we have generated clones of human H1299 lung cancer cells that express wild-type, C282Y or H63D HFE under the control of a tetracycline-inducible promoter. Consistent with earlier observations in other cell lines, the expression of wild-type or H63D, but not C282Y, HFE induces an apparent iron-deficient phenotype, manifested in the activation of iron-regulatory protein and concomitant increase in transferrin receptor levels and decrease in ferritin content. This phenotype persists in cells expressing wild-type HFE after transfection with a beta(2)M cDNA. Whereas endogenous beta(2)M is sufficient for the presentation of at least a fraction of chimeric HFE on the cell surface, this effect is stimulated by approx. 2.8-fold in beta(2)M transfectants. The co-expression of exogenous beta(2)M does not significantly affect the half-life of HFE. These results suggest that the apparent iron-deficient phenotype elicited by HFE is not linked to beta(2)M insufficiency.",
       "language": "en",
-      "relevance_score": 2.0,
+      "relevance_score": 12.5,
       "matched_aliases": [
-        "HFE C282Y"
+        "HFE AND (\"Hereditary haemochromatosis type 1\")"
       ],
+      "mentions_variant": true,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "38392579",
-      "doi": "10.3390/jpm14020145",
-      "title": "Towards Personalized Treatment in Haemophilia: The Role of Genetic Factors in Iron and Heme Control to Identify Patients at Risk for Haemophilic Arthropathy.",
-      "journal": "Journal of personalized medicine",
-      "year": 2024,
-      "abstract": "The treatment landscape for haemophilia is changing rapidly, creating opportunities for personalized treatment. As major morbidity is still caused by haemophilic arthropathy, understanding the factors affecting joint damage and joint damage progression might lead to more individualized treatment regimens. We investigated the association of <i>HFE</i> mutations or <i>HMOX1</i> polymorphisms affecting iron/heme handling with radiographic joint damage in 252 haemophilia patients (severe and moderate). Although iron levels and transferrin saturation were significantly increased in the 95 patients with an <i>HFE</i> mutation, neither carrying this mutation nor the <i>HMOX1</i> polymorphism was associated with radiographic joint damage, and the same was true after adjustment for well-known factors associated with arthropathy. In conclusion, this study does not support the hypothesis that <i>HFE</i> mutations or <i>HMOX1</i> polymorphisms can be used to predict the development of haemophilic arthropathy.",
-      "language": "en",
-      "relevance_score": 2.0,
-      "matched_aliases": [
-        "HFE Cys282Tyr"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41513126",
-      "doi": "10.1016/j.amjms.2026.01.004",
-      "title": "Macrocyte subpopulations in hemochromatosis probands with HFE p.C282Y homozygosity: Clinical and laboratory associations.",
-      "journal": "The American journal of the medical sciences",
+      "pmid": null,
+      "doi": "10.64898/2026.12.17.774900",
+      "title": "Unfolded Protein Response signalling promotes the proteasomal degradation of deglycosylated forms of the misfolding HFE-C282Y protein",
+      "journal": null,
       "year": 2026,
-      "abstract": "<h4>Background</h4>The elevated average mean corpuscular volume (MCV) of adults with hemochromatosis and HFE p.C282Y (rs1800562) homozygosity is incompletely understood.<h4>Methods</h4>We retrospectively measured percentages of small (100.0-109.9 fL) and large (110.0-200.0 fL) macrocytes in automated hematology analyzer erythrocyte volume histograms of hemochromatosis probands with p.C282Y homozygosity and iron overload without cirrhosis. We evaluated associations of small and large macrocyte percentages with age, sex, body mass index (BMI), daily alcohol consumption, diabetes, hemochromatosis arthropathy, transferrin saturation (TS), and serum ferritin (SF) at diagnosis.<h4>Results</h4>There were 69 probands (46 men, 23 women) of mean age 49 \u00b1 15 y. Median BMI was 27.5 kg/m<sup>2</sup> (16.9, 46.3). Ten probands (14.5%) had diabetes and seven (10.1%) had arthropathy. Mean TS, SF, and MCV were 81 \u00b1 14%, 791 \u00b1 480 \u00b5g/L, and 95.5 \u00b1 4.1 fL, respectively. Mean small and large macrocyte percentages were 17.9 \u00b1 14.3 % and 31.3 \u00b1 8.2 %, respectively. Correlations of small and large macrocyte percentages with age were significant (r<sub>69</sub> = 0.3937; p = 0.0008 and r<sub>69</sub> = 0.2634; p = 0.0288, respectively). The mean small macrocyte percentage of 11 probands who reported daily alcohol consumption was greater than that of the 58 other probands (20.6 \u00b1 2.9 % and 17.4 \u00b1 4.4 %, respectively; p = 0.0070). The correlation of large macrocyte percentages with TS was significant (r<sub>69</sub> = 0.2661; p = 0.0271). Linear regressions confirmed these positive associations: small macrocyte percentages with age (p = 0.0012) and daily alcohol consumption (p = 0.0355); and large macrocyte percentages with age (p = 0.0306) and TS (p = 0.0247).<h4>Conclusions</h4>In HFE p.C282Y homozygotes, small macrocyte percentages are associated with age and daily alcohol consumption and large macrocyte percentages are associated with age and TS.",
+      "abstract": "The ubiquitously expressed membrane glycoprotein HFE is a key iron regulatory protein that competitively binds to the Type 1 transferrin receptor (TfR1) to inhibit the cellular uptake of iron loaded holo-transferrin. Trafficking to the cell surface requires interactions with the \u03b22 microglobulin protein and a misfolding HFE-C282Y variant that is unable to form the heterodimer, is retained in the endoplasmic reticulum (ER). Here we show that unfolded protein response (UPR) signalling is associated with increased detection of deglycosylated forms of the protein in transfected HEK293T cells. Although these deglycosylated variants are preferentially targetted for proteasomal degradation, we noted that glycosylation deficient mutants were not. This suggested that proteasomal degradation is actively linked to the processes of deglycosylation and retrotranslocation, and we demonstrate that steady state levels of HFE-C282Y were increases by selective inhibition of PNGase or through use of a mutant form of p97. Therefore, while the misfolding HFE-C282Y protein is less stable than the wild-type protein, our study suggests that deglycosylated forms of the mutant are the preferred substrate for proteasomal degradation compared to the fully glycosylated protein.",
       "language": "en",
-      "relevance_score": 2.0,
+      "relevance_score": 12.0,
       "matched_aliases": [
-        "HFE p.C282Y"
+        "HFE AND \"C282Y\""
       ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "43223834",
+      "doi": "10.1080/03630269.2026.2778439",
+      "title": "Common HFE Gene Variants in the Turkish Population: A Cohort Analysis and Literature Review Based on 5,258 Individuals Undergoing Exome Sequencing (CES/WES).",
+      "journal": "Hemoglobin",
+      "year": 2026,
+      "abstract": "Hereditary hemochromatosis (HH) is an autosomal recessive disorder mainly caused by variants in the HFE gene, leading to systemic iron overload. While population-based carrier frequencies of HFE variants are well established in Northern Europeans, data from non-European populations, including Turkey, remain limited. We retrospectively analyzed clinical exome (CES) or whole-exome sequencing (WES) data of 5,258 individuals referred to our center for diagnostic genetic testing between 2020 and 2025. Variant calling was performed for four common HFE variants (C282Y, H63D, S65C, and R71*). The frequencies of variants were compared with public databases and previous Turkish cohorts. A narrative literature review was performed for studies examining HFE gene variants in Turkish cohorts. Among 5,258 individuals, the most frequent variant was p.H63D (heterozygous: n = 1,250, 23.77%; homozygous: n = 95, 1.81%). The p.C282Y variant was rare (heterozygous: n = 67, 1.27%; homozygous: n = 2, 0.04%). S65C was found only in the heterozygous state (n = 35, 0.67%) and R71* in a single heterozygous individual (0.02%). In this Turkish clinical sequencing cohort, HFE variant distribution differs markedly from that in Celtic and Northern European populations, with high H63D and low C282Y allele frequencies. These findings highlight the need for population-specific screening programs and exploration of non-HFE variants in HH pathogenesis.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND \"C282Y\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42962819",
+      "doi": "10.1016/j.clinre.2026.102962",
+      "title": "Study of the prevalence of hereditary hemochromatosis (HFE) and secondary causes of hyperferritinemia in patients treated in a bloodletting programme.",
+      "journal": "Clinics and research in hepatology and gastroenterology",
+      "year": 2026,
+      "abstract": "Introduction Phlebotomy is the cornerstone of treatment for patients with hereditary hemochromatosis (HH) (C282Y/C282Y). Its role in patients with hyperferritinaemia (HF) and moderate iron overload remains controversial. In recent years, HF due to metabolic syndrome and obesity has increased significantly. Aims and methods To study the causes and indications for bloodletting in patients undergoing treatment at our hospital's Gastroenterology Department and to determine the prevalence of HH and compare iron profiles between patients with confirmed HH and patients with other causes of HF. Results A total of 179 patients were included. There were 48 women and 131 men. The median age was 55. In the homozygous C282Y group, it was 49.5, and in the rest, it was 60 (p: 0.0019), requiring earlier treatment in the HH group. The indication for bloodletting was correct (HH with significant hepatic iron overload) in 48% of cases. HFE mutations: C282Y/C282Y 70 (39.55%), C282Y/H63D 50 (28.25%). Patients with metabolic syndrome and hyperferritinaemia (33%) were placed on a bloodletting program. Obesity (BMI>30) was present in 37.76% of patients. A significant alcohol consumption was present in 38.22% of patients. In the MRI study, only 25.50% of patients had elevated iron overload (>80 mmol/g), with 47.65% having moderate overload (>36<80). LIC was significantly higher in C282Y/C282Y patients (101.22 vs 51.98) (p: 0.0000). Laboratory: Serum ferritin (p:0.0268), IST (p:0.0000) and Fe (p:0.0000) values were significantly higher in patients with HH (C282Y/C282Y). Conclusion We must re-evaluate patients undergoing chronic bloodletting, as a high percentage do not benefit from it.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND \"C282Y\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "43202273",
+      "doi": "10.7759/cureus.119782",
+      "title": "When Alcohol Was Not the Whole Story: Hereditary Hemochromatosis in a Patient With Decompensated Cirrhosis.",
+      "journal": "Cureus",
+      "year": 2026,
+      "abstract": "Hereditary hemochromatosis (HH) is an inherited disorder of iron regulation that can cause progressive iron accumulation and hepatic injury. Alcohol-associated liver disease may produce overlapping clinical and biochemical findings and obscure recognition of a coexisting genetic condition. We describe a 66-year-old man with long-standing heavy alcohol consumption who presented with progressive fatigue, weakness, abdominal discomfort, and marked distention. Examination revealed ascites and bilateral lower-extremity edema. Laboratory evaluation showed macrocytic anemia, thrombocytopenia, elevated aminotransferases, and hypoalbuminemia; imaging demonstrated cirrhotic liver morphology and large-volume ascites. Paracentesis removed 5 L of fluid, with a serum-ascites albumin gradient of 1.6 g/dL and a polymorphonuclear leukocyte count of 18 cells/\u03bcL. Iron studies revealed serum iron of 182 \u03bcg/dL, transferrin saturation of 64%, and ferritin of 970 ng/mL. Subsequent HFE testing identified C282Y homozygosity, supporting HH. Hematology follow-up was arranged, and therapeutic phlebotomy was reportedly initiated, but treatment details and objective long-term follow-up data were unavailable. This case emphasizes the importance of evaluating coexisting causes of chronic liver disease rather than attributing all findings to alcohol exposure alone.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND \"C282Y\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42559859",
+      "doi": "10.1111/ejh.70285",
+      "title": "Hyperferritinemia: Pathophysiology, Etiologies, and Diagnostic Approach.",
+      "journal": "European journal of haematology",
+      "year": 2026,
+      "abstract": "Objectives Hyperferritinemia is common in adults, yet most lack true iron overload. Confusion among metabolic, inflammatory, genetic, and reactive causes drives under-investigation and over-treatment, compounded by SGLT2 inhibitors and, less certainly, GLP-1 receptor agonists. We synthesize the hepcidin-ferroportin axis as the unifying mechanism and a transferrin saturation (TSAT)-guided pathway for workup. Methods Narrative review with structured PubMed, Embase, and Cochrane searches through April 2026, written to address the SANRA quality domains. Results Ferritin above 10 000 \u03bcg/L flags hemophagocytic lymphohistiocytosis (HLH), although the often-cited 90%/96% performance is pediatric; adult HLH-2004 or HScore \u2265 169 reach 82%-95% sensitivity and 60%-94% specificity, lower in ICU populations. The Valenti consensus on metabolic hyperferritinemia is partially validated against clinical outcomes in cohorts applying its grading. A TSAT-guided pathway directs workup toward HFE genotyping, hepatic MRI, or metabolic evaluation; soluble transferrin receptor (sTfR) and the sTfR/log-ferritin index complement ferritin in distinguishing iron deficiency from anemia of inflammation, though sTfR is itself influenced by inflammation. Conclusions The hepcidin-ferroportin axis unifies adult hyperferritinemia under TSAT-guided evaluation, though the algorithm does not capture diabetes risk in C282Y homozygosity. SGLT2 inhibitors alter ferritin interpretation; GLP-1 receptor agonists may do so, though dedicated human evidence remains insufficient. Both warrant documentation at review.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND \"C282Y\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42217717",
+      "doi": "10.1016/j.clinbiochem.2026.111146",
+      "title": "Choosing wisely-directed HFE testing improves diagnostic yield and test utilization in hereditary hemochromatosis.",
+      "journal": "Clinical biochemistry",
+      "year": 2026,
+      "abstract": "Background Appropriate laboratory test utilization is essential for sustainable clinical and laboratory practice. HFE-associated hereditary hemochromatosis is a common cause of iron overload in individuals of Northern European ancestry and is primarily associated with the p.(Cys282Tyr, C282Y) variant and, less frequently, p.(His63Asp, H63D). In 2019, Choosing Wisely Canada (CWC) recommended restricting HFE genotyping to patients with elevated ferritin and transferrin saturation (>45%) or a documented family history. We evaluated the impact of implementing these criteria at the point of order entry, on test utilization and diagnostic yield. Methods We retrospectively compared HFE genotyping data from three years before (June 2019-June 2022) and three years after (June 2022-June 2025) CWC implementation in a tertiary-care molecular diagnostics laboratory. Results Post-implementation, overall testing volume decreased by 40%. Despite reduced volume, detection of clinically significant genotypes increased substantially: C282Y homozygotes increased from 7.6% to 14.8% (+95%), and C282Y/H63D compound heterozygotes increased from 5.8% to 9.1% (+57%). Conclusions Implementation of CWC-based pre-analytical criteria significantly improved diagnostic yield while reducing unnecessary testing. These findings support guideline-directed HFE genotyping as an effective laboratory stewardship strategy in clinical biochemistry and genetics.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND \"Cys282Tyr\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42376730",
+      "doi": "10.1177/19450265261464225",
+      "title": "Estimates of European Ancestry in U.S. Hispanics Using HFE p.C282Y (c.845G>A; rs1800562), a Highly Informative Autosomal Marker.",
+      "journal": "Genetic testing and molecular biomarkers",
+      "year": 2026,
+      "abstract": "Background We estimated European ancestry in U.S. Hispanics using HFE p.C282Y (c.845G > A; rs1800562), a highly informative autosomal marker of European ancestry. Methods We tabulated published p.C282Y allele frequencies in U.S. Hispanic control/population region/city cohorts. We assumed that Hispanics inherited p.C282Y from European ancestors only. We defined European ancestry (M) of each cohort as the quotient of its published p.C282Y frequency by the published aggregate p.C282Y frequency in Iberian Spaniards. We compared the present average region/city values of M and the aggregate M with previous European ancestries of U.S. Hispanics estimated using multiple ancestry-informative markers (AIMs). Results There were 14,472 Hispanics (nine region/city cohorts; aggregate p.C282Y frequency 0.0176 [509/28,944] [95% confidence interval: 0.0159, 0.0189]). There were 12,297 Spaniards (34 population/control cohorts; aggregate p.C282Y frequency 0.0291 (716/24,594) [0.0271, 0.0313]). Nine region/city estimates of M differed 2.6-fold: Alabama 1.0000, California/Irvine 0.5395, California/Oakland 0.6186; California/San Diego 0.9381; Connecticut 0.6873; District of Columbia 0.3883; Hawaii 0.6976; New York 0.4330; and Oregon 1.0000. The average of these nine region/city estimates of M was 0.7003. The aggregate estimate of M in the present 14,472 Hispanics was 0.6048 [0.5369, 0.6728]. The range of estimated European ancestries in 29,365 Hispanics in eight previous studies that used multiple AIMs was 0.502-0.683. Conclusions European ancestry in U.S. Hispanics estimated using p.C282Y frequencies varies across regions/cities. The average nine region/city and aggregate European ancestry estimates in the present U.S. Hispanics are similar to those in eight previous studies that used multiple AIMs.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND \"c.845G>A\"",
+        "rs1800562"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": null,
+      "doi": "10.20944/preprints202601.0419.v1",
+      "title": "A Decreasing North-to-South Gradient of HFE p.C282Y (rs1800562) Allele Frequencies in Iberia: An Analysis of 33 Population/Control Cohorts",
+      "journal": null,
+      "year": 2026,
+      "abstract": "Background: We sought to analyze the geographic distribution of HFE p.C282Y (homeostatic iron regulator c.845G>A; rs1800562) allele frequencies in Iberia. Methods: We analyzed published population/control cohorts of 50 or more subjects in mainland Spain and mainland Portugal and determined whether or not the p.C282Y genotypes in each cohort deviated from Hardy-Weinberg equilibrium (HWE) proportions. We defined combined p.C282Y allele frequencies from Spain and Portugal as representative of Iberia. We computed linear regressions (Pearson\u2019s correlations) of allele frequencies vs. latitudes and longitudes of cohort recruitment sites, defined significant regressions as allele frequency gradients, and mapped regional allele frequencies. Results: There were 33 Iberian cohorts: 24 Spanish (12,082 subjects; 10 autonomous communities) and 9 Portuguese (1024 subjects; five administrative regions). p.C282Y genotypes in one of 33 cohorts (3.0%) deviated significantly from HWE proportions. Aggregate allele frequency in Iberia was 0.0291 (762/26,212) [95% confidence interval: 0.0271, 0.0312]. The correlation of allele frequencies vs. latitudes in Iberia was significant (r33 = 0.4129; p = 0.0152). The correlation of allele frequencies vs. longitudes was not significant (r33 = -0.0118; p = 0.9552). The range of 15 regional allele frequencies in Iberia was 0.0068 (Murcia) to 0.5000 (Galicia). Frequencies were highest in regions adjacent to the north and northwest coasts (Cantabria, Galicia, Norte) and lowest in the south (Algarve, Murcia). Conclusions: There is a significant decreasing linear north-to-south gradient of HFE p.C282Y allele frequencies in Iberia. p.C282Y allele frequencies are highest in regions adjacent to the north and northwest coasts.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND \"c.845G>A\"",
+        "rs1800562"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": null,
+      "doi": "10.64898/2025.12.19.25342681",
+      "title": "HFE p.C282Y (rs1800562) allele frequencies in 34 population/control cohorts in Iberia",
+      "journal": null,
+      "year": 2025,
+      "abstract": "Background HFE p.C282Y (c.845G>A; rs1800562) is a common missense mutation in persons of European ancestry, but we found no comprehensive tabulation of p.C282Y allele frequencies in Iberia. Methods We performed computerized and manual searches to identify evaluable reports of p.C282Y alleles in population/control cohorts \u226550 subjects in Iberia. We tabulated numbers of subjects, nominal geographic sites of cohort recruitment, cohort characteristics, corresponding latitudes and longitudes, and p.C282Y allele frequencies [95% confidence intervals]. We computed the aggregate p.C282Y allele frequencies of mainland Spain and mainland Portugal and compared the aggregate frequencies using the Chi-square test (two-tailed). Using combined mainland Spain and mainland Portugal data, we computed the aggregate p.C282Y allele frequency in Iberia. Results We identified 25 cohorts in mainland Spain (12,297 subjects; 11 of the 15 autonomous communities) and nine cohorts in mainland Portugal (1,024 subjects; each of the five administrative regions). Cohorts were recruited in this region: latitude 43.4619 \u2013 37.2299\u00b0 N; longitude -9.1366 \u2013 2.1899\u00b0 W. The range of p.C282Y allele frequencies in the 34 cohorts was 0.0000 to 0.0517. The aggregate p.C282Y allele frequency in mainland Spain was 0.0291 (716/24,594) [0.0271, 0.0313] and that in mainland Portugal was 0.0303 (62/2048) [0.0237, 0.0386] (p = 0.8343). The aggregate p.C282Y allele frequency in Iberia was 0.0292 (778/26,642) [0.0272, 0.0313]. Conclusions We conclude that the aggregate HFE p.C282Y allele frequencies in mainland Spain and mainland Portugal do not differ significantly. The aggregate p.C282Y allele frequency of 34 population/control cohorts (13,321 subjects, 16 geographic regions) in Iberia is 0.0292.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND \"c.845G>A\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "41898815",
+      "doi": "10.3390/genes17030277",
+      "title": "A Decreasing North-to-South Gradient of HFE p.C282Y (rs1800562) Allele Frequencies in Iberia: An Analysis of 34 Population/Control Cohorts.",
+      "journal": "Genes",
+      "year": 2026,
+      "abstract": "Background: We sought to analyze the geographic distribution of HFE p.C282Y (homeostatic iron regulator c.845G>A; rs1800562) allele frequencies in Iberia. Methods: We analyzed published population/control cohorts of 50 or more subjects in mainland Spain and mainland Portugal and determined whether or not the p.C282Y genotypes in each cohort deviated from Hardy-Weinberg equilibrium (HWE) proportions. We defined combined p.C282Y allele frequencies from Spain and Portugal as representative of Iberia. We computed linear regressions (Pearson's correlations) of allele frequencies vs. latitudes and longitudes of cohort recruitment sites, defined significant regressions as allele frequency gradients, and mapped regional allele frequencies. Results: There were 34 Iberian cohorts: 25 Spanish (12,297 subjects; 11 autonomous communities) and 9 Portuguese (1024 subjects; five administrative regions). p.C282Y genotypes in one of 34 cohorts (2.9%) deviated significantly from HWE proportions. Aggregate allele frequency in Iberia was 0.0292 (778/26,642) [95% confidence interval: 0.0272, 0.0313]. The correlation of allele frequencies with latitude in Iberia was significant (r34 = 0.4184; p = 0.0138). The correlation of allele frequencies with longitude was not significant (r34 = 0.0014; p = 0.9936). The range of 16 regional allele frequencies in Iberia was 0.0068 (Murcia) to 0.5000 (Galicia). Frequencies were highest in regions adjacent to the north and northwest coasts (Cantabria, Galicia, Norte) and lowest in the south (Algarve, Murcia). Conclusions: There is a significant decreasing linear north-to-south gradient of HFE p.C282Y allele frequencies in Iberia. p.C282Y allele frequencies are highest in regions adjacent to the north and northwest coasts.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND \"c.845G>A\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42869229",
+      "doi": "10.1016/j.tjnut.2026.101890",
+      "title": "Dietary Heme Iron Intake and Common Hemochromatosis Homeostatic Iron Regulator (HFE) Polymorphisms Have Similar Associations with Brain Magnetic Resonance Imaging Phenotypes: A UK Biobank Cohort Study.",
+      "journal": "The Journal of nutrition",
+      "year": 2026,
+      "abstract": "Background Brain iron accumulation is associated with aging and neurodegeneration, but how individual genetics and dietary iron intake affect brain iron is not well understood. Hemochromatosis is a genetic disorder arising from single-nucleotide polymorphisms (SNPs) in the homeostatic iron regulator (HFE) gene, causing iron overload and brain iron accumulation, and is associated with accelerated brain aging. Objectives This cross-sectional study examined how dietary iron intake and hemochromatosis-associated SNPs are associated with brain magnetic resonance imaging (MRI) phenotypes sensitive to iron. Methods We used a subset of the UK Biobank (n = 24,223 participants) to investigate associations between dietary heme and nonheme iron intake (dietary predictors), HFE SNPs rs1799945 and rs1800562 (genetic predictors), and brain quantitative susceptibility mapping (QSM) and T2\u2217 MRI phenotypes (primary outcomes) using multiple regression. We also investigated associations of HFE SNPs and dietary intake with hemoglobin, anemia risk, and MRI-derived liver iron levels as markers of systemic iron status. We compared brain QSM for rs1799945 and rs1800562 homozygotes and rs1799945/rs1800562 compound heterozygotes relative to control genotype subjects without either HFE SNP using analysis of covariance and Tukey-Kramer post hoc testing. Significance was set at a false discovery rate (FDR) of <0.05. Results Intake of dietary heme iron and both HFE SNPs were associated with increased QSM and decreased T2\u2217 MRI intensities (FDR < 0.05), a pattern associated with increased brain iron levels. Nonheme iron intake was associated with a slight, but statistically significant, decrease in QSM and an increase in T2\u2217 intensity, which is consistent with less brain iron. Both SNPs and heme iron intake were associated with higher hemoglobin and MRI-derived liver iron levels. Adjusted mean QSM intensity was generally highest for rs1800562 homozygotes and mostly higher in rs1799945 homozygotes and rs1799945/rs1800562 compound heterozygotes compared with the control genotype. Conclusions Dietary heme iron intake and SNPs linked to hemochromatosis are associated with altered brain MRI intensities consistent with elevated brain iron.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "rs1800562"
+      ],
+      "mentions_variant": true,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
       "pmid": "41901670",
       "doi": "10.3390/medicina62030589",
-      "title": "&lt;i&gt;HFE&lt;/i&gt; p.C282Y Polymorphism and Risk of Metabolic Syndrome Components: Systematic Review and Meta-Analysis.",
+      "title": "HFE p.C282Y Polymorphism and Risk of Metabolic Syndrome Components: Systematic Review and Meta-Analysis.",
       "journal": "Medicina (Kaunas, Lithuania)",
       "year": 2026,
-      "abstract": "<i>Background and Objectives</i>: Metabolic syndrome is a common condition associated with a higher risk of diabetes and cardiovascular disease. Altered iron metabolism, especially iron overload, may play a role in the development of insulin resistance, hypertension, and other metabolic abnormalities. Although the p.C282Y polymorphism of the <i>HFE</i> gene affects iron regulation and may contribute to these metabolic changes, previous studies have reported inconsistent findings, thus highlighting the need for a comprehensive meta-analysis. <i>Materials and Methods</i>: A systematic literature search was performed in PubMed, Scopus, and Web of Science to examine the associations between the <i>HFE</i> p.C282Y polymorphism and components of metabolic syndrome. Observational studies were included if they compared the frequencies of diabetes, hypertension, and abdominal obesity, as well as levels of triglycerides and high-density lipoprotein cholesterol, between carriers and non-carriers of the p.C282Y variant. <i>Results</i>: A total of 17 studies were included in the meta-analysis, and the pooled analysis demonstrated no significant association between the <i>HFE</i> p.C282Y polymorphism and diabetes, hypertension, triglyceride levels, or HDL cholesterol levels under the codominant model. Similarly, analyses performed using the homozygous model did not reveal any statistically significant associations. <i>Conclusions</i>: This meta-analysis found no statistically significant association between the <i>HFE</i> p.C282Y polymorphism and any of the considered components of metabolic syndrome under the examined genetic models.",
+      "abstract": "Background and Objectives: Metabolic syndrome is a common condition associated with a higher risk of diabetes and cardiovascular disease. Altered iron metabolism, especially iron overload, may play a role in the development of insulin resistance, hypertension, and other metabolic abnormalities. Although the p.C282Y polymorphism of the HFE gene affects iron regulation and may contribute to these metabolic changes, previous studies have reported inconsistent findings, thus highlighting the need for a comprehensive meta-analysis. Materials and Methods: A systematic literature search was performed in PubMed, Scopus, and Web of Science to examine the associations between the HFE p.C282Y polymorphism and components of metabolic syndrome. Observational studies were included if they compared the frequencies of diabetes, hypertension, and abdominal obesity, as well as levels of triglycerides and high-density lipoprotein cholesterol, between carriers and non-carriers of the p.C282Y variant. Results: A total of 17 studies were included in the meta-analysis, and the pooled analysis demonstrated no significant association between the HFE p.C282Y polymorphism and diabetes, hypertension, triglyceride levels, or HDL cholesterol levels under the codominant model. Similarly, analyses performed using the homozygous model did not reveal any statistically significant associations. Conclusions: This meta-analysis found no statistically significant association between the HFE p.C282Y polymorphism and any of the considered components of metabolic syndrome under the examined genetic models.",
       "language": "en",
-      "relevance_score": 2.0,
+      "relevance_score": 12.0,
       "matched_aliases": [
-        "HFE p.C282Y"
+        "rs1800562"
       ],
+      "mentions_variant": true,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "41768868",
-      "doi": "10.14740/jh2155",
-      "title": "Mean Corpuscular Volume in &lt;i&gt;HFE&lt;/i&gt; p.C282Y/p.H63D Compound Heterozygotes With High Iron Phenotypes: Clinical and Laboratory Associations.",
-      "journal": "Journal of hematology",
+      "pmid": "42656915",
+      "doi": "10.1002/mco2.70153",
+      "title": "Genetic Association Studies in Hepatocellular Carcinoma: Systematic Meta-Analyses, a Comprehensive Field Synopsis, and Epidemiological Evidence.",
+      "journal": "MedComm",
       "year": 2026,
-      "abstract": "<h4>Background</h4>The aim of this study was to define the relationships between mean corpuscular volume (MCV) and 12 clinical and laboratory variables in <i>HFE</i> p.C282Y (rs1800562)/p.H63D (rs1799945) compound heterozygotes.<h4>Methods</h4>We retrospectively studied self-reported non-Hispanic white adult compound heterozygotes with transferrin saturation (TS) > 50% and serum ferritin (SF) > 300 \u00b5g/L (men) or TS > 45% and SF > 200 \u00b5g/L (women) who participated in primary care-based screening. In post-screening evaluations, we excluded participants with anemia, pregnancy, or medication use that increases MCV. We defined heavy alcohol intake as > 28 g/day in men and > 14 g/day in women. We determined associations of MCV with the following clinical and laboratory variables: age, sex, body mass index (BMI), diabetes, daily intakes of heme, non-heme, and supplemental iron, daily intakes of alcohol, swollen or tender second/third metacarpophalangeal (MCP) joints, reports of therapeutic phlebotomy, TS, and SF.<h4>Results</h4>There were 74 participants (37 men, 37 women) of mean age 59 \u00b1 12 (SD) years. Mean screening TS and SF were 65\u00b113% and 529 \u00b1 169 \u00b5g/L (men) and 59 \u00b1 14% and 376 \u00b1 195 \u00b5g/L (women). Post-screening values did not differ significantly. Mean MCV was 95.7 \u00b1 4.0 fL. There was a negative correlation of MCV with BMI (P = 0.0488) and positive correlations of MCV with age (P = 0.0098), daily heme iron intake (P = 0.0333), and daily alcohol intake (P = 0.0113). Mean MCVs of 19 participants with and 55 without heavy alcohol intake were 97.8 \u00b1 3.8 fL and 95.0 \u00b1 3.9 fL, respectively; P = 0.0074). Linear regression on MCV confirmed positive associations with age (P = 0.0064) and daily alcohol intake (P = 0.0151). MCV was not significantly associated with sex, diabetes, daily intakes of non-heme and supplemental iron, swollen or tender second/third MCP joints, reports of therapeutic phlebotomy, TS, or SF.<h4>Conclusion</h4>MCV in <i>HFE</i> p.C282Y/p.H63D compound heterozygotes with high iron phenotypes is positively associated with age and daily alcohol intake, after adjustment for other variables.",
+      "abstract": "Associations between various genetic variants and the risk of hepatocellular carcinoma (HCC) have been extensively explored but produced contradictory results. The aim of the present systematic meta-analysis was to determine and validate genetic variants that are associated with HCC risk. Two-step literature searches of PubMed, Embase, Web of Science, and Google Scholar databases and various meta-analyses were performed, and a comprehensive field synopsis and epidemiological evidence were provided. A total of 20,081 publications were identified, of which 830 were deemed eligible for inclusion. Eventually, 36 variants in 27 genes were identified to be associated with HCC risk. Moreover, cumulative epidemiological evidence of an association was graded as moderate for nine variants in eight genes (ESR1 rs2234693, GRP78 rs430397, HLA-DP rs3077, HLA-DQ rs2856718, MnSOD rs4880, TNF\u03b1 rs361525, HFE rs1800562 and rs1799945, and UGT1A7 High/Low) and strong for three variants in three genes (IL-1B rs1143627, COL18A1 rs7499, and NQO1 rs1800566); HFE rs1800562 was deemed to have a false-positive association. Thus, 11 variants in 11 genes were identified to be associated with HCC risk. This synopsis helps elucidate the mechanisms of carcinogenesis of HCC and provides insights into the early diagnosis and novel treatments of HCC by targeting those potential genes.",
       "language": "en",
-      "relevance_score": 2.0,
+      "relevance_score": 12.0,
       "matched_aliases": [
-        "HFE p.C282Y"
+        "rs1800562"
       ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": null,
+      "doi": "10.21203/rs.3.rs-9114391/v1",
+      "title": "HFE Genotype and Neurodegeneration: An Updated Systematic Review and Structured Evidence Synthesis with Four-Stratum Architecture",
+      "journal": null,
+      "year": 2026,
+      "abstract": "Abstract Background: Common variants in the homeostatic iron regulator gene HFE, principally p.Cys282Tyr (C282Y; rs1800562) and p.His63Asp (H63D; rs1799945), alter systemic iron handling and may influence neurodegeneration through disrupted brain iron homeostasis. Prior meta-analyses produced heterogeneous effect estimates and did not systematically examine sex as an effect modifier. Objectives: To synthesize evidence across four strata defined by design class and inferential scope: Stratum 1A, Alzheimer disease case-control studies; Stratum 1B, Parkinson disease case-control studies; Stratum 2, prospective cohort studies; and Stratum 3, genetic causal inference via GWAS and Mendelian randomization. Quantitative Updating Scope. No stratum contains an executed updated pooled meta-analysis. Stratum 1A (Alzheimer disease) is presented as structured narrative integration because primary study-level data for the foundational Lin 2011 corpus are not available for re-analysis. Stratum 1B (Parkinson disease) was planned for formal updated pooling, but the eligible meta-analyses used incompatible genetic models across partially overlapping study pools and the largest genetic study did not provide a poolable odds ratio; Stratum 1B is therefore also a structured evidence summary. Stratum 2 is not pooled due to cohort overlap. Stratum 3 is narrative. Methods: Systematic search of PubMed, Embase, and Web of Science (inception to February 2026). Eligible studies reported HFE genotype in relation to neurodegenerative outcomes in adults of European ancestry. All four strata were synthesized as structured evidence summaries; no formal updated pooled meta-analysis was executed because compatible primary study-level data were not available in any stratum. Results: Eleven reports were included across four strata. In Stratum 1A, the Lin 2011 synthesis (22 studies; 4,365 cases / 8,652 controls) found no C282Y association and a modest protective H63D signal (allele contrast OR=0.902, 95% CI 0.819-0.994). Tisato 2018 (276 AD cases / 1,086 controls) reported a borderline protective C282Y direction (unadjusted OR=0.41; adjusted OR=0.48, 95% CI 0.22-1.04). These sources are not combined. In Stratum 1B, two 2015 meta-analyses produced discordant C282Y findings and the largest genetic study (Saini 2021; 14,671 PD cases) found no HFE association with PD. In Stratum 2, male C282Y homozygotes in the UK Biobank showed elevated incident dementia (Atkins 2021: HR=1.83, 95% CI 1.23-2.72) and excess morbidity and mortality (Lucas 2024). Male H63D homozygotes in the ASPREE trial showed elevated incident dementia (Yu 2025: HR=2.39, 95% CI 1.25-4.57). Associations were absent in female homozygotes across all analyses. In Stratum 3, Mendelian randomization supported causal brain iron effects on non-Alzheimer dementia and Parkinson disease but not Alzheimer disease (Casanova 2024). Conclusions: Prospective cohort evidence supports a sex-specific elevated dementia risk among male HFE homozygotes. These findings are hypothesis-generating and do not support modification of clinical screening or treatment guidelines. Any consideration of iron depletion for neurodegeneration prevention would require independent replication of the male-specific signal, dementia subtype resolution, and demonstration of mechanistic modifiability.",
+      "language": "en",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "rs1800562"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "41342034",
+      "doi": "10.52787/agl.v53i2.303",
+      "title": "[Hereditary Hemochromatosis].",
+      "journal": "Acta gastroenterologica Latinoamericana",
+      "year": 2023,
+      "abstract": "Hereditary or genetic hemochromatosis is a group of disorders in which different mutations lead to iron overload affecting different organs and systems. This disease left to its natural history can cause cirrhosis, hepatocarcinoma, diabetes mellitus and arthropathies, among other pathologies. The involvement of one or more components of the hepcidin-ferroportin axis of the iron metabolism system is the common denominator of the different types of hereditary hemochromatosis. The HFE C282Y gene mutation is the most frequently detected mutation in Northern European patients and offspring. Diagnosis is based on the biochemical phenotype, magnetic resonance imaging showing hepatic iron overload and detection of the HFE C282Y mutation, in the absence of other comorbidities. However, in South America, the HFE C282Y gene mutation is rare, which changes the algorithm for diagnosing the disease. The treatments of choice, which can reverse the involvement of organs affected by iron overload, are phlebotomies or erythropheresis.",
+      "language": "es",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND LANG:spa"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "37507250",
+      "doi": "10.1016/j.revmed.2023.07.002",
+      "title": "[Diagnosis and treatment of iron overload].",
+      "journal": "La Revue de medecine interne",
+      "year": 2023,
+      "abstract": "Etiological investigation of hyperferritinemia includes a full clinical examination, with the measurement of waist circumference, and simple biological tests including transferrin saturation. The classification between hyperferritinemia without iron overload (inflammation, excessive alcohol intake, cytolysis, L-ferritin mutation) or with iron overload is then relatively easy. Dysmetabolic iron overload syndrome is the most common iron overload disease and is defined by an unexplained serum ferritin level elevation associated with various metabolic syndrome criteria and mild hepatic iron content increase assessed by magnetic resonance imaging. Bloodlettings are often poorly tolerated without clear benefit. Type 1 genetic hemochromatosis (homozygous C282Y mutation on the HFE gene) leads to iron accumulation through an increase of dietary iron absorption due to hypohepcidinemia. More than 95% of hemochromatosis are type 1 hemochromatosis but the phenotypic expression is highly variable. Elastography is recommended to identify advanced hepatic fibrosis when serum ferritin exceeds 1000\u03bcg/L. Life expectancy is normal when bloodlettings are started early. Ferroportin gene mutation is an autosomal dominant disease with generally moderate iron overload. Chelators are used in iron overload associated with anaemia (myelodysplastic syndromes or transfusion-dependent thalassemia). Chelation is initiated when hepatic iron content exceeds 120\u03bcmol/g. Deferasirox is often used as first-line therapy, but deferiprone may be of interest despite haematological toxicity (neutropenia). Deferoxamine (parenteral route) is the treatment of choice for severe iron overload or emergency conditions.",
+      "language": "fr",
+      "relevance_score": 12.0,
+      "matched_aliases": [
+        "HFE AND LANG:fre"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "12170286",
+      "doi": null,
+      "title": "[Hereditary hemochromatosis].",
+      "journal": "Revista de gastroenterologia del Peru : organo oficial de la Sociedad de Gastroenterologia del Peru",
+      "year": 2001,
+      "abstract": "Hereditary hemochromatosis is an inherited autosomal recessive disease, associated to a mutation in the recently described HFE gene, which is located on the short arm of chromosome 6. The product of this gene combines with the beta-2-microglobulin and the ferritin receptor, and regulates the iron absorption in the small intestine crypt cells. It is possible that the mutation may cause the increased iron uptake by the intestinal cells. The disease is very much common in men after the forties, and its expression is influenced by concomitant alcoholism, iron rich diet, oral and parenteral iron administration, menstrual blood loss or abnormal hemorrhages, blood donations, pregnancy, lactation, and iron malabsorption clinical conditions, like celiac disease. Many patients are asymptomatic, and the diagnosis may be suspected by hepatomegaly of unknown cause, abnormal iron metabolism tests, increased serum aminotransferase levels, diabetes mellitus, and anonymous arthropathy. Less commonly hereditary hemochromatosis presented by symptoms and signs of chronic liver disease, or by the classic triad described by Trousseau skin pigmentation, hepatomegaly and diabetes mellitus. The diagnosis is confirmed by the increased serum ferritin levels and transferrin saturation, and the stainable iron in hepatocytes, measured by scale devised by Scheuer et al, or the measurement of the hepatic iron. The C282Y mutation was found in 64 to 100% of patients; eventually, subjects with hepatic iron overload identical to hereditary hemochromatosis has no mutation, and homozygous for the C282Y mutation do not express iron overload. Iron is best and quickly removed by weekly or twice-weekly phlebotomy of 500 ml, containing approximately 250 mg iron. One to 3 years of weekly phlebotomy may be required to reduce stores to normal. As a guide to long-term maintenance therapy, is recommended phlebotomy every 3 months and the serum ferritin level should be maintained by less than 50 ng/ml.",
+      "language": "pt",
+      "relevance_score": 11.5,
+      "matched_aliases": [
+        "HFE AND LANG:por"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "29223935",
+      "doi": null,
+      "title": "[Iron intake and HFE gen in male adults from Buenos Aires].",
+      "journal": "Medicina",
+      "year": 2017,
+      "abstract": "Excess iron (Fe) intake in subjects carrying certain mutations in the HFE gene may result in Fe overload. To estimate risk of Fe overload, 166 male blood donors (19-65 years) from Buenos Aires city were investigated. Daily Fe intake (FeI), hem Fe intake, and Fe intake from SO4Fe enriched flours were estimated (SARA Computer Program and Food Composition Table, USDA). Serum ferritin and transferrin saturation were determined; criteria for Fe overload was serum ferritin > 300 ng/ml and transferrin saturation = 50%. HFE genotypes C282Y, H63D and S65C were analyzed by PCR-RFLP in blood samples. No participant presented FeI lower than the estimated average requirement (6 mg Fe/day) and 3.0% was over the upper level (45 mg Fe/day). Hem Fe and Fe from flour enrichment were 9.4% and 47.7% of daily Fe intake, respectively. A significant association was observed between the increase in serum ferritin (ng/ml) and the increase in FeI (p = 0.0472); 2.3% of the donors presented serum ferritin > 300 ng/ml and transferrin saturation = 50%. Genotypes associated with hereditary hemochromatosis (H63D, S65C and C282Y) were found in 29.3% of the donors. The percentage of transferrin saturation was higher in subjects carrying mutation than in wild type subjects (p = 0.0167). Although penetrance of hereditary hemochromatosis in the studied group was only 1.2%, an excessive Fe intake could enhance adverse effects in individuals unaware of any family history of Fe overload.",
+      "language": "es",
+      "relevance_score": 11.5,
+      "matched_aliases": [
+        "HFE AND LANG:spa"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "17228846",
+      "doi": null,
+      "title": "[Heterozygosis H63D in patients with steatohepatitis and chronic hepatitis C].",
+      "journal": "La Clinica terapeutica",
+      "year": 2006,
+      "abstract": "Objective Classic hereditary hemochromatosis is an autosomal recessive iron-overload disorder associated with mutation of the HFE gene. The homozygous genetic defect predisposes to a chain of events that may culminate in severe damage in multiple organs. Pathologic implications of heterozygous defect are still questionable; in fact since these individuals may have slight increases in intra-cellular iron, it has been questioned whether this would enhance damage from other diseases. We investigated whether steatohepatitis and chronic hepatitis C can be worsened by heterozygosis for C282Y and H63D. Patients and methods We investigated 216 subjects with Steatohepatitis and/or chronic hepatitis C diagnosed by ultrasonography and liver biopsy with histological assessment compared with 110 healthy subjects. In all subjects we performed Saturated Transferrine, Plasma Ferritin and the research of HFE mutation by a Real Time Method. A statistical analysis was performed. Results A H63D mutation was present in 32/108 patients with Steatohepatitis, in 30/108 patients with chronic hepatitis C and in 22/110 healthy subjects. A C282Y mutation was present in 2/108 patients with chronic hepatitis C, in 4/108 with steatohepatitis and in 2/108 healthy subjects. No significant difference was present about incidence of this mutation between pathological and healthy subjects. No significant differences have observed between pathological groups and normal group about the degree of histological damage. Conclusions Our study revealed that steatohepatitis and chronic hepatitis C cannot be worsened by heterozygosis for C282Y and H63D.",
+      "language": "it",
+      "relevance_score": 11.5,
+      "matched_aliases": [
+        "HFE AND LANG:ita"
+      ],
+      "mentions_variant": true,
       "is_case_report": false,
       "is_functional_study": false
     }
-  ],
-  "alias_hash": "73367c902483b7e5"
+  ]
 }

@@ -1,0 +1,802 @@
+{
+  "count": 15,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "metadata": {
+        "accession": "G3DSA:1.10.238.10",
+        "name": "EF-hand",
+        "source_database": "cathgene3d",
+        "type": "homologous_superfamily",
+        "integrated": "IPR011992",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 6,
+                  "end": 88,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "4gukA01",
+              "score": 9.3e-06
+            },
+            {
+              "fragments": [
+                {
+                  "start": 90,
+                  "end": 248,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "3sjsA01",
+              "score": 1.8e-10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "G3DSA:1.50.40.10",
+        "name": "Mitochondrial carrier domain",
+        "source_database": "cathgene3d",
+        "type": "homologous_superfamily",
+        "integrated": "IPR023395",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 323,
+                  "end": 609,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "4c9qA00",
+              "score": 1.2e-83
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "IPR002048",
+        "name": "EF-hand domain",
+        "source_database": "interpro",
+        "type": "domain",
+        "integrated": null,
+        "member_databases": {
+          "profile": {
+            "PS50222": "EF-hand calcium-binding domain profile"
+          },
+          "cdd": {
+            "cd00051": "EFh"
+          },
+          "pfam": {
+            "PF13202": "EF hand",
+            "PF13499": "EF-hand domain pair",
+            "PF13833": "EF-hand domain pair",
+            "PF13405": "EF-hand domain",
+            "PF00036": "EF hand domain"
+          },
+          "smart": {
+            "SM00054": "EF-hand, calcium binding motif"
+          }
+        },
+        "go_terms": [
+          {
+            "identifier": "GO:0005509",
+            "name": "calcium ion binding",
+            "category": {
+              "code": "F",
+              "name": "molecular_function"
+            }
+          }
+        ]
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 87,
+                  "end": 122,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "IPR002067",
+        "name": "Mitochondrial carrier protein",
+        "source_database": "interpro",
+        "type": "family",
+        "integrated": null,
+        "member_databases": {
+          "prints": {
+            "PR00784": "MTUNCOUPLING",
+            "PR00926": "MITOCARRIER"
+          }
+        },
+        "go_terms": [
+          {
+            "identifier": "GO:0055085",
+            "name": "transmembrane transport",
+            "category": {
+              "code": "P",
+              "name": "biological_process"
+            }
+          }
+        ]
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 331,
+                  "end": 344,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 344,
+                  "end": 358,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 393,
+                  "end": 413,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 441,
+                  "end": 459,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 483,
+                  "end": 501,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 527,
+                  "end": 549,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "IPR011992",
+        "name": "EF-hand domain pair",
+        "source_database": "interpro",
+        "type": "homologous_superfamily",
+        "integrated": null,
+        "member_databases": {
+          "ssf": {
+            "SSF47473": "EF-hand"
+          },
+          "cathgene3d": {
+            "G3DSA:1.10.238.10": "EF-hand"
+          }
+        },
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 6,
+                  "end": 278,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "IPR018108",
+        "name": "Mitochondrial carrier protein, transmembrane region",
+        "source_database": "interpro",
+        "type": "repeat",
+        "integrated": null,
+        "member_databases": {
+          "profile": {
+            "PS50920": "Solute carrier (Solcar) repeat profile"
+          },
+          "pfam": {
+            "PF00153": "Mitochondrial carrier protein"
+          }
+        },
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 326,
+                  "end": 418,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 426,
+                  "end": 510,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 518,
+                  "end": 607,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "IPR023395",
+        "name": "Mitochondrial carrier protein domain superfamily",
+        "source_database": "interpro",
+        "type": "homologous_superfamily",
+        "integrated": null,
+        "member_databases": {
+          "cathgene3d": {
+            "G3DSA:1.50.40.10": "Mitochondrial carrier domain"
+          },
+          "ssf": {
+            "SSF103506": "Mitochondrial carrier"
+          }
+        },
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 323,
+                  "end": 609,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "IPR051028",
+        "name": "Mitochondrial Solute Carrier",
+        "source_database": "interpro",
+        "type": "family",
+        "integrated": null,
+        "member_databases": {
+          "panther": {
+            "PTHR45678": "Mitochondrial Solute Carrier"
+          }
+        },
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 259,
+                  "end": 662,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PF00153",
+        "name": "Mitochondrial carrier protein",
+        "source_database": "pfam",
+        "type": "repeat",
+        "integrated": "IPR018108",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 329,
+                  "end": 417,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00153",
+              "score": 3.7e-21
+            },
+            {
+              "fragments": [
+                {
+                  "start": 427,
+                  "end": 510,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00153",
+              "score": 1.2e-12
+            },
+            {
+              "fragments": [
+                {
+                  "start": 519,
+                  "end": 607,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00153",
+              "score": 1.6e-24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PR00926",
+        "name": "MITOCARRIER",
+        "source_database": "prints",
+        "type": "family",
+        "integrated": "IPR002067",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 331,
+                  "end": 344,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00926",
+              "score": 39.58
+            },
+            {
+              "fragments": [
+                {
+                  "start": 344,
+                  "end": 358,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00926",
+              "score": 49.18
+            },
+            {
+              "fragments": [
+                {
+                  "start": 393,
+                  "end": 413,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00926",
+              "score": 22.95
+            },
+            {
+              "fragments": [
+                {
+                  "start": 441,
+                  "end": 459,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00926",
+              "score": 26.75
+            },
+            {
+              "fragments": [
+                {
+                  "start": 483,
+                  "end": 501,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00926",
+              "score": 27.87
+            },
+            {
+              "fragments": [
+                {
+                  "start": 527,
+                  "end": 549,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00926",
+              "score": 22.67
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PS50222",
+        "name": "EF-hand calcium-binding domain profile",
+        "source_database": "profile",
+        "type": "domain",
+        "integrated": "IPR002048",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 87,
+                  "end": 122,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50222",
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PS50920",
+        "name": "Solute carrier (Solcar) repeat profile",
+        "source_database": "profile",
+        "type": "domain",
+        "integrated": "IPR018108",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 326,
+                  "end": 418,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50920",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 426,
+                  "end": 510,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50920",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 518,
+                  "end": 606,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50920",
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PTHR45678",
+        "name": "Mitochondrial Solute Carrier",
+        "source_database": "panther",
+        "type": "family",
+        "integrated": "IPR051028",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 259,
+                  "end": 662,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "PTHR45678:SF12",
+              "score": 0,
+              "subfamily": {
+                "accession": "PTHR45678:SF12",
+                "name": "ELECTROGENIC ASPARTATE_GLUTAMATE ANTIPORTER SLC25A13, MITOCHONDRIAL"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SSF103506",
+        "name": "Mitochondrial carrier",
+        "source_database": "ssf",
+        "type": "homologous_superfamily",
+        "integrated": "IPR023395",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 328,
+                  "end": 603,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0048588",
+              "score": 1.96e-79
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SSF47473",
+        "name": "EF-hand",
+        "source_database": "ssf",
+        "type": "homologous_superfamily",
+        "integrated": "IPR011992",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q9ujs0",
+          "protein_length": 675,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 11,
+                  "end": 157,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "0049906",
+              "score": 1.58e-19
+            },
+            {
+              "fragments": [
+                {
+                  "start": 159,
+                  "end": 278,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "0041808",
+              "score": 2.82e-08
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -20,7 +20,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -55,7 +54,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -118,7 +116,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -157,7 +154,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -213,7 +209,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -269,7 +264,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -304,7 +298,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -316,7 +309,7 @@
               ],
               "representative": false,
               "model": "PF01734",
-              "score": 1.2e-19
+              "score": 2.4e-14
             }
           ]
         }
@@ -339,7 +332,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -351,7 +343,7 @@
               ],
               "representative": false,
               "model": "PS51635",
-              "score": 0
+              "score": null
             }
           ]
         }
@@ -374,7 +366,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -386,7 +377,7 @@
               ],
               "representative": true,
               "model": "PTHR12406:SF22",
-              "score": 3.4e-100,
+              "score": 4.7e-100,
               "subfamily": {
                 "accession": "PTHR12406:SF22",
                 "name": "1-ACYLGLYCEROL-3-PHOSPHATE O-ACYLTRANSFERASE PNPLA3"
@@ -413,7 +404,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [

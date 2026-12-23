@@ -1,11 +1,14 @@
 {
-  "gtex": null,
-  "hpa": null,
-  "reactome": [],
+  "gtex": 12.5545,
+  "reactome": [
+    "Recycling of bile acids and salts",
+    "Synthesis of bile acids and bile salts via 7alpha-hydroxycholesterol",
+    "Defective ABCB11 causes PFIC2 and BRIC2"
+  ],
   "kegg": [
-    "Endocrine resistance - Homo sapiens (human)",
-    "ABC transporters - Homo sapiens (human)",
-    "Bile secretion - Homo sapiens (human)",
-    "Cholesterol metabolism - Homo sapiens (human)"
+    "Endocrine resistance",
+    "ABC transporters",
+    "Bile secretion",
+    "Cholesterol metabolism"
   ]
 }

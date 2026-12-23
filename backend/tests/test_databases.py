@@ -1,7 +1,9 @@
 import pytest
 
 from backend.pipeline.annotate import parse_hgvs_p, pick_transcript
-from backend.pipeline.databases import faf95, select_clinvar, summarise_gnomad
+from backend.pipeline import databases
+from backend.pipeline.annotate import transcript_structure
+from backend.pipeline.databases import coverage_at, faf95, select_clinvar, summarise_gnomad
 from backend.pipeline.literature import build_queries, mentions, rank, variant_names
 from shared.schemas import LiteratureHit, VariantInput, VEPAnnotation
 
@@ -90,8 +92,35 @@ def test_subgroups_are_not_counted_as_populations():
 
 
 def test_absent_from_gnomad():
-    g = summarise_gnomad(None)
-    assert not g.found and g.af_global is None
+    g = summarise_gnomad(None, 0.98)
+    assert not g.found and g.af_global is None and g.covered == 0.98
+    assert "98% of people" in g.notes
+
+
+def test_coverage_is_read_at_the_variant_not_nearby():
+    def body(**kw):
+        return {"data": {"region": {"coverage": kw}}}
+    exome = [{"pos": 99, "over_20": 1}, {"pos": 100, "over_20": 0.1}]
+    assert coverage_at(body(exome=exome, genome=[{"pos": 100, "over_20": 0.9}]), 100) == 0.9
+    assert coverage_at(body(exome=exome, genome=None), 100) == 0.1
+    assert coverage_at(body(exome=[], genome=[]), 100) == 0
+
+
+async def test_failed_coverage_lookup_keeps_the_answer_but_marks_it(monkeypatch):
+    async def post(query, variables):
+        if "region" in query:
+            raise ConnectionError("down")
+        return {"data": {"variant": None}, "errors": [{"message": "Variant not found"}]}
+    monkeypatch.setattr(databases, "_gnomad_post", post)
+    body = await databases._gnomad_variant(H1069Q)
+    assert body["error"] and "covered" not in body
+
+
+def test_clinvar_dates_and_conditions_are_readable():
+    slim = databases._slim_clinvar({"germline_classification": {
+        "last_evaluated": "2026/11/01 00:00",
+        "trait_set": [{"trait_name": "Wilson disease"}, {"trait_name": "not provided"}]}})
+    assert (slim["last_evaluated"], slim["conditions"]) == ("2026-11-01", ["Wilson disease"])
 
 
 def test_faf95_matches_the_poisson_bound():
@@ -146,3 +175,12 @@ def test_the_same_change_in_another_protein_is_dropped():
 
 def test_no_gene_no_search():
     assert build_queries(VEPAnnotation()) == []
+
+
+@pytest.mark.parametrize("strand, exons", [(1, [[1, 100], [201, 300]]), (-1, [[201, 300], [1, 100]])])
+def test_exon_lengths_follow_the_reading_direction(strand, exons):
+    t = transcript_structure({"strand": strand, "exons": exons, "cds": [91, 250]})
+    assert (t.exon_lengths, t.cds_length, t.last_junction) == ([100, 100], 60, 100)
+    assert t.cds_start == (90 if strand == 1 else 50)
+    assert t.coding_bases(1) == ((1, 10) if strand == 1 else (1, 50))
+    assert t.coding_bases(2) == ((11, 60) if strand == 1 else (51, 60))

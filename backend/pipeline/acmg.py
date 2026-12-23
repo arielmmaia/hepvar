@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import re
 
+from backend.pipeline.genes import panel_entry
 from shared.schemas import (
     ACMGCriterion, ACMGNotAssessed, ACMGResult, ClinVarRecord, EvidencePacket, GnomadFreq, VEPAnnotation,
 )
@@ -40,9 +41,14 @@ BA1_FREQUENCY = 0.05
 # group, so these are HepVar's own cautious defaults.
 BS1_FREQUENCY = 0.01
 PM2_FREQUENCY = {"recessive": 1e-4, "other": 1e-5}
+# Also ours: a variant counts as absent only where most people in gnomAD were read 20 times.
+PM2_COVERAGE = 0.8
 
 NMD_CONSEQUENCES = {"stop_gained", "frameshift_variant"}
 SPLICE_SITE = {"splice_donor_variant", "splice_acceptor_variant"}
+NEAR_SPLICE = {"intron_variant", "splice_region_variant", "splice_polypyrimidine_tract_variant",
+               "splice_donor_region_variant", "splice_donor_5th_base_variant"}
+NMD_DISTANCE = 50  # a stop closer than this to the last exon junction does not destroy the transcript
 LENGTH_CHANGE = {"inframe_insertion", "inframe_deletion", "stop_lost"}
 
 NEEDS_PATIENT_DATA = [
@@ -62,16 +68,16 @@ def posterior(points: int) -> float:
     return odds * PRIOR / ((odds - 1) * PRIOR + 1)
 
 
-def label_for(points: int) -> str:
+def label_for(points: int, benign_lines: int = 2) -> str:
     if points >= 10:
         return "Pathogenic"
     if points >= 6:
         return "Likely Pathogenic"
     if points <= -7:
         return "Benign"
-    # The points paper puts "Likely Benign" at -1. The 2015 guideline asks for at least two
-    # supporting lines, and one weak prediction is thin ground for reassurance, so we do too.
-    if points <= -2:
+    # The points paper puts "Likely Benign" at -1, the 2015 guideline asks for two supporting
+    # lines. One weak prediction is thin ground for reassurance, so at -1 we require both.
+    if points <= -2 or (points == -1 and benign_lines >= 2):
         return "Likely Benign"
     return "VUS"
 
@@ -114,8 +120,13 @@ def _population(s: _Score, ann: VEPAnnotation, freq: GnomadFreq | None, inherita
         return
     recessive = "AR" in inheritance
     if not freq.found:
-        s.add("PM2", SUPPORTING, "Not seen in gnomAD v4.1. Counted as supporting only, per ClinGen: "
-                                 "most rare variants are harmless.")
+        if freq.covered is not None and freq.covered >= PM2_COVERAGE:
+            s.add("PM2", SUPPORTING, "Not seen in gnomAD v4.1, where this position was sequenced well. Counted as "
+                                     "supporting only, per ClinGen: most rare variants are harmless.")
+        else:
+            why = ("how well this position was sequenced could not be checked" if freq.covered is None else
+                   f"only {freq.covered:.0%} of people there were read at least 20 times at this position")
+            s.add("PM2", SUPPORTING, f"Not seen in gnomAD v4.1, but {why}, so it may have been missed.", applied=False)
         return
     if freq.grpmax_af is None:
         s.notes.append("Too few people were sequenced at this position in gnomAD to judge its frequency.")
@@ -167,25 +178,64 @@ def _loss_of_function(s: _Score, ev: EvidencePacket, ann: VEPAnnotation, panel: 
     elif kind == "start_lost":
         s.add("PVS1", SUPPORTING, "Removes the start codon. Translation often restarts further along, so ClinGen "
                                   "allows only supporting strength unless an expert shows otherwise.")
-    elif kind in SPLICE_SITE:
-        s.add("PVS1", STRONG, f"Destroys an essential splice site in {gene}. Kept at strong because HepVar does not "
-                              "work out whether the resulting transcript stays in frame.")
     else:
+        weight, text = _splice_site(ann, gene) if kind in SPLICE_SITE else _new_stop(ann, gene)
+        if weight:
+            s.add("PVS1", weight, text)
+        else:
+            s.notes.append(text)
+
+
+def _new_stop(ann: VEPAnnotation, gene: str) -> tuple[int, str]:
+    """A nonsense or frameshift variant: is the transcript destroyed, or a shortened protein made?"""
+    what, t = f"A {ann.consequence.replace('_', ' ')} in exon {ann.exon or '?'} of {gene}", ann.structure
+    position = (ann.aa_change or {}).get("position")
+    if t is None or not position:
         number, _, total = (ann.exon or "").partition("/")
-        if not number or number != total:
-            text = f"A {readable} in exon {ann.exon or '?'} of {gene}. The transcript should be destroyed, and losing {gene} causes disease."
-            if number.isdigit() and total.isdigit() and int(number) == int(total) - 1:
-                text += (" Check the position: if the new stop falls in the last 50 bases of this second-to-last "
-                         "exon, the transcript survives and the strength should be lower.")
-            s.add("PVS1", VERY_STRONG, text)
-            return
-        length = (ev.uniprot or {}).get("length")
-        position = (ann.aa_change or {}).get("position")
-        lost = (length - position + 1) / length if length and position else None
-        strong = lost is not None and lost > 0.10
-        s.add("PVS1", STRONG if strong else MODERATE,
-              f"A {readable} in the last exon of {gene}, where a shortened protein is made instead of none"
-              + (f"; about {lost:.0%} of the protein is lost." if lost is not None else "."))
+        if number.isdigit() and total.isdigit() and int(number) < int(total) - 1:
+            return VERY_STRONG, f"{what}. The transcript should be destroyed, and losing {gene} causes disease."
+        return MODERATE, (f"{what}. Whether the transcript is destroyed or a shortened protein is made could not be "
+                          "worked out, so the lower strength is used.")
+    shift = re.search(r"fsTer(\d+)$", ann.hgvs_p or "")
+    stop = position + int(shift.group(1)) - 1 if shift else position
+    if t.cds_start + 3 * stop < t.last_junction - NMD_DISTANCE:
+        return VERY_STRONG, (f"{what}. The new stop comes early enough for the cell to destroy the transcript, and "
+                             f"losing {gene} causes disease.")
+    return _shortened(f"{what}. The new stop is too close to the end for the transcript to be destroyed, so a "
+                      "shortened protein is made", (t.protein_length - position + 1) / t.protein_length)
+
+
+def _splice_site(ann: VEPAnnotation, gene: str) -> tuple[int, str]:
+    """Assumes the usual outcome, that the exon next to the lost splice site is skipped."""
+    what, t = f"Destroys an essential splice site of {gene}", ann.structure
+    intron = (ann.intron or "").partition("/")[0]
+    exon = int(intron) + (ann.consequence == "splice_acceptor_variant") if intron.isdigit() else None
+    if t is None or exon is None or not 1 < exon <= len(t.exon_lengths):
+        return STRONG, f"{what}. Kept at strong, because which exon would be skipped could not be worked out."
+    first, last = t.coding_bases(exon)
+    bases = last - first + 1
+    if bases <= 0:
+        return 0, f"{what}, but next to exon {exon}, which holds no protein-coding sequence, so PVS1 was not applied."
+    if first == 1:
+        return STRONG, f"{what}. Skipping exon {exon} would remove the start codon; what follows is hard to predict."
+    if bases % 3 and exon < len(t.exon_lengths) - 1:
+        return VERY_STRONG, (f"{what}. Skipping exon {exon} ({bases} bases) shifts the reading frame, so the "
+                             f"transcript should be destroyed, and losing {gene} causes disease. A nearby splice "
+                             "site can sometimes take over; an RNA test would show it.")
+    if last == t.cds_length:
+        effect, lost = "removes the end of the protein", bases
+    elif bases % 3:
+        effect, lost = "shifts the reading frame near the end of the protein", t.cds_length - first + 1
+    else:
+        effect, lost = "keeps the reading frame, so a shorter protein is made", bases
+    return _shortened(f"{what}. Skipping exon {exon} ({bases} bases) {effect}", lost / t.cds_length)
+
+
+def _shortened(text: str, lost: float) -> tuple[int, str]:
+    text += f"; about {lost:.0%} of the protein is lost."
+    if lost > 0.10:
+        return STRONG, text
+    return MODERATE, text + " If the lost part is known to be essential, the strength would be higher."
 
 
 def _computational(s: _Score, ev: EvidencePacket, ann: VEPAnnotation) -> None:
@@ -230,9 +280,10 @@ def _computational(s: _Score, ev: EvidencePacket, ann: VEPAnnotation) -> None:
         s.add("PP3", weight, text)
     elif weight < 0:
         s.add("BP4", weight, text)
-    elif splice is not None and splice <= 0.1 and _is_silent(ann):
+    elif splice is not None and splice <= 0.1 and (_is_silent(ann) or ann.consequence in NEAR_SPLICE):
         s.add("BP4", -SUPPORTING, f"SpliceAI predicts no effect on splicing (score {splice:.2f}; 0.10 or less counts).")
-        s.add("BP7", -SUPPORTING, "Does not change the protein and is not predicted to alter splicing.")
+        if _is_silent(ann):
+            s.add("BP7", -SUPPORTING, "Does not change the protein and is not predicted to alter splicing.")
 
 
 def _is_silent(ann: VEPAnnotation) -> bool:
@@ -320,7 +371,7 @@ def _compare_with_clinvar(cv: ClinVarRecord | None, label: str) -> tuple[str, st
     return "disagrees", record + " It comes from a single laboratory; check its reasoning on the ClinVar page."
 
 
-def _confidence(ev: EvidencePacket, points: int, label: str, by_frequency: bool, agreement: str) -> tuple[str, str]:
+def _confidence(ev: EvidencePacket, points: int, label: str, benign_lines: int, by_frequency: bool, agreement: str) -> tuple[str, str]:
     """How firmly the label stands. This is not the probability that the variant is pathogenic."""
     failed = [x.name for x in ev.sources if x.status == "error" and x.name in ("gnomad", "clinvar", "structure", "uniprot")]
     if failed:
@@ -329,7 +380,7 @@ def _confidence(ev: EvidencePacket, points: int, label: str, by_frequency: bool,
         return "Low", "A well-reviewed ClinVar classification differs from it."
     if by_frequency:
         return "High", "The frequency alone settles it."
-    near = label_for(points + 1) != label or label_for(points - 1) != label
+    near = any(label_for(p, benign_lines) != label for p in (points - 1, points + 1))
     if label == "VUS":
         return "Low", "One point could change it." if near else "Public evidence alone does not settle it."
     return ("Medium", "One point could change it.") if near else ("High", "It would take at least two points to change it.")
@@ -345,7 +396,8 @@ def _to_next(points: int, label: str) -> str | None:
 
 def classify(ev: EvidencePacket) -> ACMGResult:
     ann = ev.annotation or VEPAnnotation()
-    panel = ev.liver_context.panel_entry if ev.liver_context else None
+    # The panel is a local file, so a failed GTEx or Reactome lookup must not hide it.
+    panel = (ev.liver_context.panel_entry if ev.liver_context else None) or panel_entry(ann.gene_symbol)
     s = _Score()
 
     _loss_of_function(s, ev, ann, panel)
@@ -359,9 +411,10 @@ def classify(ev: EvidencePacket) -> ACMGResult:
     _functional_papers(s, ev)
 
     points = s.points
-    label = "Benign" if s.has("BA1") else label_for(points)
+    benign_lines = sum(c.applied and c.weight < 0 for c in s.criteria)
+    label = "Benign" if s.has("BA1") else label_for(points, benign_lines)
     agreement, message = _compare_with_clinvar(ev.clinvar, label)
-    confidence, reason = _confidence(ev, points, label, s.has("BA1"), agreement)
+    confidence, reason = _confidence(ev, points, label, benign_lines, s.has("BA1"), agreement)
     if panel is None:
         s.notes.append(f"{ann.gene_symbol or 'This gene'} is not in HepVar's liver panel, so its inheritance and "
                        "disease mechanism were not taken into account.")

@@ -1,10 +1,9 @@
 {
-  "gtex": null,
-  "hpa": null,
+  "gtex": 3.24452,
   "reactome": [
     "Transferrin endocytosis and recycling"
   ],
   "kegg": [
-    "TGF-beta signaling pathway - Homo sapiens (human)"
+    "TGF-beta signaling pathway"
   ]
 }

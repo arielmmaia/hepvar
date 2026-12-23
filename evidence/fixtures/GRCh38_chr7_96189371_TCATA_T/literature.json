@@ -1,230 +1,416 @@
 {
   "hits": [
     {
-      "pmid": "41727856",
-      "doi": "10.3389/fped.2025.1707993",
-      "title": "Case Report: Cystic fibrosis transmembrane conductance regulator gene heterozygous variation presenting with abdominal pain and hepatopancreatic lesions in a child.",
-      "journal": "Frontiers in pediatrics",
-      "year": 2025,
-      "abstract": null,
+      "pmid": "42739746",
+      "doi": "10.3390/jcm15176741",
+      "title": "Recurrent Hyperammonemic Encephalopathy in Adults with Citrin Deficiency: A Case Report of Two Genetically Confirmed Cases.",
+      "journal": "Journal of clinical medicine",
+      "year": 2026,
+      "abstract": "Background: Adolescent and adult citrin deficiency (AACD), formerly known as adult-onset citrullinemia type II, is a rare autosomal recessive disorder caused by biallelic pathogenic variants in SLC25A13. It is an underrecognized cause of recurrent hyperammonemic encephalopathy, particularly when hepatic function is relatively preserved. Methods: We report two unrelated Vietnamese young men, aged 21 and 18 years, who presented with recurrent neuropsychiatric episodes. Clinical, biochemical, imaging, electrophysiological, and genetic findings were evaluated; whole-exome sequencing findings were confirmed by Sanger sequencing. Results: Both patients had long-standing preferences for protein- and fat-rich foods and avoidance of carbohydrate-rich foods, together with episodic hyperammonemia (345.21 and 103.07 \u00b5mol/L during symptomatic episodes). The first patient had a history of neonatal jaundice, mild cirrhosis, and severe behavioral disturbances, whereas the second was markedly lean and had no structural liver disease. Acquired causes of hyperammonemia and portosystemic shunting were excluded. Both patients harbored the homozygous pathogenic SLC25A13 variant NM_014251.3.852_855del (p.Met285ProfsTer2). Ammonia-lowering therapy and a low-carbohydrate, protein- and fat-enriched diet supplemented with medium-chain triglycerides resulted in clinical improvement, with no recurrent encephalopathic episodes during 6 months of follow-up in either patient. Conclusions: AACD should be considered in adolescents and adults with otherwise unexplained recurrent hyperammonemic encephalopathy, especially when ammonia elevation is disproportionate to liver disease. Characteristic dietary preferences provide an important diagnostic clue, and molecular testing enables definitive diagnosis and timely management.",
       "language": "en",
-      "relevance_score": 3.0,
+      "relevance_score": 15.0,
       "matched_aliases": [
-        "chr7:96189371"
+        "SLC25A13 AND \"c.852_855del\"",
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)",
+        "SLC25A13 AND \"Met285ProfsTer2\""
       ],
+      "mentions_variant": true,
       "is_case_report": true,
       "is_functional_study": false
     },
     {
-      "pmid": "41695748",
-      "doi": "10.3389/fped.2026.1714952",
-      "title": "Case Report: Sengers syndrome caused by a novel 7.6\u2005kb AGK deletion misdiagnosed as isolated congenital cataract.",
-      "journal": "Frontiers in pediatrics",
-      "year": 2026,
-      "abstract": null,
+      "pmid": "40992288",
+      "doi": "10.1016/j.ymgme.2025.109238",
+      "title": "Identification of 13 novel pathogenic SLC25A13 variants and comparison of the genetic spectrum among different geographic regions: Molecular characterization of a large cohort of citrin deficiency in China.",
+      "journal": "Molecular genetics and metabolism",
+      "year": 2025,
+      "abstract": "Objective Citrin deficiency (CD), caused by biallelic pathogenic variants in SLC25A13, remains underdiagnosed due to allelic heterogeneity, variants of uncertain significance (VUS), and technical limitations. This study aimed to improve the diagnosis of CD by identifying novel pathogenic SLC25A13 variants and characterizing the variant spectrum and geographic distribution in a large Chinese pediatric cohort. Methods Polymerase chain reaction (PCR)-based methods and Sanger sequencing were performed to identify pathogenic SLC25A13 variants in 220 pediatric patients with clinically suspected CD and their parents from 2016 to 2024. We functionally validated novel missense and splice-site variants using agc1-knockout yeast modeling and minigene assays, respectively. Data from these 191 newly diagnosed CD patients (2016-2024) were combined with data from 274 previously reported CD cases (2005-2016) and from 186 additional CD patients diagnosed via next-generation sequencing since 2016. The SLC25A13 variant spectrum and geographic distribution were then analyzed in this combined cohort. Statistical analyses were performed using Chi-square/Fisher's exact tests and one-way analysis of variance, as appropriate. Results A large cohort of 651 CD patients was assembled, and 13 novel pathogenic SLC25A13 variants were identified, including c.177_189del, c.188del, c.212 + 3 A > G, c.889G > T, c.1193 T > A, c.1210G > T, c.1352 T > A, c.1620del, c.1722del, c.1799_1800insAAA, c.1853_1855dup, c.1603_1609dup, and c.819-16 T > A. The most frequent variants were c.852_855del (57.56 %), c.1751-5_1751-4ins(2684) (10.06 %), c.1638_1660dup (8.42 %), and c.615 + 5G > A (7.93 %). The variant c.329-3_329-2ins(6072) ranked fifth at 2.13 %. In the Chinese mainland, the variant c.852_855del was most prevalent in southern and southwestern provinces, c.1638_1660dup was enriched in eastern coastal regions, and c.1751-5_1751-4ins(2684) reached its highest frequency in Sichuan Province (29.7 %). Conclusions The study established the largest CD cohort to date, expanded the SLC25A13 variant spectrum, and delineated the distinct geographic distribution of these variants. These findings refined diagnostic protocols and emphasized the necessity for population-tailored genetic screening to optimize early diagnosis of CD.",
       "language": "en",
-      "relevance_score": 3.0,
+      "relevance_score": 15.0,
       "matched_aliases": [
-        "chr7:96189371"
+        "SLC25A13 AND \"c.852_855del\""
       ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": true
+    },
+    {
+      "pmid": "42232982",
+      "doi": "10.3389/fmed.2026.1844455",
+      "title": "Primary sclerosing cholangitis complicated with ulcerative colitis and double gene mutations of UGT1A1 and SLC25A13: a case report.",
+      "journal": "Frontiers in medicine",
+      "year": 2026,
+      "abstract": "Background Primary sclerosing cholangitis (PSC) is the most common and clinically significant hepatobiliary extraintestinal manifestation of ulcerative colitis (UC), bringing considerable difficulties to clinical diagnosis and treatment and carrying a poor prognosis. Up to now, in-depth research is still required for the pathogenesis, early identification and standardized diagnosis and treatment of PSC-UC overlap syndrome, which holds prominent clinical value. Case presentation This report details a case of primary sclerosing cholangitis (PSC) with concurrent ulcerative colitis (UC) in a young female who presented with persistent liver function abnormalities, abdominal pain, and diarrhea. The diagnosis was considered on the basis of histopathology, endoscopy, and imaging findings. Notably, genetic analysis identified heterozygous mutations in UGT1A1 (c.-3275 T > G, c.-1352A > C, c.1352C > T) and SLC25A13 (c.852_855del)-a combination not previously reported in PSC-UC. Treatment with ursodeoxycholic acid, glucocorticoids, and mesalazine led to adequate control of intestinal symptoms but only partial improvement in liver biochemistry. Conclusion This case reports a rare instance of primary sclerosing cholangitis complicated with ulcerative colitis in a young female, who was detected to have heterozygous mutations in the UGT1A1 and SLC25A13 genes. These findings generate the hypothesis that genetic susceptibility in the pathogenesis of PSC-UC and may guide future clinical approaches.",
+      "language": "en",
+      "relevance_score": 14.0,
+      "matched_aliases": [
+        "SLC25A13 AND \"c.852_855del\"",
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": true,
       "is_case_report": true,
       "is_functional_study": false
     },
     {
-      "pmid": "41858058",
-      "doi": "10.1002/tpg2.70220",
-      "title": "The genome of a low-seeded mandarin, Premier, displays major structural changes due to gamma irradiation.",
-      "journal": "The plant genome",
+      "pmid": "43107661",
+      "doi": "10.1515/jpem-2026-0591",
+      "title": "Tandem mass spectrometry screening and SLC25A13 mutation analysis of citrin deficiency by newborn screening: experience from the Ganzhou area, China.",
+      "journal": "Journal of pediatric endocrinology & metabolism : JPEM",
+      "year": 2026,
+      "abstract": "Objectives Newborn screening (NBS) for neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD) primarily relies on tandem mass spectrometry (MS/MS) to measure citrulline (CIT) levels; however, CIT alone has limited sensitivity. This study aimed to evaluate MS/MS screening data, characterize the SLC25A13 mutation spectrum in the Ganzhou area, China, and clinically analyze four screen-negative NICCD cases. Methods Newborns underwent MS/MS screening for CIT, with recall and repeat testing for screen-positive cases, followed by SLC25A13 genetic analysis for confirmation. Nineteen NICCD patients were enrolled, SLC25A13 mutations were genetically characterized, and biochemical profiles were compared between the screening-detected group and the group with normal initial screening results. Results The minimum detected incidence of NICCD was approximately 1 in 22,448. Of the 19 patients, 10 were homozygous, 8 compound heterozygous, and 1 carried a single heterozygous variant, diagnosed by clinical presentation and biochemical findings. A total of 37 mutant alleles were identified, encompassing nine distinct mutations. The most frequent mutation was c.852_855del (56.7 %), followed by c.615 + 5G>A (10.9 %), c.1638_1660dup (8.1 %), IVS16ins3kb (8.1 %), and c.851_854del (5.4 %). Four rare missense mutations (c.1067G>A, c.1364G>C, c.1064G>A, and c.415G>A) were each detected in a single allele (2.7 %). Notably, 4 of 19 patients had initial CIT levels within the normal range (\u226435 \u03bcmol/L) and would have been missed without repeat MS/MS performed for recurrent or persistent jaundice. Conclusions Our findings characterize the regional SLC25A13 mutation spectrum, with c.852_855del identified as a hotspot variant, and highlight the risk of missed detection when using citrulline as a standalone biomarker for NICCD screening.",
+      "language": "en",
+      "relevance_score": 13.0,
+      "matched_aliases": [
+        "SLC25A13 AND \"c.852_855del\"",
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")",
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42647245",
+      "doi": "10.3390/ijns12030058",
+      "title": "Newborn Screening for Neonatal Intrahepatic Cholestasis Caused by Citrin Deficiency and Analysis of SLC25A13 Gene Mutations in Hefei, China.",
+      "journal": "International journal of neonatal screening",
+      "year": 2026,
+      "abstract": "Citrin deficiency (CD) is an autosomal recessive disorder and represents one of the urea cycle disorders. This study aims to analyze the detection rate, clinical features, and genetic mutation characteristics of neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD) in the Hefei region of China. We conducted NICCD screening using tandem mass spectrometry (MS/MS) for infants born in Hefei City between January 2016 and December 2025. Screen-positive cases were subjected to genetic testing via next-generation sequencing (NGS), with subsequent validation by Sanger sequencing. Clinical manifestations, biochemical parameters, and genetic mutation profiles of confirmed cases were systematically analyzed. A total of 924,676 newborns underwent screening, identifying 17 cases of NICCD, yielding a detection rate of 1/54,393, with two false-negative cases identified. The most prevalent mutation site is c.852_855del (p.M285Pfs*2). Following diagnosis, health education, dietary guidance, and symptomatic treatment were administered, resulting in favorable outcomes in the majority of cases. However, one infant exhibited significant growth retardation despite early therapeutic intervention that normalized biochemical parameters. Furthermore, an infant was found to have gallstones at birth and subsequently diagnosed with a liver hemangioma at one year of age. Some patients may experience missed screenings due to delayed elevations in citrulline levels. Therefore, even for newborns with negative screening results, timely assessments of liver function, MS/MS, and genetic testing are recommended for infants experiencing prolonged jaundice. This approach enables early identification and intervention. The combination of MS/MS with genetic screening may serve as a reliable strategy to reduce false-negative results in NICCD screening.",
+      "language": "en",
+      "relevance_score": 13.0,
+      "matched_aliases": [
+        "SLC25A13 AND \"c.852_855del\"",
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")",
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42430813",
+      "doi": "10.1016/j.ymgme.2026.110201",
+      "title": "Beyond citrulline: The diagnostic accuracy of amino acid ratios in neonatal intrahepatic cholestasis caused by citrin deficiency.",
+      "journal": "Molecular genetics and metabolism",
+      "year": 2026,
+      "abstract": "Neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD) is an autosomal recessive metabolic disorder resulting from biallelic pathogenic variants of the SLC25A13 gene. Because NICCD requires immediate and specific dietary management, which differs fundamentally from the treatment of idiopathic neonatal hepatitis (INH), rapid and noninvasive diagnostic tools are crucial. The aim of this study was to systematically evaluate the diagnostic accuracy of amino acid-derived metabolic ratios. This retrospective study analyzed 29 patients with genetically-confirmed NICCD who were evaluated at a single tertiary center between 2011 and 2026. To comprehensively evaluate diagnostic utility, a two-tiered receiver operating characteristic analysis was conducted comparing the NICCD cohort with both a total INH clinical cohort (n = 39) and a genetically-negative INH subgroup (n = 18). The diagnostic performance of amino acid-derived metabolic ratios was comparable to that of individual citrulline levels. The citrulline/alanine and citrulline/tryptophan ratios achieved favorable diagnostic accuracy, maintaining an area under the curve > 0.95, sensitivity > 85%, 100% specificity, and 100% positive predictive value across both control cohorts. The threonine/alanine ratio exceeded the established threonine/serine ratio. Genotype-phenotype analysis indicated that the c.852_855del variant was associated with abnormal newborn screening (p = 0.016), whereas the IVS16ins3kb variant consistently yielded normal results (p = 0.011). The citrulline/alanine, citrulline/tryptophan, and threonine/alanine ratios serve as highly accurate biomarkers that reflect and enhance the detection of the unique metabolic profile of NICCD. Integration of these indices into clinical protocols can reduce the time to diagnosis and facilitate prompt dietary and medical interventions.",
+      "language": "en",
+      "relevance_score": 13.0,
+      "matched_aliases": [
+        "SLC25A13 AND \"c.852_855del\"",
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42339298",
+      "doi": "10.3389/fped.2026.1816553",
+      "title": "A pediatric case of citrin deficiency presenting with recurrent hypertriglyceridemic pancreatitis-a case report.",
+      "journal": "Frontiers in pediatrics",
+      "year": 2026,
+      "abstract": "Citrin deficiency (CD) is a rare autosomal recessive metabolic disorder caused by pathogenic variants in the SLC25A13 gene, which encodes the mitochondrial aspartate-glutamate carrier 2, also known as citrin. We describe an 11-year-old Chinese boy presenting with recurrent acute pancreatitis secondary to severe hypertriglyceridemia during the FTTDCD/post-NICCD stage of citrin deficiency. The patient was relatively thin (his height and weight were at the 10th percentile on the growth curve for Chinese children), had a strong preference for soy products and an aversion to carbohydrates. Laboratory tests at presentation revealed severe hypertriglyceridemia (28.96 mmol/L), with a previously documented peak of 30.35 mmol/L. Abdominal computed tomography showed diffuse pancreatic enlargement and peripancreatic inflammatory changes, which, together with compatible abdominal pain, supported the diagnosis of acute pancreatitis. Genetic sequencing identified compound heterozygous pathogenic mutations in the SLC25A13 gene (exon 9: c.852_855delTATG; intron 6: c.615+5G > A). Plasma ammonia and citrulline levels were within normal limits. All of these findings supported a diagnosis of failure to thrive and dyslipidemia caused by citrin deficiency (FTTDCD) in the post-NICCD phase. Management involved plasma exchange, a high-protein/high-fat/low-carbohydrate diet, and medium-chain triglyceride (MCT) supplementation, leading to clinical improvement. However, poor dietary adherence during follow-up resulted in two readmissions for recurrent pancreatitis. This case highlights that citrin deficiency should be considered in children with recurrent acute pancreatitis associated with severe hypertriglyceridemia, especially when accompanied by carbohydrate aversion and unusual dietary preferences, even in the absence of hyperammonemia or hypercitrullinemia.",
+      "language": "en",
+      "relevance_score": 5.0,
+      "matched_aliases": [
+        "SLC25A13 AND \"c.852_855del\"",
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": true,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "35309121",
+      "doi": "10.3389/fgene.2022.783799",
+      "title": "Identification of Novel Mutations in Chinese Infants With Citrullinemia.",
+      "journal": "Frontiers in genetics",
+      "year": 2022,
+      "abstract": "Citrullinemia is a rare autosomal recessive disorder characterized by elevated concentrations of citrulline in the blood resulting from malfunction of the urea cycle. It is categorized into two types, types I and II, which are caused by argininosuccinate synthase 1 (ASS1), and citrin (SLC25A13) gene mutations, respectively. In this study, we performed genetic analysis on nine Chinese infants with citrullinemia using next-generation sequencing, which identified a novel mutation (p.Leu313Met) and a rare mutation (p.Thr323Ile, rs1250895424) of ASS1. We also found a novel splicing mutation of SLC25A13: c.1311 + 4_+7del. Functional analysis of the ASS1 missense mutations showed that both significantly impaired the enzyme activity of ASS1, with the p. Thr323Ile mutation clearly affecting the interaction between ASS1 and protein arginine methyltransferase 7 (PRMT7). These findings expand the mutational spectrum of ASS1 and SLC25A13, and further our understanding of the molecular genetic mechanism of citrullinemia in the Chinese population.",
+      "language": "en",
+      "relevance_score": 5.0,
+      "matched_aliases": [
+        "rs80338720"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": true
+    },
+    {
+      "pmid": "31607264",
+      "doi": "10.1186/s12887-019-1751-9",
+      "title": "Identification of a novel splicing mutation in the SLC25A13 gene from a patient with NICCD: a case report.",
+      "journal": "BMC pediatrics",
+      "year": 2019,
+      "abstract": "Background Neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD) is an autosomal recessive disorder and one of the most common inherent causes of cholestatic jaundice in Asian infants. Mutations in the SLC25A13 gene, which encodes citrin protein expressed in the liver, have been identified as the genetic cause for NICCD. Case presentation Here, we report a 4-month-old female with clinical features including jaundice, hyperbilirubinemia, hyperlactacidemia, and abnormal liver function. The patient was diagnosed with NICCD by differential diagnosis using genetic analysis. Mutations in 60 jaundice-related genes were tested by using amplicon sequencing, which was performed on an Ion S5XL genetic analyzer. A compound heterozygous mutation in the SLC25A13 gene was identified, consisting of a known deletion SLC25A13:c.852_855delTATG and a novel splicing mutation SLC25A13:c.1841 + 3_1841 + 4delAA. Sanger sequencing for the proband and her parents was performed to validate the result and reveal the source of mutations. Conclusion A compound heterozygous mutation in the SLC25A13 gene was identified in a 4-month-old female patient with NICCD. Our data suggest that amplicon sequencing is a helpful tool for the differential diagnosis of inherited diseases with similar symptoms. Further studies of the mutation spectrum of neonatal jaundice in China are warranted.",
+      "language": "en",
+      "relevance_score": 5.0,
+      "matched_aliases": [
+        "rs80338720"
+      ],
+      "mentions_variant": false,
+      "is_case_report": true,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42010993",
+      "doi": "10.1002/iid3.70443",
+      "title": "Fatal Non-Hepatic Hyperammonemia Post-Glofitamab: Ureaplasma and Genetic Susceptibility: A Case Report.",
+      "journal": "Immunity, inflammation and disease",
+      "year": 2026,
+      "abstract": "Background Although primarily reported in solid organ transplant recipients and patients undergoing chimeric antigen receptor T-cell immunotherapy (CAR-T), non-hepatic hyperammonemia (NHHA) is a rare but lethal complication in the broader context of post- chemo-immunotherapy hematologic malignancies. It often presents with unexplained encephalopathy that mimics primary central nervous system (CNS) progression, leading to diagnostic delays. With the expanding use of bispecific antibodies (e.g., glofitamab), the etiology of NHHA, particularly the complex interplay between opportunistic infections and potential metabolic susceptibility, remains poorly understood. Case presentation We report a fatal case of NHHA in a 58-year-old male with diffuse large B-cell lymphoma (DLBCL) following glofitamab-based chemo-immunotherapy. The patient developed sudden onset altered mental status with extreme hyperammonemia (peak blood ammonia 638.9 \u00b5mol/L) despite preserved liver function. Metagenomic next-generation sequencing (mNGS) of bronchoalveolar lavage fluid identified Ureaplasma urealyticum. Furthermore, post-mortem whole-exome sequencing (WES) identified a heterozygous variant of SLC25A13 (NM_014251.3:c.2 T > C). As biochemical confirmation of citrin deficiency was not available, the clinical significance of this variant remains uncertain, though it may represent a contributory metabolic susceptibility factor. Despite aggressive ammonia-lowering strategies, including continuous renal replacement therapy (CRRT) and targeted antibiotics, the patient succumbed to fulminant cerebral edema. Conclusion This case highlights the Ureaplasma urealyticum infection as a critical precipitant of fatal NHHA following glofitamab therapy, occurring in the background of possible genetic metabolic susceptibility (an unverified heterozygous SLC25A13 variant of uncertain functional significance). These findings underscore the critical need for early blood ammonia monitoring and rapid mNGS screening in immunocompromised patients with unexplained encephalopathy. We propose a structured diagnostic algorithm to expedite the recognition and management of this reversible yet life-threatening condition.",
+      "language": "en",
+      "relevance_score": 5.0,
+      "matched_aliases": [
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": true,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42106161",
+      "doi": "10.1016/j.jped.2026.101553",
+      "title": "Characteristics of patients with neonatal intrahepatic cholestasis caused by citrin deficiency in China: long-term follow-up outcomes.",
+      "journal": "Jornal de pediatria",
+      "year": 2026,
+      "abstract": "Objective Citrin deficiency (CD) is an autosomal recessive disease caused by mutations in the SLC25A13 gene. This study aimed to expand the current body of data on Chinese patients with neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD) by analyzing their clinical characteristics, genetic mutation spectrum, and long-term follow-up outcomes. Methods From May 2013 to April 2025, 60 children diagnosed with NICCD were enrolled in this retrospective study. Related data were obtained from medical records. Results Among 60 patients, common presentations included elevated aspartate aminotransferase (100%), infantile cholestasis (95.0%), elevated citrulline (96.7%), hyperlactatemia (93.3%), hypoproteinemia (81.7%), coagulation dysfunction (60.0%), hyperammonemia (48.3%) and chubby face (36.7%). Twenty-eight SLC25A13 variants were detected, with c.852_855delTATG (42.7%), IVS16ins3kb (15.4%) and c.615+5G>A (10.3%) being the most frequent. All patients were fed lactose-free milk powder enriched with medium-chain triglycerides (MCT) after diagnosis or suspected diagnosis. Ten patients were lost to follow-up. Among 50 followed patients, 30 were followed for > 5 years. Twenty-four patients showed typical dietary features. After discharge, 11 had hypoglycemic episodes, 5 had growth retardation, 11 had dyslipidemia and 3 progressed to failure to thrive and dyslipidemia caused by citrin deficiency (FTTDCD). All patients remained in stable condition. Conclusion Patients with neonatal intrahepatic cholestasis caused by citrin deficiency present with a variety of clinical manifestations. c.852_855delTATG, IVS16ins3kb and c.615+5G>A are the mutation hotspots of the SLC25A13 gene in Zhejiang, China. Early intervention leads to a good prognosis.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42831216",
+      "doi": "10.1002/jmd2.70129",
+      "title": "Dual Urea Cycle Dysfunction Caused by Coexisting Argininosuccinic Aciduria and Citrin Deficiency: Clinical, Biochemical, and Molecular Insights From an Exceptional Case.",
+      "journal": "JIMD reports",
+      "year": 2026,
+      "abstract": "Dual inherited defects affecting urea cycle function are exceptionally rare. We report the first case, to our knowledge, of the coexistence of argininosuccinic aciduria (ASA) and citrin deficiency (CD). A girl born to consanguineous Tunisian parents presented at 6 months of age with recurrent seizures, vomiting, developmental delay, and severe hyperammonemic encephalopathy. Laboratory investigations revealed hyperammonemia, respiratory alkalosis, transaminitis, dyslipidemia, hyperglutaminemia, and mild hypercitrullinemia. Brain imaging showed delayed myelination and basal ganglia abnormalities. Management involved arginine supplementation, ammonia scavengers, protein restriction and antiepileptic drugs. The patient died at 33 months of age from severe hyperammonemia and lactic acidosis. Next-generation sequencing identified two homozygous variants affecting distinct urea cycle-related genes: The known pathogenic ASL variant c.1153C>T p.(Arg385Cys), responsible for ASA, and a previously unreported likely pathogenic SLC25A13 variant, c.1474C>T, p.(Arg492Trp), consistent with CD. Segregation analysis confirmed biallelic inheritance of both variants. This unique association illustrates how multilocus pathogenic variation can generate an atypical phenotype. From a pathophysiological perspective, CD may aggravate urea cycle dysfunction by reducing cytosolic aspartate availability and ASS1 activity, while ASL deficiency blocks the downstream conversion of argininosuccinate, resulting in a profound impairment of ureagenesis. This dual defect creates diagnostic and therapeutic challenges, highlighting the importance of integrating comprehensive biochemical investigations with molecular testing to enable accurate diagnosis and personalized metabolic management.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "20301360",
+      "doi": null,
+      "title": "Citrin Deficiency",
+      "journal": null,
+      "year": 1993,
+      "abstract": "Clinical characteristics Citrin deficiency can manifest in newborns or infants as neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD), in older children as failure to thrive and dyslipidemia caused by citrin deficiency (FTTDCD), and in adults as recurrent hyperammonemia with neuropsychiatric symptoms in citrullinemia type II (CTLN2). Often citrin deficiency is characterized by strong preference for protein-rich and/or lipid-rich foods and aversion to carbohydrate-rich foods. NICCD: Children younger than age one year have a history of low birth weight with growth restriction and transient intrahepatic cholestasis, hepatomegaly, diffuse fatty liver, and parenchymal cellular infiltration associated with hepatic fibrosis, variable liver dysfunction, hypoproteinemia, decreased coagulation factors, anemia, and/or hypoglycemia. NICCD is generally not severe, and clinical manifestations are often resolved by age one year with appropriate treatment, although liver failure may still occur; liver transplantation has been required in rare instances. FTTDCD: Beyond age one year, many children with citrin deficiency develop a protein-rich and/or lipid-rich food preference and aversion to carbohydrate-rich foods. Clinical abnormalities may include poor weight gain, growth deficiency, severe fatigue, anorexia, and impaired quality of life. Laboratory changes are dyslipidemia, recurrent hypoglycemia, increased lactate-to-pyruvate ratio, higher levels of urinary oxidative stress markers, and considerable deviation in tricarboxylic acid cycle metabolites. One or more decades later, some adults with NICCD or FTTDCD may progress and develop features of CTLN2. CTLN2: Presentation is sudden and usually between ages 20 and 50 years. Clinical manifestations include recurrent hyperammonemia with neuropsychiatric (aggression, irritability, restlessness, hyperactivity, delusions, nocturnal delirium) and neurologic manifestations (flapping tremors, memory loss, disorientation, drowsiness, convulsive seizures, coma). Clinical manifestations are often caused by alcohol and sugar intake, medication, and/or surgery. Complications include severe liver steatosis and pancreatitis. Affected individuals may or may not have a prior history of NICCD or FTTDCD. Diagnosis/testing The diagnosis of citrin deficiency is established in an individual with characteristic biochemical analytes (increased blood or plasma concentration of ammonia, plasma or serum concentration of citrulline and arginine, plasma or serum threonine-to-serine ratio) and biallelic pathogenic variants in SLC25A13 identified by molecular genetic testing. Management Treatment of manifestations: NICCD: lactose-free and medium-chain triglyceride (MCT)-enriched formula supplemented with fat-soluble vitamins. FTTDCD: protein- and lipid-rich, low-carbohydrate diet; in addition to dietary treatment, administration of sodium pyruvate and MCT oil may improve growth. CTLN2: reduced calorie/carbohydrate intake and increased protein intake lessens hypertriglyceridemia. Sodium pyruvate can increase weight and decrease frequency of hyperammonemia; arginine administration decreases blood ammonia concentration; MCT oil can decrease frequency of hyperammonemia; use of arginine, sodium pyruvate, and MCT oil may delay the need for liver transplantation; liver transplantation prevents hyperammonemic crises, corrects metabolic disturbances, and eliminates preferences for protein-rich foods. Surveillance: Periodic measurement of plasma concentration of ammonia and citrulline for all phenotypes associated with citrin deficiency. Assess growth and development throughout childhood; assessment of liver and pancreatic function as clinically indicated; neuropsychologic testing and quality of life assessment as clinically indicated; complete blood count and ferritin as clinically indicated. Agents/circumstances to avoid: Low-protein and high-carbohydrate diets; glycerol, fructose, and glucose infusions due to risk of brain edema; alcohol. Evaluation of relatives at risk: It is appropriate to identify affected sibs of a proband so that appropriate dietary management can be instituted before symptoms occur. Genetic counseling Citrin deficiency is inherited in an autosomal recessive manner. If both parents are known to be heterozygous for an SLC25A13 pathogenic variant, each sib of an affected individual has at conception a 25% chance of inheriting biallelic pathogenic variants, a 50% chance of inheriting one pathogenic variant and being a carrier, and a 25% chance of inheriting neither of the familial SLC25A13 pathogenic variants. If one parent is known to be heterozygous for an SLC25A13 pathogenic variant and the other parent is known to have biallelic SLC25A13 pathogenic variants, each sib of an affected individual has at conception a 50% chance of inheriting biallelic SLC25A13 pathogenic variants and a 50% chance of inheriting one SLC25A13 pathogenic variant. In general, sibs who inherit biallelic SLC25A13 pathogenic variants will be affected and have clinical manifestations of citrin deficiency similar to those of the proband in the family. Once the SLC25A13 pathogenic variants have been identified in an affected family member, carrier testing for at-risk relatives and prenatal/preimplantation genetic testing are possible.",
+      "language": "en",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "40551388",
+      "doi": "10.3343/alm.2024.0631",
+      "title": "Carrier Frequency and Prevalence of Citrin Deficiency in East Asians and Koreans Based on Comprehensive Analysis of Pathogenic SLC25A13 Variants.",
+      "journal": "Annals of laboratory medicine",
+      "year": 2025,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "SLC25A13 AND \"c.852_855del\""
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42978948",
+      "doi": "10.3389/fped.2026.1945311",
+      "title": "Bilirubin metabolism-related genetic variants in neonatal hyperbilirubinemia: a multicenter case-control study in northern China.",
+      "journal": "Frontiers in pediatrics",
+      "year": 2026,
+      "abstract": "Neonatal hyperbilirubinemia (NHB) is common in neonates, and genetic factors are important contributors to bilirubin metabolism. However, data on NHB-related genetic variants in northern China remain limited. This multicenter case-control study included 413 neonates hospitalized with unexplained NHB and 120 control neonates who had not been diagnosed with hyperbilirubinemia at enrollment on the day of birth. Twelve hotspot loci in UGT1A1, G6PD, SLC25A13, SLC10A1, and ABCC2 were genotyped using multicolor melting curve analysis. The overall target variant detection rate was significantly higher in cases than in controls (63.0% vs. 45.0%; OR = 2.08, 95% CI: 1.38-3.13, P < 0.001). UGT1A1 variants were the most frequently detected and were more common in cases than in controls (OR = 2.20, 95% CI: 1.45-3.33, P < 0.001). UGT1A1 c.211G>A was the predominant locus, and carriers of at least one variant allele were more frequent in cases than in controls (53.3% vs. 37.5%; OR = 1.90, 95% CI: 1.25-2.89, P = 0.002), with the association remaining significant after FDR correction. Multi-site variants were detected in 34 cases and 5 controls. Among these neonates, 25 had within-gene multi-site variants, all involving UGT1A1, whereas 14 had cross-gene multi-site variants, mainly involving coexistence of UGT1A1 variants with SLC10A1 or G6PD variants. These findings provide regional data on the distribution of bilirubin metabolism-related genetic variants in northern Chinese neonates with unexplained NHB.",
+      "language": "en",
+      "relevance_score": 2.0,
+      "matched_aliases": [
+        "SLC25A13 AND \"c.852_855del\"",
+        "rs80338720",
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "35861108",
+      "doi": "10.1002/cam4.5034",
+      "title": "Cancer carrier screening in the general population using whole-genome sequencing.",
+      "journal": "Cancer medicine",
+      "year": 2023,
+      "abstract": "Background Cancer is a major cause of death, and its early identification and intervention have potential for clinical actionability and benefits for human health. The studies using whole-genome sequencing (WGS) and large samples analysis of cancer-related genes have been rarely done. Methods We performed WGS to explore germline mutations in coding and non-coding areas of cancer-related genes and non-coding driver genes and regulatory areas. Structural variants (SVs) was also analyzed. We used several tools and a subgrouping method to analyze the variants in 1491 healthy participants. Moreover, 275 cancer-related genes sequencing was carried out in 125 cancer patients. Results The incidence of familial cancer in the Taiwanese general population is 8.79% (131/1491). Cancer carrier rate of cancer-related genes is about 7.04% (105/1491) for pathogenic/likely pathogenic variants (P/LP) on ClinVar database only, and 28.24% (421/1491) for P/LP and loss of function variants. The carrier frequencies of cancer-related genes P/LP on ClinVar database were as follows: 8.40% (11/131), 7.11% (28/394), and 6.83% (66/966) in FC, 1MC, and nMC, respectively. The SVs and non-coding driver gene variants are uncommon. There are 1.54% (23/1491) of actionable cancer genes in American College of Medical Genetics and Genomics (ACMG), and the germline mutation rate of 275 cancer-related genes is 7.2% (9/125) in cancer patients including 4.0% (5/125) of actionable cancer genes in ACMG. After analyzing the frequencies of P/LP variants on GJB2 and SLC25A13 genes, we suggest that these two genes may not be cancer-related genes and need be re-evaluated. Conclusions WGS analysis can completely detect germline mutations in cancer carriers. This study use subgrouping approach for samples provides a strategy to study whether a gene or variant is a cancer-related gene or variant in the future studies.",
+      "language": "en",
+      "relevance_score": 2.0,
+      "matched_aliases": [
+        "rs80338720"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "40665261",
+      "doi": "10.1186/s12876-025-04008-5",
+      "title": "Neonatal intrahepatic cholestasis caused by citrin deficiency: clinical features, genetic characteristics, and treatment outcomes.",
+      "journal": "BMC gastroenterology",
+      "year": 2025,
+      "abstract": "Background Neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD) is an autosomal recessive disorder with heterogeneous clinical manifestations. This study aimed to characterize the clinical, biochemical, and genetic spectrum of NICCD and evaluate treatment outcomes. Methods This retrospective cohort study analyzed molecularly confirmed cases of NICCD admitted to Shenzhen Children's Hospital between March 2019 and April 2023. Comprehensive clinical data were extracted from electronic records and analyzed using descriptive statistical methods. Results The cohort (n = 15) demonstrated universal jaundice (100%) and hyperammonemia (93.3%), with the predominant c.851_854del variant (52%) associated with earliest onset (median 3 days) and most severe cholestatic features (100% jaundice, 60% hepatomegaly). Key metabolic abnormalities included universal citrulline elevation (100%) and frequent methionine increase (93.3%), while threonine/tyrosine disturbances showed genotype-dependent patterns. All patients achieved complete symptom resolution (median 32 days) and significant growth improvement with lactose-free MCT formula and ursodeoxycholic acid therapy, though rare variants (compound heterozygous c.1399 C > T/c.1638_1660dup) exhibited markedly prolonged recovery (88 days vs. cohort median 32 days). Conclusions This study delineates the clinical-genetic spectrum of NICCD and confirms the efficacy of MCT-based therapy. Genotype-phenotype correlations suggest variant-specific disease severity, warranting multicenter validation for rare mutations.",
+      "language": "en",
+      "relevance_score": 2.0,
+      "matched_aliases": [
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42788047",
+      "doi": "10.1002/ccr3.73358",
+      "title": "Cholestatic Liver Failure and Hypoglycemia in a Newborn: A Mitochondrial Pathology due to Citrin Deficiency.",
+      "journal": "Clinical case reports",
+      "year": 2026,
+      "abstract": "In an infant with cholestasis and recurrent hypoglycemia, the combination of hypercitrullinemia, hypermethioninemia, and hyperthreoninemia should prompt testing for citrin deficiency, because early metabolic and genetic diagnosis allows targeted nutritional treatment and rapid clinical improvement.",
+      "language": "en",
+      "relevance_score": 1.69,
+      "matched_aliases": [
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")",
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "40893336",
+      "doi": "10.1016/j.jceh.2025.103122",
+      "title": "Bile Duct Paucity in a Case of Neonatal Intrahepatic Cholestasis Due to Citrin Deficiency: Finding the Missing Piece of the Puzzle!",
+      "journal": "Journal of clinical and experimental hepatology",
+      "year": 2025,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 1.5,
+      "matched_aliases": [
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "40309478",
+      "doi": "10.1155/humu/9326326",
+      "title": "Deciphering the Mutational Background in Citrin Deficiency Through a Nationwide Study in Japan and Literature Review.",
+      "journal": "Human mutation",
+      "year": 2025,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 1.5,
+      "matched_aliases": [
+        "SLC25A13 AND \"c.852_855del\""
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "39799340",
+      "doi": "10.1186/s13023-025-03532-7",
+      "title": "Enhancing newborn screening sensitivity and specificity for missed NICCD using selected amino acids and acylcarnitines.",
+      "journal": "Orphanet journal of rare diseases",
+      "year": 2025,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 1.5,
+      "matched_aliases": [
+        "SLC25A13 AND \"c.852_855del\""
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "40780027",
+      "doi": "10.1016/j.ymgme.2025.109215",
+      "title": "Deep phenotyping of patients with citrin deficiency in Singapore- single centre experience.",
+      "journal": "Molecular genetics and metabolism",
+      "year": 2025,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 1.5,
+      "matched_aliases": [
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "32740958",
+      "doi": "10.1002/jimd.12294",
+      "title": "Metabolic basis and treatment of citrin deficiency.",
+      "journal": "Journal of inherited metabolic disease",
+      "year": 2021,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 1.5,
+      "matched_aliases": [
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "32722104",
+      "doi": "10.3390/biom10081100",
+      "title": "AGC2 (Citrin) Deficiency-From Recognition of the Disease till Construction of Therapeutic Procedures.",
+      "journal": "Biomolecules",
+      "year": 2020,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 1.5,
+      "matched_aliases": [
+        "SLC25A13 AND (\"Citrin deficiency / NICCD\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42939714",
+      "doi": "10.3390/biom16101460",
+      "title": "Citrin Deficiency: Biochemical Mechanisms Underlying a Complex Hepatic Metabolic Disorder.",
+      "journal": "Biomolecules",
       "year": 2026,
       "abstract": null,
       "language": "en",
-      "relevance_score": 1.0,
+      "relevance_score": 1.5,
       "matched_aliases": [
-        "chr7:96189371"
+        "SLC25A13 AND (\"case report\" OR mutation OR variant)"
       ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41829809",
-      "doi": "10.3390/plants15050779",
-      "title": "Trait Association for Flowering Time in Lentil from Global Multi-Environment Data Using GWAS and Machine Learning.",
-      "journal": "Plants (Basel, Switzerland)",
-      "year": 2026,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41770782",
-      "doi": "10.1371/journal.pone.0343491",
-      "title": "Genome-wide association study in a diverse grapevine collection provides insights into the genetic basis of berry size and cluster architecture traits.",
-      "journal": "PloS one",
-      "year": 2026,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41595509",
-      "doi": "10.3390/genes17010090",
-      "title": "Genome-Wide Identification of the Zinc Finger-Homeodomain (ZF-HD) Gene Family and Their Response to Cold Stress in Rosa chinensis.",
-      "journal": "Genes",
-      "year": 2026,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41490991",
-      "doi": "10.1158/2767-9764.CRC-25-0452",
-      "title": "Copy-Number Aberrations in Circulating Tumor DNA Enable Diagnosis and Risk Stratification of Pediatric Neuroblastic Tumors.",
-      "journal": "Cancer research communications",
-      "year": 2026,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41300709",
-      "doi": "10.3390/genes16111257",
-      "title": "Genome-Wide Identification and Tissue-Specific Expression Profiling of Goji CER Gene Family.",
-      "journal": "Genes",
-      "year": 2025,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41283471",
-      "doi": "10.3390/pathophysiology32040057",
-      "title": "Systemic Sclerosis in Kazakh Patients: A Preliminary Case-Control Immunogenetic Profiling Study.",
-      "journal": "Pathophysiology : the official journal of the International Society for Pathophysiology",
-      "year": 2025,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41256604",
-      "doi": "10.1101/2025.09.29.679244",
-      "title": "Whole-chromosome duplications drive antimicrobial resistance in Aspergillus fumigatus.",
-      "journal": "bioRxiv : the preprint server for biology",
-      "year": 2025,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41210689",
-      "doi": "10.7150/jca.111126",
-      "title": "Local Genetic Correlations and Pleiotropy Reveal Shared Genetic Architecture Between COVID-19 Phenotypes and Prostate Cancer in European Populations.",
-      "journal": "Journal of Cancer",
-      "year": 2025,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41153735",
-      "doi": "10.3390/biomedicines13102452",
-      "title": "Rare BLK, CEL, KLF11, PDX1, and PAX4 Gene Variants in Russian Patients with Monogenic Diabetes: Clinical and Molecular Characterization.",
-      "journal": "Biomedicines",
-      "year": 2025,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41026105",
-      "doi": "10.1093/infdis/jiaf495",
-      "title": "Blood Cultures Contain Populations of Genetically Diverse Candida albicans Strains that May Differ in Echinocandin Tolerance and Fitness.",
-      "journal": "The Journal of infectious diseases",
-      "year": 2026,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "40919893",
-      "doi": "10.1093/bfgp/elaf013",
-      "title": "Identification of pathogenic cell types and shared genetic loci and genes for Alzheimer's disease and inflammatory bowel disease.",
-      "journal": "Briefings in functional genomics",
-      "year": 2025,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "40911248",
-      "doi": "10.1007/s10792-025-03740-x",
-      "title": "Identification of pathogenic variants in six Chinese families with keratoconus of autosomal dominant inheritance: pathogenicity analysis and variable phenotype.",
-      "journal": "International ophthalmology",
-      "year": 2025,
-      "abstract": null,
-      "language": "en",
-      "relevance_score": 1.0,
-      "matched_aliases": [
-        "chr7:96189371"
-      ],
+      "mentions_variant": false,
       "is_case_report": false,
       "is_functional_study": false
     }
-  ],
-  "alias_hash": "f3879c79cbbbd451"
+  ]
 }

@@ -4,6 +4,7 @@ Works on GRCh38 only. GRCh37 input is converted first (see liftover.py).
 """
 from __future__ import annotations
 
+import logging
 import re
 
 import httpx
@@ -15,8 +16,12 @@ from backend.pipeline.genes import panel_entry
 from backend.pipeline.variant import (
     VariantError, bare_chrom, check_reference, left_align, reverse_complement, trim, vep_region,
 )
-from shared.schemas import SpliceAIScores, TranscriptConsequence, VariantInput, VEPAnnotation
+from shared.schemas import (
+    SpliceAIScores, TranscriptConsequence, TranscriptStructure, VariantInput, VEPAnnotation,
+)
 
+
+log = logging.getLogger(__name__)
 
 ENSEMBL = "https://rest.ensembl.org"
 
@@ -212,7 +217,12 @@ async def annotate_variant(v: VariantInput) -> VEPAnnotation:
     accession = raw_accession.split(".")[0].split("-")[0] if raw_accession else None
     am = main.get("alphamissense") or {}
 
+    structure = None
+    if _worst_term(main) in TRUNCATING and main.get("transcript_id"):
+        structure = await fetch_structure(v, main["transcript_id"])
+
     return VEPAnnotation(
+        structure=structure,
         gene_symbol=main.get("gene_symbol"),
         transcript_id=main.get("transcript_id"),
         hgvs_c=main.get("hgvsc"),
@@ -238,6 +248,43 @@ async def annotate_variant(v: VariantInput) -> VEPAnnotation:
         coding_ref=reverse_complement(v.ref) if reverse else v.ref,
         coding_alt=reverse_complement(v.alt) if reverse else v.alt,
     )
+
+
+# Only these need the exon structure (see PVS1 in acmg.py).
+TRUNCATING = {"stop_gained", "frameshift_variant", "splice_donor_variant", "splice_acceptor_variant"}
+
+
+@retry(stop=stop_after_attempt(3), wait=wait_exponential_jitter(initial=1, max=8), reraise=True)
+async def _transcript_lookup(transcript_id: str) -> dict:
+    async with httpx.AsyncClient(timeout=20) as c:
+        # This endpoint does not take the version number ("ENST00000242839.10").
+        r = await c.get(f"{ENSEMBL}/lookup/id/{transcript_id.split('.')[0]}", params={"expand": 1}, headers={"Accept": "application/json"})
+        r.raise_for_status()
+        t = r.json()
+    return {"strand": t["strand"], "cds": [t["Translation"]["start"], t["Translation"]["end"]],
+            "exons": [[e["start"], e["end"]] for e in t["Exon"]]}
+
+
+def transcript_structure(raw: dict) -> TranscriptStructure:
+    """From genome coordinates to lengths along the transcript."""
+    low, high = raw["cds"]
+    before = coding = 0
+    for start, end in raw["exons"]:
+        coding += max(0, min(end, high) - max(start, low) + 1)
+        before += max(0, min(end, low - 1) - start + 1) if raw["strand"] == 1 else max(0, end - max(start, high + 1) + 1)
+    return TranscriptStructure(
+        exon_lengths=[end - start + 1 for start, end in raw["exons"]], cds_start=before, cds_length=coding)
+
+
+async def fetch_structure(v: VariantInput, transcript_id: str) -> TranscriptStructure | None:
+    try:
+        raw = await cached_fetch(
+            variant_key_str=variant_key(v.chrom, v.pos, v.ref, v.alt, v.assembly), source="exons",
+            fetcher=lambda: _transcript_lookup(transcript_id))
+        return transcript_structure(raw)
+    except Exception as exc:  # the classifier then falls back to a lower strength
+        log.warning("exon lookup for %s failed: %s", transcript_id, exc)
+        return None
 
 
 def _has_allele(colocated: dict, v: VariantInput) -> bool:
