@@ -170,7 +170,7 @@
 <h2>Population frequency · gnomAD v4.1</h2>
 {% if ev.gnomad.found %}
 <p><strong class="mono">{{ ev.gnomad.ac }} of {{ '{:,}'.format(ev.gnomad.an) if ev.gnomad.an }}</strong> alleles
-  ({{ num(ev.gnomad.af_global, '%.2e') }}) · {{ ev.gnomad.homozygote_count or 0 }} homozygotes</p>
+  ({{ num(ev.gnomad.af_global, '%.2e') }}) · {{ ev.gnomad.homozygote_count or 0 }} homozygote{{ '' if ev.gnomad.homozygote_count == 1 else 's' }}</p>
 {% set names = {'nfe': 'European (non-Finnish)', 'fin': 'Finnish', 'amr': 'Latin American (admixed)', 'afr': 'African', 'eas': 'East Asian', 'sas': 'South Asian', 'mid': 'Middle Eastern', 'asj': 'Ashkenazi Jewish', 'ami': 'Amish', 'remaining': 'Other'} %}
 <table>
   <thead><tr><th>Group</th><th>Carrier alleles</th><th>Alleles sequenced</th><th>Frequency</th></tr></thead>

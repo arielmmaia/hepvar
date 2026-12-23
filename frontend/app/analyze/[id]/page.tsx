@@ -188,7 +188,7 @@ export default function AnalyzePage({ params }: { params: Promise<{ id: string }
                 {gnomad.found ? (
                   <p className="mb-3 text-ink2">
                     <span className="font-display text-[26px] tracking-tight text-ink">{gnomad.ac ? percent(gnomad.af_global!) : "0"}</span>{" "}
-                    of alleles · {gnomad.ac?.toLocaleString("en")} of {gnomad.an?.toLocaleString("en")} · {gnomad.homozygote_count ?? 0} homozygotes
+                    of alleles · {gnomad.ac?.toLocaleString("en")} of {gnomad.an?.toLocaleString("en")} · {gnomad.homozygote_count ?? 0} {gnomad.homozygote_count === 1 ? "homozygote" : "homozygotes"}
                   </p>
                 ) : <p className="mb-3">Not seen in gnomAD.</p>}
                 {(gnomad.populations?.length ?? 0) > 0 ? <PopulationBarChart gnomad={gnomad} /> : gnomad.notes && <p className="text-muted">{gnomad.notes}</p>}

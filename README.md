@@ -23,6 +23,8 @@ That answer came back not because the variant was harmless, but because most of 
 
 ## What HepVar does
 
+![A HepVar report for ATP7B p.His1069Gln: Likely Pathogenic with 6 points, in agreement with ClinVar](docs/report.jpg)
+
 You enter a variant as it appears in a VCF file: genome build, chromosome, position, reference and alternate base. HepVar then:
 
 1. **Checks it.** The reference base must match the genome. If it looks copied from the c. notation of a gene on the reverse strand, HepVar says so and suggests the genomic change. GRCh37 positions are converted to GRCh38.
