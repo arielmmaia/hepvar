@@ -1,10 +1,9 @@
-"""Ensembl VEP REST annotation.
+"""Ensembl VEP annotation: gene, transcript, HGVS names, consequence and predictor scores.
 
-Returns: VEPAnnotation with HGVS c./p., consequence, rsID, UniProt accession, SIFT, PolyPhen, CADD.
+Works on GRCh38 only. GRCh37 input is converted first (see liftover.py).
 """
 from __future__ import annotations
 
-import logging
 import re
 
 import httpx
@@ -12,13 +11,14 @@ from tenacity import retry, stop_after_attempt, wait_exponential_jitter
 
 from backend.cache.store import cached_fetch, variant_key
 from backend.pipeline.aa_properties import compare as aa_compare
-from shared.schemas import TranscriptConsequence, VEPAnnotation, VariantInput
+from backend.pipeline.genes import panel_entry
+from backend.pipeline.variant import (
+    VariantError, bare_chrom, check_reference, left_align, reverse_complement, trim, vep_region,
+)
+from shared.schemas import SpliceAIScores, TranscriptConsequence, VariantInput, VEPAnnotation
 
 
-log = logging.getLogger(__name__)
-
-VEP_GRCH38 = "https://rest.ensembl.org"
-VEP_GRCH37 = "https://grch37.rest.ensembl.org"
+ENSEMBL = "https://rest.ensembl.org"
 
 THREE_TO_ONE = {
     "Ala": "A", "Arg": "R", "Asn": "N", "Asp": "D", "Cys": "C",
@@ -28,37 +28,33 @@ THREE_TO_ONE = {
     "Ter": "*", "Sec": "U", "Pyl": "O",
 }
 
-_COMPLEMENT = {"A": "T", "T": "A", "C": "G", "G": "C", "N": "N"}
-
-
-def _complement(base: str | None) -> str | None:
-    if not base:
-        return None
-    return "".join(_COMPLEMENT.get(b.upper(), b) for b in base)
-
 
 def parse_hgvs_p(hgvs_p: str | None) -> dict | None:
-    if not hgvs_p:
+    """Residue and position from a protein name.
+
+    `alt` is None for frameshifts, in-frame indels and anything else that is not one
+    residue replacing another: "p.Met285ProfsTer2" is not a Met-to-Pro substitution.
+    """
+    m = re.search(r"p\.\(?([A-Z][a-z]{2})(\d+)([^)]*)", hgvs_p or "")
+    if not m or m.group(3) in ("", "=", "%3D"):
         return None
-    m = re.search(r"p\.([A-Z][a-z]{2})(\d+)([A-Z][a-z]{2}|\*)", hgvs_p)
-    if not m:
-        return None
-    ref3, pos_s, alt3 = m.group(1), m.group(2), m.group(3)
+    ref3, change = m.group(1), m.group(3)
+    alt3 = "Ter" if change == "*" else change if change in THREE_TO_ONE else None
     return {
         "ref": ref3,
         "alt": alt3,
-        "position": int(pos_s),
+        "position": int(m.group(2)),
         "ref1letter": THREE_TO_ONE.get(ref3, "X"),
-        "alt1letter": THREE_TO_ONE.get(alt3, alt3 if alt3 == "*" else "X"),
+        "alt1letter": THREE_TO_ONE.get(alt3) if alt3 else None,
     }
 
 
-@retry(stop=stop_after_attempt(3), wait=wait_exponential_jitter(initial=1, max=8))
-async def _vep_call(server: str, region: str, allele: str) -> list:
-    url = f"{server}/vep/human/region/{region}/{allele}"
+@retry(stop=stop_after_attempt(3), wait=wait_exponential_jitter(initial=1, max=8), reraise=True)
+async def _vep_call(region: str, allele: str) -> list:
+    url = f"{ENSEMBL}/vep/human/region/{region}/{allele}"
     params = {
-        "hgvs": 1, "uniprot": 1, "domains": 1, "canonical": 1,
-        "CADD": 1, "AlphaMissense": 1, "numbers": 1, "protein": 1,
+        "hgvs": 1, "uniprot": 1, "domains": 1, "canonical": 1, "mane": 1,
+        "CADD": 1, "AlphaMissense": 1, "SpliceAI": 1, "numbers": 1, "protein": 1,
         "transcript_version": 1,
     }
     async with httpx.AsyncClient(timeout=30) as c:
@@ -67,58 +63,124 @@ async def _vep_call(server: str, region: str, allele: str) -> list:
         return r.json()
 
 
-async def annotate_variant(v: VariantInput) -> VEPAnnotation:
-    """Returns a populated VEPAnnotation. Raises on hard VEP failure (orchestrator catches)."""
-    server = VEP_GRCH38 if v.assembly == "GRCh38" else VEP_GRCH37
-    chrom = v.chrom.lstrip("chr")
+@retry(stop=stop_after_attempt(3), wait=wait_exponential_jitter(initial=1, max=8), reraise=True)
+async def _sequence(chrom: str, start: int, end: int) -> str:
+    url = f"{ENSEMBL}/sequence/region/human/{chrom}:{start}..{end}:1"
+    async with httpx.AsyncClient(timeout=20) as c:
+        r = await c.get(url, headers={"Accept": "text/plain"})
+        r.raise_for_status()
+        return r.text.strip()
 
-    # VEP region/allele construction differs for SNVs vs indels.
-    # For substitutions: region={pos}-{pos}, allele=alt
-    # For deletions (len(ref)>len(alt)): strip shared anchor base, region covers
-    #   deleted bases, allele="-"
-    # For insertions (len(alt)>len(ref)): region is between anchor and next base,
-    #   allele=inserted bases (no anchor)
-    ref, alt = v.ref, v.alt
-    if len(ref) == len(alt):                       # SNV or MNV
-        region = f"{chrom}:{v.pos}-{v.pos + len(ref) - 1}"
-        allele = alt
-    elif len(ref) > len(alt):                      # deletion
-        anchor_len = len(alt)                      # shared prefix length
-        del_start = v.pos + anchor_len
-        del_end = v.pos + len(ref) - 1
-        region = f"{chrom}:{del_start}-{del_end}"
-        allele = "-"
-    else:                                          # insertion
-        ins_start = v.pos + len(ref)               # position after anchor
-        region = f"{chrom}:{ins_start}-{ins_start}"
-        allele = alt[len(ref):]                    # strip shared anchor prefix
 
-    vk = variant_key(v.chrom, v.pos, v.ref, v.alt, v.assembly)
+async def normalise_indel(v: VariantInput) -> VariantInput:
+    """Check an indel against the genome and write it the way gnomAD does (left-aligned)."""
+    if len(v.ref) == len(v.alt):
+        return v
+    flank = 200
+    start = max(1, v.pos - flank)
 
-    payload = await cached_fetch(
-        variant_key_str=vk,
-        source="vep",
-        fetcher=lambda: _vep_call(server, region, allele),
-        persist_fixture=True,
+    async def fetcher() -> dict:
+        return {"start": start, "sequence": await _sequence(bare_chrom(v.chrom), start, v.pos + len(v.ref) - 1)}
+
+    raw = await cached_fetch(
+        variant_key_str=variant_key(v.chrom, v.pos, v.ref, v.alt, v.assembly),
+        source="reference_sequence", fetcher=fetcher,
     )
-    if not payload:
-        return VEPAnnotation()
+    seq = raw["sequence"].upper()
+    genome_ref = seq[v.pos - raw["start"]:]
+    if genome_ref != v.ref:
+        raise VariantError(
+            f"The reference allele does not match the {v.assembly} genome: at {v.chrom}:{v.pos} the genome "
+            f"has {genome_ref}, but you entered {v.ref}. Check the position, the alleles and the genome build. "
+            "No report was produced, because it would describe a different variant."
+        )
+    m = trim(v.pos, v.ref, v.alt)
+    return left_align(v, seq[: m.pos - raw["start"]])
 
-    record = payload[0] if isinstance(payload, list) else payload
+
+# Ensembl's severity order, most severe first. Used when a transcript lists several terms.
+_SEVERITY = [
+    "transcript_ablation", "splice_acceptor_variant", "splice_donor_variant", "stop_gained",
+    "frameshift_variant", "stop_lost", "start_lost", "transcript_amplification", "inframe_insertion",
+    "inframe_deletion", "missense_variant", "protein_altering_variant", "splice_donor_5th_base_variant",
+    "splice_region_variant", "splice_donor_region_variant", "splice_polypyrimidine_tract_variant",
+    "incomplete_terminal_codon_variant", "start_retained_variant", "stop_retained_variant",
+    "synonymous_variant", "coding_sequence_variant", "mature_miRNA_variant", "5_prime_UTR_variant",
+    "3_prime_UTR_variant", "non_coding_transcript_exon_variant", "intron_variant",
+    "NMD_transcript_variant", "non_coding_transcript_variant", "upstream_gene_variant",
+    "downstream_gene_variant",
+]
+_RANK = {term: i for i, term in enumerate(_SEVERITY)}
+
+
+def _worst_term(tx: dict) -> str | None:
+    terms = tx.get("consequence_terms") or []
+    return min(terms, key=lambda t: _RANK.get(t, len(_RANK))) if terms else None
+
+
+def _outside_gene(tx: dict) -> bool:
+    return _worst_term(tx) in (None, "upstream_gene_variant", "downstream_gene_variant")
+
+
+def pick_transcript(txs: list[dict]) -> dict:
+    """The transcript the report is about.
+
+    First the gene: one the variant lies in rather than beside, a liver-panel gene over
+    others, then the gene with the most severe effect. Then, within that gene, MANE
+    Select, then Ensembl canonical, then protein-coding.
+    """
+    if not txs:
+        return {}
+
+    def gene_key(t: dict):
+        rank = _RANK.get(_worst_term(t) or "", len(_RANK))
+        return (_outside_gene(t), panel_entry(t.get("gene_symbol")) is None, not t.get("gene_symbol"), rank)
+
+    best = min(txs, key=gene_key)
+    same_gene = [t for t in txs if t.get("gene_id") == best.get("gene_id")]
+    return min(same_gene, key=lambda t: (
+        not t.get("mane_select"), not t.get("canonical"), t.get("biotype") != "protein_coding",
+    ))
+
+
+def _splice_scores(tx: dict) -> SpliceAIScores | None:
+    raw = {k.upper(): v for k, v in (tx.get("spliceai") or {}).items()}
+    deltas = [raw.get(k) for k in ("DS_AG", "DS_AL", "DS_DG", "DS_DL")]
+    known = [d for d in deltas if d is not None]
+    if not known:
+        return None
+    return SpliceAIScores(
+        max_delta=max(known), acceptor_gain=deltas[0], acceptor_loss=deltas[1],
+        donor_gain=deltas[2], donor_loss=deltas[3],
+    )
+
+
+async def annotate_variant(v: VariantInput) -> VEPAnnotation:
+    """Annotate a GRCh38 variant. Raises VariantError when the reference allele is wrong."""
+    region, allele = vep_region(v)
+    payload = await cached_fetch(
+        variant_key_str=variant_key(v.chrom, v.pos, v.ref, v.alt, v.assembly),
+        source="vep",
+        fetcher=lambda: _vep_call(region, allele),
+    )
+    record = (payload[0] if isinstance(payload, list) else payload) if payload else {}
+    if not record:
+        raise RuntimeError("Ensembl returned no annotation for this position")
+
+    # VEP never objects to a wrong reference allele. It quietly annotates whatever change
+    # leads from the real genome to the alternate allele, so we have to check.
+    check_reference(v, (record.get("allele_string") or "").split("/")[0])
+
     txs = record.get("transcript_consequences") or []
-    canonical = next((t for t in txs if t.get("canonical")), txs[0] if txs else {})
-
-    hgvs_c = canonical.get("hgvsc")
-    hgvs_p = canonical.get("hgvsp")
+    main = pick_transcript(txs)
+    hgvs_p = main.get("hgvsp")
     aa_change = parse_hgvs_p(hgvs_p)
 
-    # Capture every protein-coding transcript so the dashboard can show isoform
-    # differences. Same genomic change → different cDNA position / different AA
-    # numbering across isoforms (e.g. ABCB4 c.3128 in the canonical = c.2987 in
-    # the shorter isoform, p.Tyr1043Cys vs p.Tyr996Cys).
+    # The same genomic change can have different numbering in each isoform, so the
+    # dashboard lists every transcript of the reported gene.
     transcripts: list[TranscriptConsequence] = []
     for t in txs:
-        if not t.get("transcript_id"):
+        if not t.get("transcript_id") or (main.get("gene_id") and t.get("gene_id") != main.get("gene_id")):
             continue
         p = parse_hgvs_p(t.get("hgvsp"))
         transcripts.append(TranscriptConsequence(
@@ -130,60 +192,56 @@ async def annotate_variant(v: VariantInput) -> VEPAnnotation:
             refseq_match=t.get("refseq_match"),
             hgvs_c=t.get("hgvsc"),
             hgvs_p=t.get("hgvsp"),
-            consequence=(t.get("consequence_terms") or [None])[0],
+            consequence=_worst_term(t),
             impact=t.get("impact"),
             aa_position=p.get("position") if p else None,
             aa_ref=p.get("ref1letter") if p else None,
             aa_alt=p.get("alt1letter") if p else None,
         ))
-    # Sort: canonical first, then MANE-select, then alphabetical.
-    transcripts.sort(key=lambda x: (not x.canonical, not bool(x.mane_select), x.transcript_id or ""))
+    transcripts.sort(key=lambda x: (
+        x.transcript_id != main.get("transcript_id"), not x.mane_select, not x.canonical, x.transcript_id or "",
+    ))
 
-    gene_strand = canonical.get("strand")  # 1 or -1
-    if gene_strand is not None:
-        try:
-            gene_strand = int(gene_strand)
-        except (TypeError, ValueError):
-            gene_strand = None
-    coding_ref = v.ref if gene_strand == 1 or gene_strand is None else _complement(v.ref)
-    coding_alt = v.alt if gene_strand == 1 or gene_strand is None else _complement(v.alt)
+    strand = main.get("strand")
+    reverse = strand == -1
+    rs_id = next((cv["id"] for cv in record.get("colocated_variants") or []
+                  if cv.get("id", "").startswith("rs") and _has_allele(cv, v)), None)
 
-    rs_id = None
-    clinvar_id = None
-    for cv in record.get("colocated_variants", []) or []:
-        if cv.get("id", "").startswith("rs") and not rs_id:
-            rs_id = cv["id"]
-        if cv.get("var_synonyms", {}).get("ClinVar"):
-            clinvar_id = cv["var_synonyms"]["ClinVar"][0]
-
-    raw_accession = (canonical.get("swissprot") or [None])[0]
-    # VEP returns versioned accessions like "P21439.229"; UniProt REST 303s on those.
-    clean_accession = raw_accession.split(".")[0].split("-")[0] if raw_accession else None
-
-    # Physicochemical comparison of the WT vs variant amino acid (missense only).
-    aa_substitution = None
-    if aa_change:
-        aa_substitution = aa_compare(aa_change.get("ref1letter"), aa_change.get("alt1letter"))
+    raw_accession = (main.get("swissprot") or [None])[0]
+    # VEP returns versioned accessions like "P21439.229"; UniProt REST redirects on those.
+    accession = raw_accession.split(".")[0].split("-")[0] if raw_accession else None
+    am = main.get("alphamissense") or {}
 
     return VEPAnnotation(
-        gene_symbol=canonical.get("gene_symbol"),
-        transcript_id=canonical.get("transcript_id"),
-        hgvs_c=hgvs_c,
+        gene_symbol=main.get("gene_symbol"),
+        transcript_id=main.get("transcript_id"),
+        hgvs_c=main.get("hgvsc"),
         hgvs_p=hgvs_p,
-        consequence=(canonical.get("consequence_terms") or [None])[0],
-        impact=canonical.get("impact"),
+        consequence=_worst_term(main),
+        impact=main.get("impact"),
         rs_id=rs_id,
-        clinvar_id=clinvar_id,
-        uniprot_accession=clean_accession,
-        sift={"score": canonical.get("sift_score"), "prediction": canonical.get("sift_prediction")},
-        polyphen={"score": canonical.get("polyphen_score"), "prediction": canonical.get("polyphen_prediction")},
-        cadd=canonical.get("cadd_phred"),
+        uniprot_accession=accession,
+        sift={"score": main.get("sift_score"), "prediction": main.get("sift_prediction")},
+        polyphen={"score": main.get("polyphen_score"), "prediction": main.get("polyphen_prediction")},
+        cadd=main.get("cadd_phred"),
+        alphamissense=am.get("am_pathogenicity"),
+        alphamissense_class=am.get("am_class"),
+        spliceai=_splice_scores(main),
+        exon=main.get("exon"),
+        intron=main.get("intron"),
         aa_change=aa_change,
-        aa_substitution=aa_substitution,
+        aa_substitution=aa_compare(aa_change["ref1letter"], aa_change["alt1letter"]) if aa_change else None,
         transcripts=transcripts,
-        gene_strand=gene_strand,
+        gene_strand=strand,
         genomic_ref=v.ref,
         genomic_alt=v.alt,
-        coding_ref=coding_ref,
-        coding_alt=coding_alt,
+        coding_ref=reverse_complement(v.ref) if reverse else v.ref,
+        coding_alt=reverse_complement(v.alt) if reverse else v.alt,
     )
+
+
+def _has_allele(colocated: dict, v: VariantInput) -> bool:
+    """dbSNP groups every change at a position under one rsID; ours must be in the list."""
+    m = trim(v.pos, v.ref, v.alt)
+    alleles = (colocated.get("allele_string") or "").split("/")
+    return len(v.ref) != len(v.alt) or m.alt in alleles[1:]

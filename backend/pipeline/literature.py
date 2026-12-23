@@ -1,100 +1,88 @@
-"""Multi-alias, multilingual literature search across PubMed and Europe PMC.
+"""Literature search in PubMed and Europe PMC, in English and four Romance languages.
 
-Languages searched: English, Portuguese, Spanish, Italian, French.
-Why: rare-disease case reports of variants seen in Latin-American / non-Anglophone
-patients are frequently published only in regional journals in Romance languages
-and never submitted to ClinVar curation.
+Portuguese, Spanish, Italian and French papers get their own search because case reports
+from Latin America and southern Europe often appear only in regional journals and never
+reach ClinVar.
+
+Only titles and abstracts are searched. A variant that is mentioned just in a table or in
+the full text will be missed, and nothing here reads what a paper concluded.
 """
 from __future__ import annotations
 
-import json
+import asyncio
+import html
 import logging
 import re
-from functools import lru_cache
-from pathlib import Path
-from typing import Iterable
 
 import httpx
 from tenacity import retry, stop_after_attempt, wait_exponential_jitter
 
-from backend.cache.store import cached_fetch, stable_hash, variant_key
-from backend.config import get_settings
+from backend.cache.store import cached_fetch, variant_key
+from backend.pipeline.databases import ncbi_get
+from backend.pipeline.genes import panel_entry
 from shared.schemas import LiteratureHit, VariantInput, VEPAnnotation
-
-
-@lru_cache
-def _gene_disease_terms() -> dict[str, list[str]]:
-    """Map gene symbol → short list of disease keywords (extracted from the curated
-    liver panel) for use as a relevance booster in literature searches. ABCB4 →
-    [PFIC3, LPAC, ICP], ATP7B → [Wilson disease], SERPINA1 → [Alpha-1 antitrypsin
-    deficiency], etc.
-    """
-    s = get_settings()
-    try:
-        raw = json.loads(Path(s.gene_panel_path).read_text())
-    except Exception:
-        return {}
-    out: dict[str, list[str]] = {}
-    for g in raw.get("genes", []):
-        sym = g.get("symbol")
-        diseases = g.get("diseases") or []
-        # Trim parenthetical/role suffixes for cleaner search terms.
-        clean = []
-        for d in diseases[:3]:
-            d2 = re.sub(r"\s*\(.*\)\s*", "", d).strip()
-            if d2 and d2 not in clean:
-                clean.append(d2)
-        out[sym] = clean
-    return out
 
 
 log = logging.getLogger(__name__)
 
-LANGUAGES = ["en", "pt", "es", "it", "fr"]
-EUROPEPMC_LANG_CODES = {
-    "en": "english", "pt": "portuguese", "es": "spanish", "it": "italian", "fr": "french",
-}
+
+def _disease_terms(gene: str | None) -> list[str]:
+    """Disease names for a panel gene, without their parenthetical suffixes."""
+    diseases = (panel_entry(gene) or {}).get("diseases") or []
+    clean = [re.sub(r"\s*\(.*\)\s*", "", d).strip() for d in diseases[:3]]
+    return list(dict.fromkeys(d for d in clean if d))
 
 
-def build_aliases(v: VariantInput, ann: VEPAnnotation | None) -> list[str]:
-    """Per-alias queries (unquoted, simple). Each is fired as its own search."""
-    aliases: list[str] = []
-    if ann and ann.gene_symbol:
-        gene = ann.gene_symbol
-        if ann.aa_change:
-            ac = ann.aa_change
-            short1 = f"{ac['ref1letter']}{ac['position']}{ac['alt1letter']}"  # e.g. Y1043C
-            short3 = f"{ac['ref']}{ac['position']}{ac['alt']}"                 # e.g. Tyr1043Cys
-            aliases.extend([
-                f"{gene} {short1}",
-                f"{gene} {short3}",
-                f"{gene} p.{short1}",
-                f"{gene} p.{short3}",
-            ])
-        if ann.hgvs_p:
-            short_p = ann.hgvs_p.split(":")[-1]  # "p.Tyr1043Cys"
-            aliases.append(f"{gene} {short_p}")
-        if ann.hgvs_c:
-            short_c = ann.hgvs_c.split(":")[-1]
-            aliases.append(f"{gene} {short_c}")
-        if ann.rs_id:
-            aliases.append(ann.rs_id)
-        # Gene + gene-specific diseases (read from curated panel) — keeps the
-        # fallback relevant for genes other than ABCB4.
-        diseases = _gene_disease_terms().get(gene, [])
-        if diseases:
-            terms = " OR ".join(f"\"{d}\"" for d in diseases)
-            aliases.append(f"{gene} AND ({terms})")
-        # Generic case-report fallback (gene-agnostic).
-        aliases.append(f"{gene} AND (\"case report\" OR mutation OR variant)")
+def variant_names(ann: VEPAnnotation | None) -> list[str]:
+    """The names a paper could use for this exact variant."""
+    if not ann:
+        return []
+    names: list[str] = []
+    aa = ann.aa_change
+    if aa and aa.get("alt"):
+        # "Ter", "X" and "*" are all in use for a stop codon.
+        shorts = ["*", "X"] if aa["alt"] == "Ter" else [aa["alt1letter"]]
+        names += [f"{aa['ref1letter']}{aa['position']}{x}" for x in shorts]      # Y1043C
+        names.append(f"{aa['ref']}{aa['position']}{aa['alt']}")                  # Tyr1043Cys
+    elif ann.hgvs_p and aa:
+        names.append(ann.hgvs_p.split(":")[-1].removeprefix("p."))               # Met285ProfsTer2
+    if ann.hgvs_c:
+        names.append(ann.hgvs_c.split(":")[-1])                                  # c.3128A>G
+    if ann.rs_id:
+        names.append(ann.rs_id)
+    return names
 
-    aliases.append(f"{v.chrom}:{v.pos}")
-    return list(dict.fromkeys(aliases))
+
+def build_queries(ann: VEPAnnotation | None) -> list[str]:
+    """Searches to run, most specific first."""
+    gene = ann.gene_symbol if ann else None
+    if not gene:
+        return []
+    queries = [n if n.startswith("rs") else f'{gene} AND "{n}"' for n in variant_names(ann)]
+    diseases = _disease_terms(gene)
+    if diseases:
+        queries.append(f"{gene} AND ({' OR '.join(f'{chr(34)}{d}{chr(34)}' for d in diseases)})")
+    queries.append(f'{gene} AND ("case report" OR mutation OR variant)')
+    return queries
+
+
+def mentions(text: str, names: list[str]) -> bool:
+    """Whole-token match, so that Y104C is not found inside Y1043C."""
+    return any(re.search(rf"(?<![A-Za-z0-9]){re.escape(n)}(?![A-Za-z0-9])", text, re.IGNORECASE) for n in names)
+
+
+_CASE_REPORT = re.compile(r"case report|caso cl[ií]nico|relato de caso|rapport de cas|cas clinique", re.IGNORECASE)
+_FUNCTIONAL = re.compile(
+    r"functional (?:study|studies|assay|analys[ie]s|characteri[sz]ation|impact|consequence)|"
+    r"transport (?:assay|activity)|enzym(?:e|atic) activity|site-directed mutagenesis|"
+    r"minigene|in vitro (?:expression|assay|study|studies)|expressed in (?:HEK|HepG2|COS|CHO|Sf9|HeLa|yeast)",
+    re.IGNORECASE,
+)
 
 
 # ---------- Europe PMC ----------
 
-@retry(stop=stop_after_attempt(2), wait=wait_exponential_jitter(initial=1, max=4))
+@retry(stop=stop_after_attempt(2), wait=wait_exponential_jitter(initial=1, max=4), reraise=True)
 async def _europepmc_search(query: str, page_size: int = 10) -> dict:
     url = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
     params = {
@@ -107,218 +95,134 @@ async def _europepmc_search(query: str, page_size: int = 10) -> dict:
         return r.json()
 
 
-def _parse_europepmc_hit(h: dict) -> LiteratureHit:
-    title = (h.get("title") or "").strip()
-    abstract = (h.get("abstractText") or None)
-    journal = ((h.get("journalInfo") or {}).get("journal") or {}).get("title")
-    year_raw = h.get("pubYear")
-    year = int(year_raw) if year_raw and str(year_raw).isdigit() else None
-    lang = (h.get("language") or "en").lower()[:2]
-    keys = " ".join(filter(None, [title, abstract or ""])).lower()
+def _hit(*, title: str, abstract: str | None, names: list[str], **fields) -> LiteratureHit:
+    text = f"{title} {abstract or ''}"
     return LiteratureHit(
-        pmid=h.get("pmid"),
-        doi=h.get("doi"),
-        title=title or "(no title)",
-        journal=journal,
-        year=year,
-        abstract=abstract,
-        language=lang,
-        is_case_report=("case report" in keys or "caso clinico" in keys or "caso clínico" in keys
-                        or "relato de caso" in keys or "rapport de cas" in keys),
-        is_functional_study=("functional" in keys or "transport assay" in keys or "in vitro" in keys
-                              or "expression assay" in keys),
+        title=title or "(no title)", abstract=abstract,
+        mentions_variant=mentions(text, names),
+        is_case_report=bool(_CASE_REPORT.search(text)),
+        is_functional_study=bool(_FUNCTIONAL.search(text)),
+        **fields,
     )
 
 
-async def search_europepmc_multilingual(aliases: list[str]) -> list[LiteratureHit]:
-    hits: list[LiteratureHit] = []
-    seen: set[str] = set()
+def _strip_tags(text: str | None) -> str | None:
+    return html.unescape(re.sub(r"<[^>]+>", " ", text)).strip() if text else None
 
-    # 1) Each alias fires as its own search (more reliable than complex OR queries).
-    for alias in aliases[:8]:
-        try:
-            raw = await _europepmc_search(alias, page_size=8)
-            for h in (raw.get("resultList") or {}).get("result") or []:
-                hit = _parse_europepmc_hit(h)
-                k = hit.pmid or hit.doi or hit.title
-                if k in seen:
-                    continue
-                seen.add(k)
-                hit.matched_aliases = [alias]
-                hits.append(hit)
-        except Exception as exc:
-            log.warning("europepmc alias %r failed: %s", alias, exc)
 
-    # 2) Per-language gene-level queries to surface non-English regional case reports.
-    # Use a bare {gene} search (no disease clause) because non-English abstracts
-    # rarely contain the English disease term — disease relevance is enforced by the
-    # downstream post-filter in `_rank`.
-    gene_term = aliases[0].split()[0] if aliases else None  # heuristically the gene symbol
-    if gene_term:
-        for lang in ("pt", "es", "it", "fr"):
-            q = f"({gene_term}) AND ({EUROPEPMC_LANG_CODES[lang]}[language])"
-            try:
-                raw = await _europepmc_search(q, page_size=6)
-                for h in (raw.get("resultList") or {}).get("result") or []:
-                    hit = _parse_europepmc_hit(h)
-                    hit.language = lang
-                    k = hit.pmid or hit.doi or hit.title
-                    if k in seen:
-                        continue
-                    seen.add(k)
-                    hits.append(hit)
-            except Exception as exc:
-                log.warning("europepmc %s search failed: %s", lang, exc)
-    return hits
+def _year(value) -> int | None:
+    m = re.match(r"\d{4}", str(value or ""))
+    return int(m.group()) if m else None
+
+
+_LANG3 = {"eng": "en", "por": "pt", "spa": "es", "ita": "it", "fre": "fr", "fra": "fr"}
+
+
+def _language(code: str | None) -> str:
+    code = (code or "eng").lower()
+    return _LANG3.get(code[:3], code[:2])
+
+
+async def search_europepmc(gene: str, queries: list[str], names: list[str]) -> list[LiteratureHit]:
+    searches = [(q, 8) for q in queries]
+    # Regional case reports in Romance languages rarely reach ClinVar, so look for them too.
+    searches += [(f"{gene} AND LANG:{code}", 6) for code in ("por", "spa", "ita", "fre")]
+    results = await asyncio.gather(
+        *(_europepmc_search(q, page_size=n) for q, n in searches), return_exceptions=True)
+    failures = [r for r in results if isinstance(r, Exception)]
+    if len(failures) == len(results):
+        raise RuntimeError(f"Europe PMC unavailable: {failures[0]}")
+    return [
+        _hit(
+            title=_strip_tags(h.get("title")) or "", abstract=_strip_tags(h.get("abstractText")), names=names,
+            pmid=h.get("pmid"), doi=h.get("doi"),
+            journal=((h.get("journalInfo") or {}).get("journal") or {}).get("title"),
+            year=_year(h.get("pubYear")), language=_language(h.get("language")), matched_aliases=[query],
+        )
+        for (query, _), raw in zip(searches, results) if not isinstance(raw, Exception)
+        for h in (raw.get("resultList") or {}).get("result") or []
+    ]
 
 
 # ---------- PubMed Entrez ----------
 
-NCBI_BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
-
-
-@retry(stop=stop_after_attempt(2), wait=wait_exponential_jitter(initial=1, max=4))
-async def _pubmed_search(query: str) -> list[str]:
-    s = get_settings()
-    params = {"db": "pubmed", "term": query, "retmax": 20, "retmode": "json", "tool": "hepvar", "email": s.ncbi_email}
-    if s._looks_real(s.ncbi_api_key):
-        params["api_key"] = s.ncbi_api_key
-    async with httpx.AsyncClient(timeout=25) as c:
-        r = await c.get(f"{NCBI_BASE}/esearch.fcgi", params=params)
-        r.raise_for_status()
-        return ((r.json().get("esearchresult") or {}).get("idlist") or [])
-
-
-@retry(stop=stop_after_attempt(2), wait=wait_exponential_jitter(initial=1, max=4))
-async def _pubmed_summary(ids: list[str]) -> dict:
+async def search_pubmed(queries: list[str], names: list[str]) -> list[LiteratureHit]:
+    """PubMed summaries carry no abstract, so these hits can only match on their title."""
+    ids: dict[str, str] = {}
+    for q in queries[:6]:  # one after another, to stay within NCBI's rate limit
+        found = await ncbi_get("esearch.fcgi", {"db": "pubmed", "term": q, "retmax": 10})
+        for i in (found.get("esearchresult") or {}).get("idlist") or []:
+            ids.setdefault(i, q)
     if not ids:
-        return {}
-    s = get_settings()
-    params = {"db": "pubmed", "id": ",".join(ids), "retmode": "json", "tool": "hepvar", "email": s.ncbi_email}
-    if s._looks_real(s.ncbi_api_key):
-        params["api_key"] = s.ncbi_api_key
-    async with httpx.AsyncClient(timeout=25) as c:
-        r = await c.get(f"{NCBI_BASE}/esummary.fcgi", params=params)
-        r.raise_for_status()
-        return r.json()
-
-
-async def search_pubmed(aliases: list[str]) -> list[LiteratureHit]:
-    if not aliases:
         return []
-    # Per-alias queries; collect IDs then resolve once.
-    all_ids: list[str] = []
-    seen_ids: set[str] = set()
-    for alias in aliases[:6]:
-        try:
-            ids = await _pubmed_search(alias)
-            for i in ids:
-                if i not in seen_ids:
-                    seen_ids.add(i)
-                    all_ids.append(i)
-        except Exception as exc:
-            log.warning("pubmed alias %r failed: %s", alias, exc)
-    if not all_ids:
-        return []
-    try:
-        summary = await _pubmed_summary(all_ids[:20])
-    except Exception as exc:
-        log.warning("pubmed summary failed: %s", exc)
-        return []
-    ids = all_ids
-    res = (summary.get("result") or {})
-    out: list[LiteratureHit] = []
-    for pmid in ids[:15]:
-        doc = res.get(pmid)
-        if not doc:
-            continue
-        title = doc.get("title", "(no title)")
-        keys = title.lower()
-        out.append(LiteratureHit(
-            pmid=pmid,
-            doi=next((aid["value"] for aid in doc.get("articleids", []) if aid.get("idtype") == "doi"), None),
-            title=title,
-            journal=doc.get("fulljournalname") or doc.get("source"),
-            year=int(doc["pubdate"].split()[0]) if doc.get("pubdate", "").split() and doc["pubdate"].split()[0].isdigit() else None,
-            language=(doc.get("lang") or ["eng"])[0][:2].replace("eng", "en").replace("por", "pt").replace("spa", "es").replace("ita", "it").replace("fra", "fr"),
-            is_case_report=("case report" in keys),
-            is_functional_study=("functional" in keys),
-            matched_aliases=aliases[:6],
-        ))
-    return out
+    keep = list(ids)[:30]
+    docs = (await ncbi_get("esummary.fcgi", {"db": "pubmed", "id": ",".join(keep)})).get("result") or {}
+    return [
+        _hit(
+            title=docs[i].get("title") or "", abstract=None, names=names, pmid=i,
+            doi=next((a["value"] for a in docs[i].get("articleids") or [] if a.get("idtype") == "doi"), None),
+            journal=docs[i].get("fulljournalname") or docs[i].get("source"),
+            year=_year(docs[i].get("pubdate")), language=_language((docs[i].get("lang") or ["eng"])[0]),
+            matched_aliases=[ids[i]],
+        )
+        for i in keep if i in docs
+    ]
 
 
-def _is_relevant(h: LiteratureHit, gene: str | None, diseases: list[str]) -> bool:
-    """Drop hits where the abstract+title don't even mention the gene OR a disease term.
+# ---------- Ranking ----------
 
-    SERPINA1 in particular is an abundant serum protein and shows up as a side note in
-    many proteomics / biomarker papers; this filter removes those.
-    """
-    if not gene:
-        return True
-    text = f"{h.title} {h.abstract or ''}".lower()
-    if gene.lower() in text:
-        return True
-    # Allow disease-specific match (e.g. "alpha-1 antitrypsin deficiency", "Wilson")
-    for d in diseases:
-        # Match any meaningful word from the disease name (≥4 chars)
-        for w in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", d):
-            if w.lower() in text and w.lower() not in {"type", "syndrome", "disease"}:
-                return True
-    return False
+def _names_disease(text: str, diseases: list[str]) -> bool:
+    generic = {"type", "syndrome", "disease", "deficiency", "hereditary"}
+    words = {w.lower() for d in diseases for w in re.findall(r"[A-Za-z][A-Za-z0-9\-]{3,}", d)}
+    return any(w in text for w in words - generic)
 
 
-def _rank(hits: Iterable[LiteratureHit], gene: str | None, diseases: list[str]) -> list[LiteratureHit]:
-    out = [h for h in hits if _is_relevant(h, gene, diseases)]
-    for h in out:
-        score = 0.0
-        if h.is_functional_study:
-            score += 3.0
-        if h.is_case_report:
-            score += 2.0
-        # Non-English papers are still retrieved and shown (the equity premise stands),
-        # but the +1.5 language bonus was causing non-English general papers to outrank
-        # English variant-specific papers. Ranking is now purely content-based.
-        if h.year and h.year >= 2018:
-            score += 1.0
-        score += min(len(h.abstract or ""), 800) / 800
-        # Boost hits that mention the gene+disease together — most clinically relevant.
+def rank(hits: list[LiteratureHit], gene: str, diseases: list[str]) -> list[LiteratureHit]:
+    """Papers about this variant first, then papers about the gene and its liver disease."""
+    out = []
+    for h in hits:
         text = f"{h.title} {h.abstract or ''}".lower()
-        if gene and gene.lower() in text:
-            for d in diseases:
-                for w in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", d):
-                    if w.lower() in text and w.lower() not in {"type", "syndrome", "disease"}:
-                        score += 0.6
-                        break
-                else:
-                    continue
-                break
-        h.relevance_score = round(score, 2)
+        about_gene, about_disease = gene.lower() in text, _names_disease(text, diseases)
+        if not (about_gene or about_disease):
+            continue  # also drops the same residue change in an unrelated protein
+        h.relevance_score = round(
+            10 * h.mentions_variant + 2 * h.is_functional_study + 2 * h.is_case_report
+            + about_gene + about_disease + ((h.year or 0) >= 2018) * 0.5
+            + min(len(h.abstract or ""), 800) / 1600, 2)
+        out.append(h)
     out.sort(key=lambda h: h.relevance_score, reverse=True)
     return out[:25]
 
 
-async def search_literature(v: VariantInput, ann: VEPAnnotation | None) -> list[LiteratureHit]:
-    aliases = build_aliases(v, ann)
-    vk = variant_key(v.chrom, v.pos, v.ref, v.alt, v.assembly)
+def deduplicate(hits: list[LiteratureHit]) -> list[LiteratureHit]:
+    """Keep the copy with an abstract (Europe PMC comes first) and join the search terms."""
+    seen: dict[str, LiteratureHit] = {}
+    for h in hits:
+        kept = seen.setdefault((h.pmid or h.doi or h.title).lower(), h)
+        if kept is not h:
+            kept.matched_aliases = list(dict.fromkeys(kept.matched_aliases + h.matched_aliases))
+    return list(seen.values())
 
-    gene_for_filter = ann.gene_symbol if ann else None
-    diseases_for_filter = _gene_disease_terms().get(gene_for_filter or "", [])
+
+async def search_literature(v: VariantInput, ann: VEPAnnotation | None) -> list[LiteratureHit]:
+    gene, queries, names = (ann.gene_symbol if ann else None), build_queries(ann), variant_names(ann)
+    if not gene:
+        return []
 
     async def fetcher() -> dict:
-        epmc = await search_europepmc_multilingual(aliases)
-        pm = await search_pubmed(aliases)
-        # de-dup pmid/title
-        seen: set[str] = set()
-        merged: list[LiteratureHit] = []
-        for h in epmc + pm:
-            k = (h.pmid or h.doi or h.title).lower()
-            if k in seen:
-                continue
-            seen.add(k)
-            merged.append(h)
-        ranked = _rank(merged, gene_for_filter, diseases_for_filter)
-        return {"hits": [h.model_dump() for h in ranked], "alias_hash": stable_hash(aliases)}
+        epmc, pubmed = await asyncio.gather(
+            search_europepmc(gene, queries, names), search_pubmed(queries, names), return_exceptions=True)
+        for name, r in (("Europe PMC", epmc), ("PubMed", pubmed)):
+            if isinstance(r, Exception):
+                log.warning("%s search failed: %s", name, r)
+        if isinstance(epmc, Exception) and isinstance(pubmed, Exception):
+            raise epmc
+        hits = [h for r in (epmc, pubmed) if not isinstance(r, Exception) for h in r]
+        ranked = rank(deduplicate(hits), gene, _disease_terms(gene))
+        return {"hits": [h.model_dump() for h in ranked]}
 
-    raw = await cached_fetch(variant_key_str=vk, source="literature", fetcher=fetcher, persist_fixture=True)
-    return [LiteratureHit(**h) for h in (raw or {}).get("hits", [])]
+    raw = await cached_fetch(
+        variant_key_str=variant_key(v.chrom, v.pos, v.ref, v.alt, v.assembly),
+        source="literature", fetcher=fetcher,
+    )
+    return [LiteratureHit(**h) for h in raw.get("hits") or []]

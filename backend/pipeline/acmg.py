@@ -1,300 +1,378 @@
-"""ACMG/AMP variant classification — Tavtigian Bayesian (PMID 31801977).
+"""ACMG/AMP classification from the evidence HepVar can gather by itself.
 
-Implements the criteria that can be assigned automatically from the assembled evidence:
-PVS1, PS1, PS3, PM1, PM2, PM4, PM5, PP2, PP3, PP5, BA1, BS1, BS2, BP1, BP3, BP4, BP6, BP7.
+The rules are the 2015 ACMG/AMP criteria (Richards, PMID 25741868) scored with the points
+system of Tavtigian 2020 (PMID 32720330) and refined with the ClinGen recommendations
+cited next to each rule. Thresholds are ClinGen's unless a comment says they are ours.
 
-Criteria left unassigned (require external data we don't have): PS2/PM6 (de novo + confirmed parentage),
-PS4 (case/control prevalence), PM3 (in-trans phasing), PP1/BS4 (segregation), PP4 (specific phenotype),
-BS3 (negative functional study), BP2 (compound het with dominant), BP5 (alternate cause).
+Two principles keep the result honest:
+
+* A criterion counts only when the data establish it. If a person has to read something
+  first (does this paper really show damage?), it is listed with `applied=False` and adds
+  no points.
+* Nothing is counted twice. ClinVar's verdict is compared with ours rather than added to
+  it, and correlated predictors count once.
+
+Half of the ACMG criteria need the patient or the family. HepVar cannot see those, lists
+them in `not_assessed`, and will therefore often stop at "uncertain" where a clinic with
+the full picture would not.
 """
 from __future__ import annotations
 
-from typing import Iterable
+import re
 
 from shared.schemas import (
-    ACMGCriterion,
-    ACMGResult,
-    ClinVarRecord,
-    EvidencePacket,
-    GnomadFreq,
-    LiteratureHit,
-    StructuralAnalysis,
-    VEPAnnotation,
+    ACMGCriterion, ACMGNotAssessed, ACMGResult, ClinVarRecord, EvidencePacket, GnomadFreq, VEPAnnotation,
 )
 
 
-# Tavtigian Bayesian odds (PMID 31801977 Table 2)
-ODDS = {
-    "PVS1": 350.0,
-    "PS": 18.7,
-    "PM": 4.33,
-    "PP": 2.08,
-    "BP": 1 / 2.08,
-    "BS": 1 / 18.7,
-    "BA1": 0.0,  # absolute benign override
+PRIOR = 0.10
+SUPPORTING, MODERATE, STRONG, VERY_STRONG = 1, 2, 4, 8
+_STRENGTH = {1: "Supporting", 2: "Moderate", 3: "Moderate", 4: "Strong", 8: "Very strong"}
+
+# Ghosh 2018 (PMID 30311383), Table 1: common alleles that BA1 must not call benign. The
+# ninth entry, an ACAD9 5' UTR duplication, has no protein name and is not listed here.
+BA1_EXCEPTIONS = {
+    ("HFE", "p.Cys282Tyr"), ("HFE", "p.His63Asp"), ("GJB2", "p.Val37Ile"), ("MEFV", "p.Pro369Ser"),
+    ("MEFV", "p.Arg408Gln"), ("PIBF1", "p.Arg405Gln"), ("ACADS", "p.Arg171Trp"), ("BTD", "p.Asp444His"),
 }
+BA1_FREQUENCY = 0.05
+# ClinGen leaves these two to each gene's expert panel. No panel covers these genes as a
+# group, so these are HepVar's own cautious defaults.
+BS1_FREQUENCY = 0.01
+PM2_FREQUENCY = {"recessive": 1e-4, "other": 1e-5}
 
-# Point weights (Tavtigian point system)
-WEIGHT = {
-    "PVS1": 8,
-    "PS1": 4, "PS2": 4, "PS3": 4, "PS4": 4,
-    "PM1": 2, "PM2": 2, "PM3": 2, "PM4": 2, "PM5": 2, "PM6": 2,
-    "PP1": 1, "PP2": 1, "PP3": 1, "PP4": 1, "PP5": 1,
-    "BA1": -8, "BS1": -4, "BS2": -4, "BS3": -4, "BS4": -4,
-    "BP1": -1, "BP2": -1, "BP3": -1, "BP4": -1, "BP5": -1, "BP6": -1, "BP7": -1,
-}
+NMD_CONSEQUENCES = {"stop_gained", "frameshift_variant"}
+SPLICE_SITE = {"splice_donor_variant", "splice_acceptor_variant"}
+LENGTH_CHANGE = {"inframe_insertion", "inframe_deletion", "stop_lost"}
 
-PRIOR = 0.10  # prior probability of pathogenicity
-
-NULL_CONSEQUENCES = {
-    "stop_gained", "frameshift_variant", "splice_donor_variant", "splice_acceptor_variant",
-    "start_lost", "transcript_ablation",
-}
-
-INFRAME = {"inframe_insertion", "inframe_deletion"}
-SYNONYMOUS = {"synonymous_variant"}
-MISSENSE = {"missense_variant"}
+NEEDS_PATIENT_DATA = [
+    ("PP4", "Does the patient's phenotype point specifically to this gene?"),
+    ("PM3", "For a recessive disease: is there a second pathogenic variant on the other copy of the gene?"),
+    ("PP1 / BS4", "Does the variant travel with the disease in the family?"),
+    ("PS2 / PM6", "Did the variant arise new in the patient (parents tested)?"),
+    ("PS4", "How many unrelated patients carry it, compared with controls?"),
+    ("BS2", "Has it been seen in healthy adults with the genotype that should cause disease?"),
+    ("BP2 / BP5", "Is there another genetic explanation for the disease?"),
+]
 
 
-def _odds_for(code: str) -> float:
-    if code == "PVS1":
-        return ODDS["PVS1"]
-    if code.startswith("PS"):
-        return ODDS["PS"]
-    if code.startswith("PM"):
-        return ODDS["PM"]
-    if code.startswith("PP"):
-        return ODDS["PP"]
-    if code == "BA1":
-        return 0.0  # absolute
-    if code.startswith("BS"):
-        return ODDS["BS"]
-    if code.startswith("BP"):
-        return ODDS["BP"]
-    return 1.0
+def posterior(points: int) -> float:
+    """Tavtigian: 8 points equal odds of 350 to 1, starting from a 10% prior."""
+    odds = 350 ** (points / 8)
+    return odds * PRIOR / ((odds - 1) * PRIOR + 1)
 
 
-def _bayesian_posterior(applied: list[str]) -> float:
-    if "BA1" in applied:
-        return 0.001
-    combined = 1.0
-    for c in applied:
-        combined *= _odds_for(c)
-    p = PRIOR
-    return (p * combined) / (1 - p + p * combined)
-
-
-def _label_from_posterior(p: float) -> str:
-    if p >= 0.99:
+def label_for(points: int) -> str:
+    if points >= 10:
         return "Pathogenic"
-    if p >= 0.90:
+    if points >= 6:
         return "Likely Pathogenic"
-    if p <= 0.001:
+    if points <= -7:
         return "Benign"
-    if p <= 0.10:
+    # The points paper puts "Likely Benign" at -1. The 2015 guideline asks for at least two
+    # supporting lines, and one weak prediction is thin ground for reassurance, so we do too.
+    if points <= -2:
         return "Likely Benign"
     return "VUS"
 
 
-# ---------- per-criterion logic ----------
+def _direction(significance: str | None) -> str | None:
+    """'pathogenic', 'benign' or 'uncertain' for a ClinVar significance; None when it has none."""
+    s = (significance or "").lower()
+    if "conflicting" in s or "uncertain" in s:
+        return "uncertain"
+    if "pathogenic" in s:
+        return "pathogenic"
+    if "benign" in s:
+        return "benign"
+    return None
 
-def _is_pathogenic_clinvar(cv: ClinVarRecord | None) -> bool:
-    if not cv or not cv.clinical_significance:
+
+class _Score:
+    def __init__(self) -> None:
+        self.criteria: list[ACMGCriterion] = []
+        self.notes: list[str] = []
+
+    def add(self, code: str, weight: int, rationale: str, *, applied: bool = True) -> None:
+        strength = "Stand-alone" if code == "BA1" else _STRENGTH[abs(weight)]
+        self.criteria.append(ACMGCriterion(
+            code=code, weight=weight, applied=applied, strength=strength, rationale=rationale))
+
+    def has(self, code: str) -> bool:
+        return any(c.code == code and c.applied for c in self.criteria)
+
+    @property
+    def points(self) -> int:
+        return sum(c.weight for c in self.criteria if c.applied)
+
+
+# ---------- one function per kind of evidence ----------
+
+def _population(s: _Score, ann: VEPAnnotation, freq: GnomadFreq | None, inheritance: str) -> None:
+    if freq is None:
+        s.notes.append("gnomAD could not be reached, so frequency (PM2, BS1, BA1) was not assessed. Run it again later.")
+        return
+    recessive = "AR" in inheritance
+    if not freq.found:
+        s.add("PM2", SUPPORTING, "Not seen in gnomAD v4.1. Counted as supporting only, per ClinGen: "
+                                 "most rare variants are harmless.")
+        return
+    if freq.grpmax_af is None:
+        s.notes.append("Too few people were sequenced at this position in gnomAD to judge its frequency.")
+        return
+    where = f"{freq.grpmax_af:.2%} in gnomAD's {freq.grpmax_population} group (its highest)"
+
+    if freq.grpmax_af > BA1_FREQUENCY:
+        name = (ann.hgvs_p or "").split(":")[-1]
+        if (ann.gene_symbol, name) in BA1_EXCEPTIONS:
+            s.notes.append(
+                f"This allele is common ({where}), but ClinGen lists it as an exception to the "
+                "'too common to cause disease' rule (PMID 30311383), so BA1 does not apply.")
+            return
+        s.add("BA1", -8, f"Too common for a rare single-gene disease: {where}; the limit is 5%. This does not "
+                         "exclude a small effect on the risk of a common disease.")
+        return
+    if freq.grpmax_faf95 > BS1_FREQUENCY:
+        if recessive:
+            s.notes.append(f"Fairly common ({where}). BS1 is not applied: healthy carriers of a recessive "
+                           "allele can be this frequent.")
+        else:
+            s.add("BS1", -4, f"More common than expected for the disease: {where}.")
+        return
+    limit = PM2_FREQUENCY["recessive" if recessive else "other"]
+    if freq.grpmax_faf95 < limit:
+        s.add("PM2", SUPPORTING, f"Very rare in gnomAD: {freq.ac} of {freq.an:,} alleles. Counted as supporting "
+                                 "only, per ClinGen: most rare variants are harmless.")
+    else:
+        s.notes.append(f"Too frequent for PM2 ({where}), too rare to count against it.")
+
+
+def _loss_of_function(s: _Score, ev: EvidencePacket, ann: VEPAnnotation, panel: dict | None) -> None:
+    """PVS1 with the strength levels of Abou Tayoun 2018 (PMID 30192042)."""
+    kind = ann.consequence
+    if kind not in NMD_CONSEQUENCES | SPLICE_SITE | {"start_lost", "transcript_ablation"}:
+        return
+    readable = kind.replace("_", " ")
+    if panel is None:
+        s.notes.append(f"This is a {readable}, but {ann.gene_symbol or 'the gene'} is not in HepVar's liver panel, so "
+                       "whether losing the gene causes disease (PVS1) was not judged.")
+        return
+    gene = panel["symbol"]
+    if panel.get("lof_mechanism") is False:
+        s.notes.append(f"PVS1 is not applied to this {readable}. {panel['lof_note']}")
+        return
+
+    if kind == "transcript_ablation":
+        s.add("PVS1", VERY_STRONG, f"Removes the whole {gene} transcript; losing {gene} causes disease.")
+    elif kind == "start_lost":
+        s.add("PVS1", SUPPORTING, "Removes the start codon. Translation often restarts further along, so ClinGen "
+                                  "allows only supporting strength unless an expert shows otherwise.")
+    elif kind in SPLICE_SITE:
+        s.add("PVS1", STRONG, f"Destroys an essential splice site in {gene}. Kept at strong because HepVar does not "
+                              "work out whether the resulting transcript stays in frame.")
+    else:
+        number, _, total = (ann.exon or "").partition("/")
+        if not number or number != total:
+            text = f"A {readable} in exon {ann.exon or '?'} of {gene}. The transcript should be destroyed, and losing {gene} causes disease."
+            if number.isdigit() and total.isdigit() and int(number) == int(total) - 1:
+                text += (" Check the position: if the new stop falls in the last 50 bases of this second-to-last "
+                         "exon, the transcript survives and the strength should be lower.")
+            s.add("PVS1", VERY_STRONG, text)
+            return
+        length = (ev.uniprot or {}).get("length")
+        position = (ann.aa_change or {}).get("position")
+        lost = (length - position + 1) / length if length and position else None
+        strong = lost is not None and lost > 0.10
+        s.add("PVS1", STRONG if strong else MODERATE,
+              f"A {readable} in the last exon of {gene}, where a shortened protein is made instead of none"
+              + (f"; about {lost:.0%} of the protein is lost." if lost is not None else "."))
+
+
+def _computational(s: _Score, ev: EvidencePacket, ann: VEPAnnotation) -> None:
+    """PP3 and BP4 from one calibrated tool; BP7 for silent changes.
+
+    AlphaMissense intervals: Bergquist 2025 (PMID 40084623, Table 1). CADD, used only when
+    AlphaMissense has no score: Pejaver 2022 (PMID 36413997, Table 2). SpliceAI: Walker
+    2023 (PMID 37352859). SIFT and PolyPhen are displayed but not counted, because adding
+    up correlated tools exaggerates the evidence.
+    """
+    splice = ann.spliceai.max_delta if ann.spliceai else None
+    # A canonical splice-site change already has PVS1 for the same reason (PMID 30192042).
+    splice_damage = splice is not None and splice >= 0.2 and not s.has("PVS1")
+    weight, text = 0, ""
+
+    if ann.consequence == "missense_variant":
+        score = ev.structure.alphamissense_score if ev.structure else ann.alphamissense
+        if score is not None:
+            tool = f"AlphaMissense score {score:.3f}"
+            weight = (4 if score >= 0.990 else 2 if score >= 0.906 else 1 if score >= 0.792 else
+                      -2 if score <= 0.099 else -1 if score <= 0.169 else 0)
+        elif ann.cadd is not None:
+            tool = f"CADD score {ann.cadd:.1f} (AlphaMissense has none for this change)"
+            weight = (2 if ann.cadd >= 28.1 else 1 if ann.cadd >= 25.3 else
+                      -2 if ann.cadd <= 17.3 else -1 if ann.cadd <= 22.7 else 0)
+        else:
+            tool = ""
+            s.notes.append("No calibrated predictor has a score for this change, so its effect on the protein was not predicted.")
+        if weight:
+            meaning = "damage" if weight > 0 else "no damage"
+            text = f"{tool}, in the range calibrated as {_STRENGTH[abs(weight)].lower()} evidence of {meaning}."
+        elif tool:
+            s.notes.append(f"{tool} falls in the range that calibration studies found uninformative.")
+
+    if splice_damage and weight <= 1:
+        weight, text = SUPPORTING, f"SpliceAI predicts altered splicing (score {splice:.2f}; 0.20 or more counts)."
+    if weight > 0:
+        # Pejaver 2022: PM1 and PP3 overlap, so together they are limited to strong.
+        if s.has("PM1") and weight + MODERATE > STRONG:
+            weight = STRONG - MODERATE
+            text += " Reduced to moderate, because ClinGen limits PM1 and PP3 together to 4 points."
+        s.add("PP3", weight, text)
+    elif weight < 0:
+        s.add("BP4", weight, text)
+    elif splice is not None and splice <= 0.1 and _is_silent(ann):
+        s.add("BP4", -SUPPORTING, f"SpliceAI predicts no effect on splicing (score {splice:.2f}; 0.10 or less counts).")
+        s.add("BP7", -SUPPORTING, "Does not change the protein and is not predicted to alter splicing.")
+
+
+def _is_silent(ann: VEPAnnotation) -> bool:
+    """Synonymous, or intronic at +7 / -21 or deeper."""
+    if ann.consequence == "synonymous_variant":
+        return True
+    m = re.search(r"c\.[-*]?\d+([+-])(\d+)", ann.hgvs_c or "")
+    if ann.consequence != "intron_variant" or not m:
         return False
-    s = cv.clinical_significance.lower()
-    # "conflicting" review status must not trigger PS1/PP5 — conflicting
-    # submissions do not constitute a reputable consensus classification.
-    if cv.review_status and "conflict" in (cv.review_status or "").lower():
-        return False
-    return "pathogenic" in s and "benign" not in s and "uncertain" not in s
+    return int(m.group(2)) >= (7 if m.group(1) == "+" else 21)
 
 
-def _is_benign_clinvar(cv: ClinVarRecord | None) -> bool:
-    if not cv or not cv.clinical_significance:
-        return False
-    s = cv.clinical_significance.lower()
-    if cv.review_status and "conflict" in (cv.review_status or "").lower():
-        return False
-    return "benign" in s and "pathogenic" not in s and "uncertain" not in s
+def _location(s: _Score, ev: EvidencePacket, ann: VEPAnnotation) -> None:
+    """PM1. Being somewhere inside a named domain is not enough: most proteins are mostly domains."""
+    st = ev.structure
+    if st is None or ann.consequence != "missense_variant":
+        return
+    if st.numbering_mismatch:
+        s.notes.append("The transcript and the UniProt sequence are numbered differently here, so nothing about "
+                       "the residue's position in the protein was used.")
+    if st.functional_site:
+        s.add("PM1", MODERATE, f"Changes a residue with an established critical role: {st.functional_site} "
+                               f"[{st.functional_site_source}].")
+    elif st.in_disulfide_bond:
+        s.add("PM1", MODERATE, "Removes a cysteine that UniProt records in a disulfide bond. That usually matters, but "
+                               "ClinGen leaves it to gene experts whether it counts as PM1.", applied=False)
 
 
-def _has_functional_study(lit: list[LiteratureHit]) -> bool:
-    return any(h.is_functional_study for h in lit)
+def _same_residue(s: _Score, ann: VEPAnnotation, cv: ClinVarRecord | None) -> None:
+    """PS1 and PM5 from other ClinVar variants at the same amino acid."""
+    if cv is None or ann.consequence != "missense_variant":
+        return
+    known = [n for n in cv.same_residue if _direction(n.clinical_significance) == "pathogenic"]
+    if not known:
+        return
+    # Same change first, then better reviewed, then plainly "Pathogenic" over "Likely".
+    known.sort(key=lambda n: (not n.same_amino_acid_change, -(n.star_rating or 0),
+                              "likely" in (n.clinical_significance or "").lower()))
+    n = known[0]
+    code, weight = ("PS1", STRONG) if n.same_amino_acid_change else ("PM5", MODERATE)
+    if "likely" in n.clinical_significance.lower():
+        weight //= 2
+    what = ("The same amino-acid change, caused by a different DNA change," if n.same_amino_acid_change
+            else f"A different change of the same amino acid ({n.hgvs_p})")
+    text = f"{what} is {n.clinical_significance.lower()} in ClinVar ({n.accession}, {_stars(n.star_rating)})."
+    solid = (n.star_rating or 0) >= 2
+    if not solid:
+        text += " Not counted, because it rests on fewer than two agreeing laboratories."
+    s.add(code, weight, text, applied=solid)
 
 
-def _predictors_pathogenic(ann: VEPAnnotation | None, struct: StructuralAnalysis | None) -> int:
-    score = 0
-    if ann:
-        if ann.sift and ann.sift.get("prediction") == "deleterious":
-            score += 1
-        if ann.polyphen and ann.polyphen.get("prediction") in ("probably_damaging", "possibly_damaging"):
-            score += 1
-        if ann.cadd is not None and ann.cadd >= 20:
-            score += 1
-    if struct:
-        if struct.alphamissense_score is not None and struct.alphamissense_score >= 0.564:
-            score += 1
-        if struct.ddg_kcal_mol is not None and struct.ddg_kcal_mol >= 2.0:
-            score += 1
-    return score
+def _functional_papers(s: _Score, ev: EvidencePacket) -> None:
+    papers = [h for h in ev.literature if h.mentions_variant and h.is_functional_study][:4]
+    if papers:
+        cites = ", ".join(f"PMID {h.pmid}" if h.pmid else h.title[:60] for h in papers)
+        s.add("PS3", STRONG, f"To read: {cites}. The abstract names this variant and describes laboratory experiments. "
+                             "If a validated assay shows damage, PS3 can add up to 4 points; if it shows normal "
+                             "function, BS3 can remove up to 4.", applied=False)
 
 
-def _predictors_benign(ann: VEPAnnotation | None, struct: StructuralAnalysis | None) -> int:
-    score = 0
-    if ann:
-        if ann.sift and ann.sift.get("prediction") == "tolerated":
-            score += 1
-        if ann.polyphen and ann.polyphen.get("prediction") == "benign":
-            score += 1
-        if ann.cadd is not None and ann.cadd < 10:
-            score += 1
-    if struct:
-        if struct.alphamissense_score is not None and struct.alphamissense_score <= 0.34:
-            score += 1
-    return score
+# ---------- putting it together ----------
+
+def _stars(n: int | None) -> str:
+    return "no review stars" if not n else f"{n} review star{'s' if n > 1 else ''}"
+
+
+def _compare_with_clinvar(cv: ClinVarRecord | None, label: str) -> tuple[str, str]:
+    if cv is None:
+        return "no_assertion", "ClinVar could not be reached, so the comparison with it is missing. Run it again later."
+    if not cv.accession:
+        return "no_assertion", "ClinVar has no record of this exact variant."
+    theirs = _direction(cv.clinical_significance)
+    record = f"ClinVar lists this exact variant as {cv.clinical_significance or 'unclassified'} ({cv.accession}, {_stars(cv.star_rating)})."
+    if theirs is None or not cv.star_rating:
+        return "no_assertion", record + " That carries no reviewed clinical classification."
+    ours = "pathogenic" if "Pathogenic" in label else "benign" if "Benign" in label else "uncertain"
+    if theirs == ours:
+        return "agrees", record
+    if theirs == "uncertain":
+        return "disagrees", record + " Laboratories have not reached a firm conclusion, so treat HepVar's result with care."
+    if cv.star_rating >= 2:
+        return "disagrees", record + (
+            " That verdict can draw on patients and experiments that HepVar cannot see. "
+            "Where the two differ, rely on ClinVar.")
+    return "disagrees", record + " It comes from a single laboratory; check its reasoning on the ClinVar page."
+
+
+def _confidence(ev: EvidencePacket, points: int, label: str, s: _Score) -> tuple[str, str]:
+    """How firmly the label stands. This is not the probability that the variant is pathogenic."""
+    failed = [x.name for x in ev.sources if x.status == "error" and x.name in ("gnomad", "clinvar", "structure", "uniprot")]
+    if failed:
+        return "Low", f"Could not be reached: {', '.join(failed)}."
+    if s.has("BA1"):
+        return "High", "The frequency alone settles it."
+    if label_for(points + 1) != label or label_for(points - 1) != label:
+        return "Medium", "One point more or less would change the category."
+    return "High", "It would take at least two points to change the category."
+
+
+def _to_next(points: int, label: str) -> str | None:
+    target = {"VUS": (6, "Likely Pathogenic"), "Likely Pathogenic": (10, "Pathogenic")}.get(label)
+    if not target:
+        return None
+    gap = target[0] - points
+    return f"{gap} point{'s' if gap > 1 else ''} short of {target[1]}"
 
 
 def classify(ev: EvidencePacket) -> ACMGResult:
-    ann = ev.annotation
-    cv = ev.clinvar
-    af = ev.gnomad
-    struct = ev.structure
-    lit = ev.literature
-    panel_entry = (ev.liver_context.panel_entry if ev.liver_context else None)
+    ann = ev.annotation or VEPAnnotation()
+    panel = ev.liver_context.panel_entry if ev.liver_context else None
+    s = _Score()
 
-    crits: list[ACMGCriterion] = []
+    _loss_of_function(s, ev, ann, panel)
+    _same_residue(s, ann, ev.clinvar)
+    _location(s, ev, ann)
+    _population(s, ann, ev.gnomad, (panel or {}).get("inheritance") or "")
+    if ann.consequence in LENGTH_CHANGE:
+        s.add("PM4", MODERATE, "Changes the length of the protein. Check that it is not inside a repeat, where such "
+                               "changes are often harmless.")
+    _computational(s, ev, ann)
+    _functional_papers(s, ev)
 
-    consequence = (ann.consequence if ann else None) or ""
-    is_null = consequence in NULL_CONSEQUENCES
-    is_inframe = consequence in INFRAME
-    is_synonymous = consequence in SYNONYMOUS
-    is_missense = consequence in MISSENSE
-
-    in_lof_intolerant_panel = panel_entry is not None  # all our panel genes treated as LoF-intolerant for hep disease
-
-    # PVS1: null in LoF-intolerant gene
-    if is_null and in_lof_intolerant_panel:
-        crits.append(ACMGCriterion(code="PVS1", weight=WEIGHT["PVS1"], applied=True,
-                                    rationale=f"Null variant ({consequence}) in {panel_entry['symbol']} where loss-of-function is an established disease mechanism."))
-
-    # PS1: ClinVar already classifies the same protein change as pathogenic
-    if cv and _is_pathogenic_clinvar(cv) and ann and ann.hgvs_p:
-        crits.append(ACMGCriterion(code="PS1", weight=WEIGHT["PS1"], applied=True,
-                                    rationale=f"ClinVar classifies the same amino-acid change ({ann.hgvs_p}) as pathogenic ({cv.clinical_significance})."))
-
-    # PS3: well-established functional study shows damaging effect
-    if _has_functional_study(lit):
-        funcs = [h for h in lit if h.is_functional_study][:3]
-        cite = "; ".join(filter(None, [f"PMID:{h.pmid}" if h.pmid else h.title[:60] for h in funcs]))
-        crits.append(ACMGCriterion(code="PS3", weight=WEIGHT["PS3"], applied=True,
-                                    rationale=f"Functional studies in the literature support a damaging effect ({cite})."))
-
-    # PM1: in well-defined functional domain or active site
-    if struct and (struct.in_active_site or struct.domain_at_position):
-        loc = "active site" if struct.in_active_site else f"domain '{struct.domain_at_position}'"
-        crits.append(ACMGCriterion(code="PM1", weight=WEIGHT["PM1"], applied=True,
-                                    rationale=f"Variant falls in a well-established functional region ({loc})."))
-
-    # PM2: absent or very rare
-    if af is not None:
-        if (af.af_global is None) or (af.af_global < 1e-4):
-            crits.append(ACMGCriterion(code="PM2", weight=WEIGHT["PM2"], applied=True,
-                                        rationale=f"Absent or extremely rare in gnomAD (global AF = {af.af_global if af.af_global is not None else 'absent'})."))
-
-    # PM4: in-frame indel
-    if is_inframe:
-        crits.append(ACMGCriterion(code="PM4", weight=WEIGHT["PM4"], applied=True,
-                                    rationale="In-frame insertion/deletion alters protein length."))
-
-    # PP2: missense in a gene where missense is a known pathogenic mechanism (panel curated)
-    if is_missense and in_lof_intolerant_panel:
-        crits.append(ACMGCriterion(code="PP2", weight=WEIGHT["PP2"], applied=True,
-                                    rationale=f"Missense variant in {panel_entry['symbol']}, a curated liver disease gene with established missense pathogenicity."))
-
-    # PP3: ≥2 in silico predictors agree on damaging
-    n_path = _predictors_pathogenic(ann, struct)
-    if n_path >= 2:
-        crits.append(ACMGCriterion(code="PP3", weight=WEIGHT["PP3"], applied=True,
-                                    rationale=f"{n_path} computational predictors (SIFT/PolyPhen/CADD/AlphaMissense/ΔΔG) agree on a damaging effect."))
-
-    # PP5: reputable source classifies pathogenic
-    if cv and _is_pathogenic_clinvar(cv):
-        crits.append(ACMGCriterion(code="PP5", weight=WEIGHT["PP5"], applied=True,
-                                    rationale=f"Reputable source (ClinVar, {cv.review_status}) classifies as pathogenic."))
-
-    inheritance = (panel_entry.get("inheritance") or "") if panel_entry else ""
-    is_ar = "AR" in inheritance
-
-    # BA1: AF > 5% for dominant genes; for AR genes the relevant threshold is
-    # whether the *homozygote* frequency is too high — analogous to BS1 logic.
-    # A carrier allele frequency of e.g. 6% (HFE C282Y) is fully consistent with
-    # AR disease prevalence of ~0.3% homozygotes; BA1 must not fire here.
-    # For AR genes, apply BA1 only when af > sqrt(0.05) ≈ 22%, meaning even
-    # homozygote frequency would exceed 5%.
-    ba1_threshold = 0.222 if is_ar else 0.05
-    if af and af.af_global is not None and af.af_global > ba1_threshold:
-        crits.append(ACMGCriterion(code="BA1", weight=WEIGHT["BA1"], applied=True,
-                                    rationale=f"Global allele frequency in gnomAD ({af.af_global:.4f}) exceeds {'22%' if is_ar else '5%'} — too common to be a fully penetrant {'recessive' if is_ar else 'dominant'} rare-disease cause."))
-
-    # BS1: AF > 1% for dominant/haploinsufficiency genes only.
-    # For autosomal recessive genes, carrier frequency alone is not evidence against
-    # pathogenicity — the relevant comparison is homozygote frequency vs disease
-    # prevalence, which is already captured by BS2. Applying BS1 to AR genes
-    # incorrectly penalises known high-frequency carrier alleles (e.g. SERPINA1 Z).
-    elif af and af.af_global is not None and af.af_global > 0.01 and not is_ar:
-        crits.append(ACMGCriterion(code="BS1", weight=WEIGHT["BS1"], applied=True,
-                                    rationale=f"Global allele frequency in gnomAD ({af.af_global:.4f}) is higher than expected for a dominant disorder."))
-
-    # BS2: observed in confirmed-healthy homozygotes for a fully penetrant recessive disorder.
-    # Only fires when the gnomAD homozygote count substantially exceeds what disease
-    # prevalence predicts. Threshold: homozygote_freq (af²) must be >10× the
-    # expected disease prevalence (~1/10 000 for our panel). af > ~0.03 → af² > 0.001.
-    # This prevents BS2 from firing on high-carrier-frequency alleles like SERPINA1 Z
-    # (af ~1.6%) whose PiZZ gnomAD homozygotes are NOT confirmed disease-free
-    # (gnomAD v4 excludes severe paediatric disease but not adult-onset liver disease).
-    if (af and af.homozygote_count and af.homozygote_count > 5
-            and is_ar and af.af_global is not None and af.af_global > 0.05):
-        crits.append(ACMGCriterion(code="BS2", weight=WEIGHT["BS2"], applied=True,
-                                    rationale=f"{af.homozygote_count} homozygotes observed in gnomAD; homozygote frequency ({af.af_global**2:.4%}) substantially exceeds expected disease prevalence."))
-
-    # BP1: missense in a gene where truncating mechanism dominates (heuristic skip — none of our panel is haploinsufficient-only)
-
-    # BP3: in-frame indel in repeat / non-functional region (skip without InterPro mapping context)
-
-    # BP4: predictors agree on benign
-    n_ben = _predictors_benign(ann, struct)
-    if n_ben >= 2:
-        crits.append(ACMGCriterion(code="BP4", weight=WEIGHT["BP4"], applied=True,
-                                    rationale=f"{n_ben} computational predictors agree on a benign effect."))
-
-    # BP6: reputable source classifies benign
-    if cv and _is_benign_clinvar(cv):
-        crits.append(ACMGCriterion(code="BP6", weight=WEIGHT["BP6"], applied=True,
-                                    rationale=f"Reputable source (ClinVar, {cv.review_status}) classifies as benign."))
-
-    # BP7: synonymous at non-conserved (skip — would need PhyloP from VEP, often missing)
-
-    # ---- Score & label ----
-    applied_codes = [c.code for c in crits]
-    posterior = _bayesian_posterior(applied_codes)
-    label = _label_from_posterior(posterior)
-
-    points = sum(c.weight for c in crits)
-
-    # Confidence: weight criterion strength, not count
-    strong_count = sum(1 for c in crits if abs(c.weight) >= 4)
-    moderate_count = sum(1 for c in crits if abs(c.weight) == 2)
-    if strong_count >= 1 or moderate_count >= 3:
-        confidence = "High"
-    elif moderate_count >= 1 or len(crits) >= 3:
-        confidence = "Medium"
-    else:
-        confidence = "Low"
+    points = s.points
+    label = "Benign" if s.has("BA1") else label_for(points)
+    agreement, message = _compare_with_clinvar(ev.clinvar, label)
+    confidence, reason = _confidence(ev, points, label, s)
+    if panel is None:
+        s.notes.append(f"{ann.gene_symbol or 'This gene'} is not in HepVar's liver panel, so its inheritance and "
+                       "disease mechanism were not taken into account.")
 
     return ACMGResult(
         label=label,  # type: ignore[arg-type]
         score=points,
-        posterior=round(posterior, 4),
+        posterior=0.001 if s.has("BA1") else round(posterior(points), 4),
         confidence=confidence,  # type: ignore[arg-type]
-        criteria=crits,
+        confidence_reason=reason,
+        criteria=s.criteria,
+        not_assessed=[ACMGNotAssessed(code=c, reason=r) for c, r in NEEDS_PATIENT_DATA],
+        points_to_next=_to_next(points, label),
+        clinvar_agreement=agreement,  # type: ignore[arg-type]
+        clinvar_message=message,
+        notes=s.notes,
     )
