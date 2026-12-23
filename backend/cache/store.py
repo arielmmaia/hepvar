@@ -1,14 +1,13 @@
-"""Disk-backed key-value cache + fixture override for offline demo.
+"""Disk cache for database responses, plus the offline demo fixtures.
 
-When `HEPVAR_DEMO_MODE=1`, every cache miss falls through to the on-disk fixtures dir
-(`evidence/fixtures/<variant_key>/<source>.json`) before any network call. This guarantees
-the demo runs offline-safely.
+`HEPVAR_DEMO_MODE=1` answers from `evidence/fixtures/<variant>/<source>.json` first.
+`HEPVAR_PERSIST_FIXTURES=1` writes new fixtures. It is off by default on purpose: the
+fixtures folder is under version control, so writing to it for every analysis would put
+patients' variants into git.
 """
 from __future__ import annotations
 
-import hashlib
 import json
-import os
 from pathlib import Path
 from typing import Any, Awaitable, Callable
 
@@ -16,6 +15,8 @@ import diskcache
 
 from backend.config import get_settings
 
+# Raise this when the shape or the meaning of cached payloads changes.
+CACHE_VERSION = 2
 
 _cache: diskcache.Cache | None = None
 
@@ -33,26 +34,18 @@ def variant_key(chrom: str, pos: int, ref: str, alt: str, assembly: str = "GRCh3
     return f"{assembly}_{chrom}_{pos}_{ref}_{alt}"
 
 
-def stable_hash(payload: Any) -> str:
-    return hashlib.sha256(json.dumps(payload, sort_keys=True, default=str).encode()).hexdigest()[:16]
-
-
 def fixture_path(variant_key_str: str, source: str) -> Path:
-    s = get_settings()
-    return Path(s.fixtures_dir) / variant_key_str / f"{source}.json"
+    return Path(get_settings().fixtures_dir) / variant_key_str / f"{source}.json"
 
 
-def load_fixture(variant_key_str: str, source: str) -> dict | None:
+def load_fixture(variant_key_str: str, source: str) -> Any | None:
     p = fixture_path(variant_key_str, source)
-    if p.exists():
-        try:
-            return json.loads(p.read_text())
-        except Exception:
-            return None
-    return None
+    if not p.exists():
+        return None
+    return json.loads(p.read_text())
 
 
-def save_fixture(variant_key_str: str, source: str, data: dict) -> None:
+def save_fixture(variant_key_str: str, source: str, data: Any) -> None:
     p = fixture_path(variant_key_str, source)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(data, indent=2, default=str))
@@ -62,37 +55,30 @@ async def cached_fetch(
     *,
     variant_key_str: str,
     source: str,
-    fetcher: Callable[[], Awaitable[dict]],
+    fetcher: Callable[[], Awaitable[Any]],
     ttl_seconds: int = 60 * 60 * 24 * 7,
-    persist_fixture: bool = False,
-) -> dict:
-    """Cache-then-fixture-then-network pattern.
+) -> Any:
+    """Fixture (demo mode only), then cache, then network.
 
-    Resolution order:
-      1. demo mode + fixture exists  → fixture
-      2. diskcache hit               → cached
-      3. fetcher()                   → network; cached + optional fixture write
+    A fetcher must raise when the source cannot be reached. An empty answer is returned
+    but never cached, so one bad minute at a database cannot look like "no record" for a week.
     """
     s = get_settings()
-    cache_key = f"{variant_key_str}::{source}"
-
     if s.demo_mode:
         fix = load_fixture(variant_key_str, source)
         if fix is not None:
             return fix
 
+    cache_key = f"v{CACHE_VERSION}::{variant_key_str}::{source}"
     c = _get_cache()
     hit = c.get(cache_key)
     if hit is not None:
         return hit
 
     data = await fetcher()
+    if not data or (isinstance(data, dict) and "error" in data):
+        return data
     c.set(cache_key, data, expire=ttl_seconds)
-    if persist_fixture:
+    if s.persist_fixtures:
         save_fixture(variant_key_str, source, data)
     return data
-
-
-def write_demo_fixture_if_requested(variant_key_str: str, source: str, data: dict) -> None:
-    if os.environ.get("HEPVAR_PERSIST_FIXTURES") == "1":
-        save_fixture(variant_key_str, source, data)

@@ -1,15 +1,56 @@
 {
-  "clinical_significance": "Benign",
-  "review_status": "criteria provided, multiple submitters, no conflicts",
-  "star_rating": 2,
-  "conditions": [
-    "not specified",
-    "not provided",
-    "Benign recurrent intrahepatic cholestasis type 2",
-    "Progressive familial intrahepatic cholestasis type 2",
-    "Benign recurrent intrahepatic cholestasis type 2",
-    "Progressive familial intrahepatic cholestasis type 2"
-  ],
-  "last_evaluated": "2026/02/04 00:00",
-  "accession": "VCV000194214"
+  "records": [
+    {
+      "accession": "VCV004846204",
+      "title": "NM_003742.4(ABCB11):c.1331T>G (p.Val444Gly)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026-04-14",
+      "conditions": [
+        "Familial intrahepatic cholestasis"
+      ],
+      "spdis": [
+        "NC_000002.12:168973817:A:C"
+      ]
+    },
+    {
+      "accession": "VCV004846203",
+      "title": "NM_003742.4(ABCB11):c.1331T>A (p.Val444Asp)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026-04-14",
+      "conditions": [
+        "Familial intrahepatic cholestasis"
+      ],
+      "spdis": [
+        "NC_000002.12:168973817:A:T"
+      ]
+    },
+    {
+      "accession": "VCV002158933",
+      "title": "NM_003742.4(ABCB11):c.1333A>T (p.Ile445Phe)",
+      "significance": "Likely benign",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2023-11-13",
+      "conditions": [],
+      "spdis": [
+        "NC_000002.12:168973815:T:A"
+      ]
+    },
+    {
+      "accession": "VCV000194214",
+      "title": "NM_003742.4(ABCB11):c.1331T>C (p.Val444Ala)",
+      "significance": "Benign",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "last_evaluated": "2026-04-14",
+      "conditions": [
+        "Familial intrahepatic cholestasis",
+        "Progressive familial intrahepatic cholestasis type 2",
+        "Benign recurrent intrahepatic cholestasis type 2"
+      ],
+      "spdis": [
+        "NC_000002.12:168973817:A:G"
+      ]
+    }
+  ]
 }

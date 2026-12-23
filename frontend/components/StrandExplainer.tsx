@@ -11,14 +11,13 @@ export function StrandExplainer({ ann, variant }: { ann: VEPAnnotation; variant:
   return (
     <div className="rounded-2xl bg-amber/10 border border-amber/30 p-4 text-[13px] text-ink2">
       <div className="flex items-baseline justify-between mb-2">
-        <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-amber">strand mismatch warning</span>
+        <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-amber">reverse strand</span>
         <span className="font-mono text-[10px] text-amber">{ann.gene_symbol} on minus (−) strand</span>
       </div>
       <p className="leading-relaxed mb-3">
-        <strong>{ann.gene_symbol}</strong> is encoded on the <strong>antisense (minus) strand</strong> of chromosome{" "}
-        {variant.chrom.replace("chr", "")}. The reference base reported in your VCF is on the forward (+) genomic strand,
-        but every HGVS.c notation is on the transcript (−) strand. They are reverse complements of each other —
-        any tool that mixes the two will appear inconsistent.
+        <strong>{ann.gene_symbol}</strong> is read from the reverse strand of chromosome {variant.chrom.replace("chr", "")}.
+        A VCF file uses the forward strand, while c. names, ClinVar and papers use the gene's own strand. The same change
+        therefore appears with complementary letters.
       </p>
 
       <div className="grid grid-cols-2 gap-3 font-mono">

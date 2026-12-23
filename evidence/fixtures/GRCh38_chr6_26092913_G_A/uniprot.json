@@ -19,9 +19,9 @@
   "uniProtkbId": "HFE_HUMAN",
   "entryAudit": {
     "firstPublicDate": "1997-11-01",
-    "lastAnnotationUpdateDate": "2026-01-28",
+    "lastAnnotationUpdateDate": "2026-11-04",
     "lastSequenceUpdateDate": "1997-11-01",
-    "entryVersion": 241,
+    "entryVersion": 244,
     "sequenceVersion": 1
   },
   "annotationScore": 5.0,
@@ -2395,7 +2395,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 184,
+          "value": 181,
           "modifier": "EXACT"
         }
       },
@@ -2412,7 +2412,28 @@
       "type": "Helix",
       "location": {
         "start": {
+          "value": 182,
+          "modifier": "EXACT"
+        },
+        "end": {
           "value": 186,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "1A6Z"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 187,
           "modifier": "EXACT"
         },
         "end": {
@@ -3213,7 +3234,7 @@
         "volume": "93"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.6 ANGSTROMS) OF 23-297 IN COMPLEX WITH TFR"
+        "X-RAY CRYSTALLOGRAPHY IN COMPLEX WITH TFR"
       ]
     },
     {
@@ -3278,7 +3299,7 @@
         "volume": "403"
       },
       "referencePositions": [
-        "X-RAY CRYSTALLOGRAPHY (2.8 ANGSTROMS) OF 26-297 IN COMPLEX WITH TFR"
+        "X-RAY CRYSTALLOGRAPHY IN COMPLEX WITH TFR"
       ]
     },
     {
@@ -3473,6 +3494,10 @@
           {
             "database": "PubMed",
             "id": "10194428"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1182/blood.v93.8.2502"
           }
         ],
         "title": "HFE mutations analysis in 711 hemochromatosis probands: evidence for S65C implication in mild form of hemochromatosis.",
@@ -4548,7 +4573,7 @@
       "properties": [
         {
           "key": "NucleotideSequenceId",
-          "value": "NM_001300749.1"
+          "value": "NM_001300749.3"
         }
       ]
     },
@@ -4677,26 +4702,6 @@
       ]
     },
     {
-      "database": "PDBsum",
-      "id": "1A6Z",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "1DE4",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
       "database": "AlphaFoldDB",
       "id": "Q30201",
       "properties": [
@@ -4722,7 +4727,7 @@
       "properties": [
         {
           "key": "Interactions",
-          "value": "175"
+          "value": "176"
         }
       ]
     },
@@ -4767,12 +4772,12 @@
       ]
     },
     {
-      "database": "MINT",
-      "id": "Q30201",
+      "database": "NDEx",
+      "id": "IQUERY-CP-HFE",
       "properties": [
         {
-          "key": "Description",
-          "value": "-"
+          "key": "Evidences",
+          "value": "4 NDEx IQuery Curated Pathways"
         }
       ]
     },
@@ -4792,7 +4797,7 @@
       "properties": [
         {
           "key": "glycosylation",
-          "value": "3 sites, No reported glycans"
+          "value": "3 sites, 3 glycans"
         }
       ]
     },
@@ -5034,7 +5039,7 @@
       "properties": [
         {
           "key": "antibodies",
-          "value": "344 antibodies from 32 providers"
+          "value": "397 antibodies from 35 providers"
         }
       ]
     },
@@ -5424,7 +5429,7 @@
     },
     {
       "database": "GeneTree",
-      "id": "ENSGT01150000286995",
+      "id": "ENSGT01160000290787",
       "properties": [
         {
           "key": "Description",
@@ -5454,7 +5459,7 @@
     },
     {
       "database": "OMA",
-      "id": "KGWEHMF",
+      "id": "AAWEAPM",
       "properties": [
         {
           "key": "Fingerprint",
@@ -5739,11 +5744,11 @@
     },
     {
       "database": "GO",
-      "id": "GO:0005615",
+      "id": "GO:0005576",
       "properties": [
         {
           "key": "GoTerm",
-          "value": "C:extracellular space"
+          "value": "C:extracellular region"
         },
         {
           "key": "GoEvidenceType",
@@ -5796,20 +5801,6 @@
           "evidenceCode": "ECO:0000314",
           "source": "PubMed",
           "id": "9990067"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0005654",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "C:nucleoplasm"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IDA:HPA"
         }
       ]
     },
@@ -6064,34 +6055,6 @@
           "evidenceCode": "ECO:0000316",
           "source": "PubMed",
           "id": "18353247"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0010467",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:gene expression"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:Ensembl"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0042446",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:hormone biosynthetic process"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:Ensembl"
         }
       ]
     },
@@ -6465,20 +6428,6 @@
       ]
     },
     {
-      "database": "GO",
-      "id": "GO:0046415",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:urate metabolic process"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:Ensembl"
-        }
-      ]
-    },
-    {
       "database": "CDD",
       "id": "cd21021",
       "properties": [
@@ -6819,7 +6768,7 @@
       "Natural variant": 19,
       "Sequence conflict": 6,
       "Beta strand": 18,
-      "Helix": 9,
+      "Helix": 10,
       "Turn": 3
     },
     "uniParcId": "UPI0000001700"

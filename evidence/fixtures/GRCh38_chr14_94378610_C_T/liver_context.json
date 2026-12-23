@@ -1,13 +1,14 @@
 {
-  "gtex": null,
-  "hpa": null,
+  "gtex": 5944.31,
   "reactome": [
-    "Platelet degranulation ",
+    "Platelet degranulation",
     "COPII-mediated vesicle transport",
     "Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs)",
     "Cargo concentration in the ER",
     "Neutrophil degranulation",
     "Post-translational protein phosphorylation"
   ],
-  "kegg": []
+  "kegg": [
+    "Complement and coagulation cascades"
+  ]
 }

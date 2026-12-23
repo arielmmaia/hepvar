@@ -1,11 +1,9 @@
 # HepVar
 
-**Hepatology rare-variant clinical intelligence — powered by Claude Opus 4.7.**
+**Collects, scores and explains the public evidence on a rare variant in a liver gene.**
 
+[![Checks](https://github.com/arielmmaia/hepvar/actions/workflows/checks.yml/badge.svg)](https://github.com/arielmmaia/hepvar/actions/workflows/checks.yml)
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg)](LICENSE)
-[![Python 3.14+](https://img.shields.io/badge/Python-3.14+-blue.svg)](https://www.python.org)
-[![Next.js 15](https://img.shields.io/badge/Next.js-15-black.svg)](https://nextjs.org)
-[![Built with Opus 4.7](https://img.shields.io/badge/Built%20with-Claude%20Opus%204.7-D77757.svg)](https://www.anthropic.com)
 
 > A hepatologist receives a Brazilian patient's exome with a missense variant in *ABCB4*. The lab calls it *Variant of Uncertain Significance.* Square one.
 >
@@ -25,204 +23,136 @@ That answer came back not because the variant was harmless, but because most of 
 
 ## What HepVar does
 
-Given a raw genomic variant `(chrom, pos, ref, alt)`, HepVar:
+![A HepVar report for ATP7B p.His1069Gln: Likely Pathogenic with 6 points, in agreement with ClinVar](docs/report.jpg)
 
-1. **Annotates** the variant with Ensembl VEP (HGVS, consequence, rsID, UniProt mapping).
-2. **Queries 12 evidence sources** in parallel —
-   - Population: **gnomAD v4** (with per-ancestry breakdown for equity highlighting)
-   - Clinical curation: **ClinVar**
-   - Protein knowledge: **UniProt** + **InterPro**
-   - Structure: **AlphaFold-EBI** (reference fold) + **ESMFold** (variant fold) + **AlphaMissense** + ΔΔG estimation
-   - Regulation: **AlphaGenome** (per-modality liver-cell-track deltas + splicing predictions)
-   - Tissue context: **GTEx** + **Human Protein Atlas** + **Reactome** + **KEGG**
-   - Cross-assembly: **GRCh37 ↔ GRCh38 liftover** (with wrong-assembly gene-overlap warnings)
-   - Literature: **PubMed** + **Europe PMC** across English, Portuguese, Spanish, Italian, French
-3. **Scores** the assembled evidence with the full **ACMG/AMP Tavtigian-Bayesian classifier** — the international standard geneticists use to classify rare variants.
-4. **Synthesizes** with **Claude Opus 4.7** + extended thinking (`adaptive` type, `summarized` display). The model walks each ACMG criterion, resolves source-level conflicts, names the specific functional assay that would resolve a remaining VUS, and emits an auditable reasoning trace a clinician can read line-by-line and challenge.
-5. **Reframes** the same numbers for three audiences — **technical / clinician / patient** — without re-running the pipeline. Opus rephrases; the science underneath does not change.
-6. **Streams** every step over Server-Sent Events: pipeline progress, reasoning deltas, thinking deltas, chat replies. Follow-up questions reuse the cached evidence packet at ~one-tenth of the per-token cost of the original analysis.
+You enter a variant as it appears in a VCF file: genome build, chromosome, position, reference and alternate base. HepVar then:
 
-The clinical output includes:
+1. **Checks it.** The reference base must match the genome. If it looks copied from the c. notation of a gene on the reverse strand, HepVar says so and suggests the genomic change. GRCh37 positions are converted to GRCh38.
+2. **Collects evidence** from the databases below, all at the same time. A database that does not answer is named in the report. It is never treated as "nothing found".
+3. **Scores it** with the ACMG/AMP criteria, using fixed rules in code, not the language model.
+4. **Compares the score with ClinVar** and shows the two side by side.
+5. **Explains it** with Claude, for a geneticist, a clinician or a patient. The model receives the finished classification and may not change it. You can ask follow-up questions and download a PDF.
 
-- A **verdict pill** (Pathogenic / Likely Pathogenic / VUS / Likely Benign / Benign) with posterior probability and the full ACMG criteria checklist with rationales.
-- **Per-source evidence cards** — population frequency bar chart with equity highlight, AA-substitution physicochemistry, multi-transcript HGVS, strand explainer, gnomAD ancestry breakdown, disease-spectrum table per gene, sequence-context strip with annotated functional residues, per-modality AlphaGenome panel, structure card with 3Dmol.js viewer, and curated literature.
-- An **EVIDENCE GAPS** section that names the next experiment.
-- A **conversational chat** scoped to the report's evidence packet — clinician-mode, patient-mode, technical-mode tone all available.
-- A **printable manuscript-style PDF** of the full report.
+| Evidence | Source |
+|---|---|
+| Gene, transcript, protein change, splicing (SpliceAI), CADD | Ensembl VEP |
+| Frequency in each population, with the number of alleles sequenced | gnomAD v4.1 |
+| Existing classifications of this variant and of the same amino acid | ClinVar |
+| Function, domains, binding sites | UniProt, InterPro |
+| Structure and predicted effect of the change | AlphaFold DB, AlphaMissense |
+| Expression in liver, pathways | GTEx, Reactome, KEGG |
+| Papers in English, Portuguese, Spanish, Italian and French | PubMed, Europe PMC |
+| Gene regulation in liver cells (optional, research use only, not counted) | AlphaGenome |
+| Diseases, inheritance and phenotypes of 50 liver genes | HepVar's own [gene panel](backend/data/gene_panel.json) |
 
----
+## Read this before you trust a result
 
-## Architecture
+- **HepVar sees public data only.** Many ACMG criteria need the patient or the family: phenotype, segregation, the second variant in a recessive disease, whether the variant is new. HepVar lists these questions and does not guess the answers.
+- **It will therefore often say "uncertain" when an expert would not.** Even well-known disease variants can score as uncertain on public evidence alone. Where a well-reviewed ClinVar record differs from HepVar, rely on ClinVar.
+- **ClinVar is compared, not counted.** Adding its verdict to the score would count the same evidence twice ([Biesecker & Harrison 2018](https://doi.org/10.1038/gim.2018.42)).
+- **Papers are found by keyword.** They never add points. A person has to read them first.
+- **Some thresholds are HepVar's own.** ClinGen leaves the frequency limits for BS1 and PM2 to expert panels for each gene, and gives no coverage limit for PM2. The values used here, and the gene panel, have not been reviewed by a clinical geneticist.
 
-```
-                    Variant (chrom, pos, ref, alt)
-                                │
-                                ▼
-                        Ensembl VEP  ──────►  HGVS, consequence, rsID, UniProt ID
-                                │
-                                ▼  (parallel, async)
-        ┌────────────────────────────────────────────────────────────┐
-        │  gnomAD v4   ·   ClinVar   ·   UniProt   ·   InterPro       │
-        │  AlphaFold-EBI  +  ESMFold  +  AlphaMissense  +  ΔΔG        │
-        │  AlphaGenome  (liver-cell regulatory + splicing tracks)     │
-        │  GTEx · Human Protein Atlas · Reactome · KEGG               │
-        │  GRCh37 ↔ GRCh38 liftover                                   │
-        │  PubMed + Europe PMC  (en, pt, es, it, fr)                  │
-        └────────────────────────────────────────────────────────────┘
-                                │
-                                ▼
-                  ACMG/AMP Tavtigian-Bayesian classifier
-                                │
-                                ▼
-          Claude Opus 4.7  ─  extended thinking  ·  prompt caching
-                                │
-            ┌─────────┬─────────┼─────────┬─────────┐
-            ▼         ▼         ▼         ▼         ▼
-         VERDICT   EVIDENCE   CONFLICT  EVIDENCE   CLINICAL
-                  SYNTHESIS  RESOLUTION   GAPS    RECOMMENDATION
-                                │
-                                ▼
-       Streaming clinical dashboard  +  conversational follow-up
-       (re-frameable for technical / clinician / patient audiences)
-```
+## How the score works
 
----
+Each criterion adds or removes points, following [Tavtigian 2020](https://doi.org/10.1002/humu.24088): 10 or more is Pathogenic, 6 to 9 Likely Pathogenic, 0 to 5 Uncertain, −1 to −6 Likely Benign, −7 or less Benign. At −1, HepVar also asks for two separate benign criteria, because one weak prediction is thin ground for reassurance. The rules, with their citations, are in [`backend/pipeline/acmg.py`](backend/pipeline/acmg.py).
 
-## Tech stack
+| Question | Criteria | Based on |
+|---|---|---|
+| Does it destroy the protein, in a gene where that causes disease? | PVS1 | [Abou Tayoun 2018](https://doi.org/10.1002/humu.23626), with the exon lengths from Ensembl |
+| Is the same amino acid change, or another one at that position, already known to be pathogenic? | PS1, PM5 | ClinVar records with two or more stars |
+| Does it hit a residue with a proven function? | PM1 | UniProt and [cited experiments](backend/data/functional_residues.json) |
+| How common is it? | BA1, BS1, PM2 | gnomAD, including how well the position was sequenced; [exceptions from Ghosh 2018](https://doi.org/10.1002/humu.23642) |
+| What do calibrated predictors say? | PP3, BP4, BP7 | AlphaMissense, [calibrated by Bergquist 2025](https://doi.org/10.1016/j.gim.2025.101402); SpliceAI, [Walker 2023](https://doi.org/10.1016/j.ajhg.2023.06.002) |
 
-| Layer        | Stack                                                                            |
-|--------------|----------------------------------------------------------------------------------|
-| Backend      | FastAPI · `httpx` async · `diskcache` · Pydantic v2                              |
-| Reasoning    | `anthropic` SDK · Claude Opus 4.7 · adaptive thinking · prompt caching           |
-| Frontend     | Next.js 15 App Router · React 19 · Tailwind CSS · Framer Motion · 3Dmol.js       |
-| Streaming    | Server-Sent Events end-to-end (`sse-starlette`)                                  |
-| PDF export   | WeasyPrint                                                                       |
-| Caching      | `diskcache` (per-source TTL) + on-disk fixtures for offline demo mode            |
+**Example.** `chr7:87408188 T>C` is ABCB4 p.Tyr1043Cys. The change removes a tyrosine that holds ATP in place (PM1, 2 points), AlphaMissense predicts damage (PP3, 2 points), and only one of 1.46 million alleles in gnomAD carries it (PM2, 1 point). That makes 5 points: uncertain, one point short of Likely Pathogenic. A phenotype that points to this gene, or a relative with the same disease and the same variant, could add the missing point.
 
----
+### How often is it right?
 
-## Quickstart
+For this test, 60 pathogenic and 60 benign variants were drawn at random from ClinVar, in the panel genes, where at least two laboratories agree. HepVar scored them without using their own ClinVar record (23 December 2026):
 
-### Prerequisites
+| ClinVar says | Pathogenic or Likely Pathogenic | Uncertain | Benign or Likely Benign |
+|---|---|---|---|
+| Pathogenic (60) | 36 | 24 | **0** |
+| Benign (60) | **0** | 15 | 45 |
 
-- **Anthropic API key** — create at [console.anthropic.com](https://console.anthropic.com)
-- **NCBI API key** — create at [account.ncbi.nlm.nih.gov](https://account.ncbi.nlm.nih.gov/settings/) for higher PubMed rate limits
-- **AlphaGenome API key** — request research access via [Google AI Studio / DeepMind](https://deepmind.google/technologies/alphagenome/)
-- Python 3.14+
-- Node.js 20+
+No variant ended on the wrong side. The weak spot is missense: of the 18 pathogenic missense variants, HepVar reached a firm answer for one. Public data rarely settle a missense variant without evidence from the patient. The sample is small, most of the benign variants in it are silent or intronic, and other laboratories' records of the same amino acid do count. Some rules were adjusted after an earlier sample; these numbers come from a new one. The [variants](evidence/benchmark/clinvar_sample.csv) and the [script](backend/scripts/benchmark.py) are in the repository.
 
-### Install and run
+## Install and run
+
+You need Python 3.11 or newer and Node.js 20.9 or newer. The PDF export also needs the Pango library ([installation](https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation)).
 
 ```bash
-# Clone
 git clone https://github.com/arielmmaia/hepvar.git
 cd hepvar
-
-# Backend
-cp .env.example .env       # fill keys — or use the in-app setup wizard
-cd backend
-pip install -e .
-uvicorn api.main:app --reload --port 8000
-
-# Frontend (separate terminal)
-cd frontend
-npm install
-npm run dev                # http://localhost:3000
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e backend
+uvicorn backend.api.main:app --port 8000
 ```
 
-### In-app setup wizard (zero-config onboarding)
-
-If `.env` is missing or any key is invalid, the landing page renders an **interactive setup wizard** instead of the variant input. The wizard's left pane is an Opus 4.7 chat that walks you through obtaining each key with provider-specific instructions and URLs. The right pane is the form where you paste each key.
-
-**The chat path never receives the key values.** Keys are written to `.env` only by a separate non-LLM endpoint (`POST /api/setup/keys`) with strict isolation — the wizard system prompt is told *which providers are still missing* (provider names only) but never the values. If a user pastes a key into the chat by mistake, the model is hard-instructed to redirect them to the form.
-
-### Demo mode (offline-reproducible)
+In a second terminal:
 
 ```bash
-HEPVAR_DEMO_MODE=1 uvicorn api.main:app --port 8000
+cd hepvar/frontend
+npm install
+npm run build
+npm start
 ```
 
-In demo mode, the pipeline resolves every source from on-disk fixtures under `evidence/fixtures/<variant_key>/<source>.json` instead of hitting the network. Useful for screen recordings, reproducible test runs, or working without API keys for the upstream sources. **Opus synthesis and audience-mode translations still call live** (which is what you want on screen — the streaming reasoning is the demo).
+Open http://localhost:3000. The first page helps you add your keys and saves them in `.env`:
 
-The repo ships with fixtures pre-cached for several test variants, including the ABCB4 LPAC variant (`chr7:87408188 T>C`) used in the demo video.
+| Key | Needed? | What it adds |
+|---|---|---|
+| [Anthropic](https://platform.claude.com/settings/keys) | For the explanation and the chat; paid by use | Without it you still get the evidence, the score and the PDF |
+| [NCBI](https://account.ncbi.nlm.nih.gov/settings/) | Optional, free | Faster PubMed and ClinVar lookups |
+| [AlphaGenome](https://alphagenome.google/api) | Optional, free for non-commercial research | Gene-regulation predictions. Also run `pip install -e "backend[alphagenome]"` |
 
----
+**Run it on your own computer only.** HepVar has no login. Anyone who can reach the server can use your keys and replace them.
 
-## Demo variant
+### What leaves your computer
 
-`chr7:87408188 T>C` — a missense variant in **ABCB4** (MDR3 phosphatidylcholine floppase), the canonical gene of low-phospholipid-associated cholelithiasis (LPAC) syndrome and progressive familial intrahepatic cholestasis type 3 (PFIC3).
+The variant is sent to the public databases above. The evidence and your questions are sent to Anthropic when you use the explanation or the chat. Do not type names or other data that identify a patient. Reports stay in memory until you stop the server; database answers are cached in `.cache/` for a week.
 
-HepVar's verdict on this variant: **Pathogenic** (ACMG/AMP Tavtigian-Bayesian).
+### Without internet
 
-A 3-minute demo video walks through the full analysis end-to-end. See [`DEMO.md`](DEMO.md) for the script.
+`HEPVAR_DEMO_MODE=1 uvicorn backend.api.main:app --port 8000` answers from the saved responses in `evidence/fixtures/` for the example variants. The explanation still needs a connection to Anthropic.
 
----
+For tests, settings and how to refresh the saved responses, see [`RUNBOOK.md`](RUNBOOK.md).
 
-## Audience modes
+## How it is built
 
-Every report can be re-framed without changing the underlying data. The toggle lives in the synthesis pane header.
+```
+browser (Next.js) ──► FastAPI
+                        │  check the variant, convert the build
+                        ▼
+                      Ensembl VEP ──► gene, transcript, protein change
+                        ▼
+                      all other sources, in parallel
+                        ▼
+                      backend/pipeline/acmg.py   classification by fixed rules
+                        ▼
+                      Claude   explanation, chat, rewrites for each reader
+```
 
-| Mode        | Audience                       | What changes                                                                         |
-|-------------|--------------------------------|--------------------------------------------------------------------------------------|
-| Technical   | Bioinformaticians, geneticists | Default. ACMG codes, deltas, posteriors, criteria with rationales.                   |
-| Clinician   | Hepatology consultants         | Foreground action. Keep ACMG vocabulary; cut bioinformatics jargon. Plain enough that a busy consultant can scan it.  |
-| Patient     | Patients, family members       | Plain language. Every technical term defined inline. No ACMG codes, no probability values, ends with questions to ask the doctor. |
-
-Translations are computed on demand and cached server-side per `(jobId, mode)` plus client-side per session — first click re-frames in ~5 s; every subsequent click on the same mode is instant.
-
-The variant-under-interpretation header, the ACMG verdict pill, and the ACMG criteria checklist remain in technical form across all modes. Those are audit-trail elements a clinician needs unchanged regardless of who else is reading the rest of the report.
-
----
-
-## Notable engineering details
-
-- **Adaptive thinking display**: `thinking={"type":"adaptive","display":"summarized"}` so the deliberation is human-readable in the UI.
-- **Prompt caching**: ACMG instruction set + structured evidence packet are written to cache once via `cache_control: {type:"ephemeral"}`. Conversational follow-ups read at ~1/10th the per-token cost.
-- **Pipeline parallelism**: VEP gates the rest; everything downstream runs under a single `asyncio.gather`.
-- **Graceful degradation**: every source flags `confidence: missing` if it can't reach data, and Opus 4.7 is instructed to call out those gaps explicitly in CONFLICT RESOLUTION rather than confabulate.
-- **SSE resume**: streams use `Last-Event-ID` so a flaky connection re-attaches without replaying every event.
-- **Equity highlighting**: gnomAD per-ancestry frequencies are surfaced in their own card so under-representation is visible at a glance.
-- **Structure viewer**: 3Dmol.js panel renders both the AlphaFold reference and the ESMFold variant, with per-residue pLDDT highlighted at the variant position.
-
----
-
-## Hackathon
-
-Built solo for the Cerebral Valley **"Built with Opus 4.7"** virtual hackathon (April 21–26, 2026).
-
-- Submission details: [`SUBMISSION-FORM.md`](SUBMISSION-FORM.md)
-- 3-minute demo script: [`DEMO.md`](DEMO.md)
-- Engineering runbook: [`RUNBOOK.md`](RUNBOOK.md)
-
-Track: **Build From What You Know.**
-
----
+Progress, explanation and chat arrive as server-sent events. The evidence is cached in the prompt, so follow-up questions cost less.
 
 ## Citations
 
-- **ACMG/AMP variant classification** — Richards S, Aziz N, Bale S, et al. *Standards and guidelines for the interpretation of sequence variants...* Genet Med. 2015;17(5):405–424.
-- **Tavtigian Bayesian framework** — Tavtigian SV, Greenblatt MS, Harrison SM, et al. *Modeling the ACMG/AMP variant classification guidelines as a Bayesian classification framework.* Genet Med. 2018;20(9):1054–1060.
-- **AlphaFold** — Jumper J, Evans R, Pritzel A, et al. *Highly accurate protein structure prediction with AlphaFold.* Nature. 2021;596(7873):583–589.
-- **AlphaMissense** — Cheng J, Novati G, Pan J, et al. *Accurate proteome-wide missense variant effect prediction with AlphaMissense.* Science. 2023;381(6664):eadg7492.
-- **AlphaGenome** — DeepMind, 2024 (research access).
-- **gnomAD v4** — Karczewski KJ, et al. *The mutational constraint spectrum quantified from variation in 141,456 humans.* Nature. 2020.
-- **Ensembl VEP** — McLaren W, et al. *The Ensembl Variant Effect Predictor.* Genome Biol. 2016;17:122.
-- **ABCB4 / LPAC syndrome** — Rosmorduc O, Hermelin B, Poupon R. *MDR3 gene defect in adults with symptomatic intrahepatic and gallbladder cholesterol cholelithiasis.* Gastroenterology. 2001;120(6):1459–1467.
+- **ACMG/AMP criteria.** Richards S, et al. Genet Med. 2015;17(5):405–424. [doi](https://doi.org/10.1038/gim.2015.30)
+- **Points system.** Tavtigian SV, et al. Hum Mutat. 2020;41(10):1734–1737. [doi](https://doi.org/10.1002/humu.24088)
+- **AlphaFold.** Jumper J, et al. Nature. 2021;596:583–589. [doi](https://doi.org/10.1038/s41586-021-03819-2)
+- **AlphaMissense.** Cheng J, et al. Science. 2023;381:eadg7492. [doi](https://doi.org/10.1126/science.adg7492)
+- **gnomAD v4.** Chen S, et al. Nature. 2024;625:92–100. [doi](https://doi.org/10.1038/s41586-023-06045-0)
+- **Ensembl VEP.** McLaren W, et al. Genome Biol. 2016;17:122. [doi](https://doi.org/10.1186/s13059-016-0974-4)
+- **ATP-binding tyrosine.** Kim IW, et al. Biochemistry. 2006;45(24):7605–7616. [doi](https://doi.org/10.1021/bi060308o)
+- **ABCB4 and gallstones.** Rosmorduc O, Hermelin B, Poupon R. Gastroenterology. 2001;120(6):1459–1467. [doi](https://doi.org/10.1053/gast.2001.23947)
 
----
+## Author and licence
 
-## License
+**Ariel Maia**, postdoctoral researcher, PhD in Cellular and Molecular Biology
+CPBMF / INCT-TB, Pontifical Catholic University of Rio Grande do Sul (PUCRS), Porto Alegre, Brazil · [@arielmmaia](https://github.com/arielmmaia)
 
-PolyForm Noncommercial 1.0.0 — see [`LICENSE`](LICENSE).
+First built solo for the Cerebral Valley "Built with Opus 4.7" hackathon, April 2026. Free for non-commercial use under [PolyForm Noncommercial 1.0.0](LICENSE).
 
----
-
-## Author
-
-**Ariel Maia** — Postdoc researcher, PhD in Cellular and Molecular Biology
-CPBMF / INCT-TB, Pontifical Catholic University of Rio Grande do Sul (PUCRS), Porto Alegre, Brazil
-GitHub: [@arielmmaia](https://github.com/arielmmaia)
-
----
-
-> **Disclaimer.** HepVar is a research and educational tool for variant interpretation. It is not a medical device, does not provide a diagnosis, and is not a substitute for professional clinical judgement. Any clinical use requires independent confirmation by a qualified geneticist or clinician, and any classification HepVar produces should be treated as a hypothesis to be tested with orthogonal evidence — including, where indicated, a functional assay or family co-segregation study.
+> **Disclaimer.** HepVar is a research and educational tool. It is not a medical device, does not give a diagnosis and does not replace professional judgement. Any classification it produces is a hypothesis that a qualified geneticist or clinician must confirm.

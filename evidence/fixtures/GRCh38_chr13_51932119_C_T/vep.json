@@ -1,551 +1,615 @@
 [
   {
-    "allele_string": "C/T",
-    "seq_region_name": "13",
-    "id": "13_51932119_C/T",
     "end": 51932119,
     "most_severe_consequence": "3_prime_UTR_variant",
+    "start": 51932119,
+    "id": "13_51932119_C/T",
+    "seq_region_name": "13",
     "strand": 1,
     "input": "13 51932119 51932119 C/T 1",
-    "start": 51932119,
+    "allele_string": "C/T",
     "assembly_name": "GRCh38",
     "transcript_consequences": [
       {
-        "protein_id": "ENSP00000242839",
-        "cadd_phred": 2.155,
-        "impact": "MODIFIER",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "hgnc_id": "HGNC:870",
+        "canonical": 1,
+        "gene_symbol_source": "HGNC",
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI00001FCE15"
         ],
+        "biotype": "protein_coding",
         "transcript_id": "ENST00000242839.10",
-        "canonical": 1,
+        "hgnc_id": "HGNC:870",
         "gene_symbol": "ATP7B",
+        "mane_select": "NM_000053.4",
+        "impact": "MODIFIER",
+        "mane": [
+          "MANE_Select"
+        ],
+        "variant_allele": "T",
         "cadd_raw": 0.183759,
-        "gene_id": "ENSG00000123191",
         "uniprot_isoform": [
           "P35670-1"
         ],
-        "swissprot": [
-          "P35670.247"
-        ],
-        "gene_symbol_source": "HGNC",
-        "strand": -1,
         "distance": 550,
-        "biotype": "protein_coding",
-        "variant_allele": "T"
+        "cadd_phred": 2.155,
+        "strand": -1,
+        "protein_id": "ENSP00000242839",
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "swissprot": [
+          "P35670.249"
+        ]
       },
       {
         "uniprot_isoform": [
           "P35670-3"
         ],
-        "gene_id": "ENSG00000123191",
-        "biotype": "protein_coding",
         "variant_allele": "T",
-        "strand": -1,
-        "distance": 2637,
-        "gene_symbol_source": "HGNC",
-        "swissprot": [
-          "P35670.247"
-        ],
-        "impact": "MODIFIER",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "cadd_phred": 2.155,
-        "protein_id": "ENSP00000383217",
         "cadd_raw": 0.183759,
         "gene_symbol": "ATP7B",
-        "transcript_id": "ENST00000400366.6",
+        "impact": "MODIFIER",
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI0001A51B93"
         ],
-        "hgnc_id": "HGNC:870"
-      },
-      {
-        "impact": "MODIFIER",
+        "transcript_id": "ENST00000400366.6",
+        "hgnc_id": "HGNC:870",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
         "consequence_terms": [
           "downstream_gene_variant"
         ],
-        "trembl": [
-          "F5H562.101"
+        "swissprot": [
+          "P35670.249"
         ],
-        "cadd_phred": 2.155,
-        "protein_id": "ENSP00000383221",
-        "cadd_raw": 0.183759,
-        "transcript_id": "ENST00000400370.8",
+        "protein_id": "ENSP00000383217",
+        "strand": -1,
+        "distance": 2637,
+        "cadd_phred": 2.155
+      },
+      {
+        "impact": "MODIFIER",
         "gene_symbol": "ATP7B",
+        "variant_allele": "T",
+        "cadd_raw": 0.183759,
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000400370.9:c.*2637G>A",
+        "transcript_id": "ENST00000400370.9",
+        "hgnc_id": "HGNC:870",
+        "biotype": "protein_coding",
+        "cdna_end": 6606,
+        "exon": "13/13",
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI00015DFE00"
         ],
-        "hgnc_id": "HGNC:870",
-        "gene_id": "ENSG00000123191",
-        "distance": 2567,
+        "protein_id": "ENSP00000383221",
+        "cdna_start": 6606,
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "cadd_phred": 2.155,
         "strand": -1,
-        "variant_allele": "T",
-        "biotype": "protein_coding",
-        "gene_symbol_source": "HGNC"
+        "trembl": [
+          "F5H562.103"
+        ]
       },
       {
         "cadd_phred": 2.155,
+        "strand": -1,
         "trembl": [
-          "F5H748.97"
+          "F5H748.99"
         ],
         "protein_id": "ENSP00000393343",
-        "impact": "MODIFIER",
+        "cdna_start": 7701,
         "consequence_terms": [
-          "downstream_gene_variant"
+          "3_prime_UTR_variant"
         ],
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000418097.8:c.*2637G>A",
+        "hgnc_id": "HGNC:870",
+        "transcript_id": "ENST00000418097.8",
+        "biotype": "protein_coding",
+        "cdna_end": 7701,
+        "exon": "20/20",
         "uniparc": [
           "UPI00020658C6"
         ],
-        "hgnc_id": "HGNC:870",
-        "cadd_raw": 0.183759,
-        "gene_symbol": "ATP7B",
-        "transcript_id": "ENST00000418097.7",
         "gene_id": "ENSG00000123191",
-        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B",
         "variant_allele": "T",
-        "biotype": "protein_coding",
-        "distance": 2574,
-        "strand": -1
+        "cadd_raw": 0.183759
       },
       {
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "impact": "MODIFIER",
-        "protein_id": "ENSP00000416738",
-        "trembl": [
-          "E7ET55.106"
-        ],
-        "cadd_phred": 2.155,
-        "transcript_id": "ENST00000448424.7",
-        "gene_symbol": "ATP7B",
-        "cadd_raw": 0.183759,
-        "hgnc_id": "HGNC:870",
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000448424.8:c.*2637G>A",
         "uniparc": [
           "UPI000387C1B7"
         ],
         "gene_id": "ENSG00000123191",
-        "strand": -1,
-        "distance": 585,
-        "variant_allele": "T",
+        "transcript_id": "ENST00000448424.8",
+        "hgnc_id": "HGNC:870",
+        "cdna_end": 7644,
         "biotype": "protein_coding",
-        "gene_symbol_source": "HGNC"
+        "exon": "19/19",
+        "gene_symbol": "ATP7B",
+        "impact": "MODIFIER",
+        "variant_allele": "T",
+        "cadd_raw": 0.183759,
+        "cadd_phred": 2.155,
+        "strand": -1,
+        "trembl": [
+          "E7ET55.108"
+        ],
+        "protein_id": "ENSP00000416738",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "cdna_start": 7644
       },
       {
-        "gene_id": "ENSG00000123191",
-        "distance": 2485,
-        "strand": -1,
-        "biotype": "nonsense_mediated_decay",
-        "variant_allele": "T",
-        "gene_symbol_source": "HGNC",
+        "protein_id": "ENSP00000489512",
         "consequence_terms": [
           "downstream_gene_variant"
         ],
-        "impact": "MODIFIER",
-        "protein_id": "ENSP00000489512",
-        "trembl": [
-          "A0A0U1RRG1.30"
-        ],
         "cadd_phred": 2.155,
-        "transcript_id": "ENST00000634296.2",
+        "distance": 2485,
+        "strand": -1,
+        "trembl": [
+          "A0A0U1RRG1.32"
+        ],
+        "impact": "MODIFIER",
         "gene_symbol": "ATP7B",
+        "variant_allele": "T",
         "cadd_raw": 0.183759,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000634296.2",
+        "biotype": "nonsense_mediated_decay",
         "hgnc_id": "HGNC:870",
         "uniparc": [
           "UPI002644FE11"
-        ]
+        ],
+        "gene_id": "ENSG00000123191"
       },
       {
-        "impact": "MODIFIER",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "trembl": [
-          "A0A0U1RQY8.50"
-        ],
-        "cadd_phred": 2.155,
-        "protein_id": "ENSP00000489234",
-        "cadd_raw": 0.183759,
+        "hgnc_id": "HGNC:870",
         "transcript_id": "ENST00000634308.1",
-        "gene_symbol": "ATP7B",
+        "biotype": "nonsense_mediated_decay",
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI000719A0CF"
         ],
-        "hgnc_id": "HGNC:870",
-        "gene_id": "ENSG00000123191",
-        "distance": 2572,
-        "strand": -1,
-        "biotype": "nonsense_mediated_decay",
+        "gene_symbol_source": "HGNC",
         "variant_allele": "T",
-        "gene_symbol_source": "HGNC"
+        "cadd_raw": 0.183759,
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B",
+        "strand": -1,
+        "trembl": [
+          "A0A0U1RQY8.52"
+        ],
+        "distance": 2572,
+        "cadd_phred": 2.155,
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "protein_id": "ENSP00000489234"
       },
       {
+        "hgvsc": "ENST00000634519.1:n.598+233G>A",
+        "gene_symbol_source": "HGNC",
         "cadd_phred": 2.155,
+        "strand": -1,
         "gene_id": "ENSG00000123191",
+        "biotype": "protein_coding_CDS_not_defined",
+        "transcript_id": "ENST00000634519.1",
+        "hgnc_id": "HGNC:870",
+        "gene_symbol": "ATP7B",
+        "impact": "MODIFIER",
+        "variant_allele": "T",
+        "cadd_raw": 0.183759,
         "consequence_terms": [
           "intron_variant",
           "non_coding_transcript_variant"
         ],
-        "impact": "MODIFIER",
-        "gene_symbol_source": "HGNC",
-        "hgvsc": "ENST00000634519.1:n.598+233G>A",
-        "hgnc_id": "HGNC:870",
-        "cadd_raw": 0.183759,
-        "strand": -1,
-        "biotype": "protein_coding_CDS_not_defined",
-        "variant_allele": "T",
-        "transcript_id": "ENST00000634519.1",
-        "intron": "3/3",
-        "gene_symbol": "ATP7B"
+        "intron": "3/3"
       },
       {
-        "transcript_id": "ENST00000634620.1",
-        "gene_symbol": "ATP7B",
-        "cadd_raw": 0.183759,
-        "strand": -1,
-        "distance": 2126,
-        "variant_allele": "T",
-        "biotype": "retained_intron",
-        "hgnc_id": "HGNC:870",
         "gene_symbol_source": "HGNC",
+        "distance": 2126,
+        "cadd_phred": 2.155,
+        "biotype": "retained_intron",
+        "transcript_id": "ENST00000634620.1",
+        "hgnc_id": "HGNC:870",
+        "gene_id": "ENSG00000123191",
+        "strand": -1,
         "impact": "MODIFIER",
+        "gene_symbol": "ATP7B",
         "consequence_terms": [
           "downstream_gene_variant"
         ],
-        "gene_id": "ENSG00000123191",
-        "cadd_phred": 2.155
+        "cadd_raw": 0.183759,
+        "variant_allele": "T"
       },
       {
-        "gene_symbol_source": "HGNC",
-        "hgnc_id": "HGNC:870",
-        "cadd_raw": 0.183759,
-        "distance": 555,
-        "strand": -1,
         "variant_allele": "T",
-        "biotype": "retained_intron",
-        "transcript_id": "ENST00000634810.1",
-        "gene_symbol": "ATP7B",
-        "cadd_phred": 2.155,
-        "gene_id": "ENSG00000123191",
-        "impact": "MODIFIER",
+        "cadd_raw": 0.183759,
         "consequence_terms": [
           "downstream_gene_variant"
-        ]
+        ],
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B",
+        "transcript_id": "ENST00000634810.1",
+        "biotype": "retained_intron",
+        "hgnc_id": "HGNC:870",
+        "gene_id": "ENSG00000123191",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "cadd_phred": 2.155,
+        "distance": 555
       },
       {
-        "transcript_id": "ENST00000634844.1",
-        "gene_symbol": "ATP7B",
+        "variant_allele": "T",
         "cadd_raw": 0.183759,
-        "hgnc_id": "HGNC:870",
+        "gene_symbol": "ATP7B",
+        "impact": "MODIFIER",
         "uniparc": [
           "UPI000189A747"
         ],
-        "impact": "MODIFIER",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "protein_id": "ENSP00000489398",
-        "trembl": [
-          "B7ZLR4.113"
-        ],
-        "cadd_phred": 2.155,
-        "distance": 2567,
-        "strand": -1,
-        "variant_allele": "T",
-        "biotype": "protein_coding",
-        "gene_symbol_source": "HGNC",
-        "gene_id": "ENSG00000123191"
-      },
-      {
-        "hgnc_id": "HGNC:870",
-        "gene_symbol_source": "HGNC",
-        "transcript_id": "ENST00000673696.1",
-        "gene_symbol": "ATP7B",
-        "cadd_raw": 0.183759,
-        "distance": 586,
-        "strand": -1,
-        "biotype": "retained_intron",
-        "variant_allele": "T",
         "gene_id": "ENSG00000123191",
+        "transcript_id": "ENST00000634844.2",
+        "biotype": "protein_coding",
+        "cdna_end": 7752,
+        "hgnc_id": "HGNC:870",
+        "exon": "21/21",
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000634844.2:c.*2637G>A",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "cdna_start": 7752,
+        "protein_id": "ENSP00000489398",
+        "strand": -1,
+        "trembl": [
+          "B7ZLR4.115"
+        ],
+        "cadd_phred": 2.155
+      },
+      {
         "cadd_phred": 2.155,
+        "gene_symbol_source": "HGNC",
+        "distance": 586,
+        "transcript_id": "ENST00000673696.1",
+        "biotype": "retained_intron",
+        "hgnc_id": "HGNC:870",
+        "gene_id": "ENSG00000123191",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B",
         "consequence_terms": [
           "downstream_gene_variant"
         ],
-        "impact": "MODIFIER"
+        "cadd_raw": 0.183759,
+        "variant_allele": "T"
       },
       {
+        "variant_allele": "T",
         "cadd_raw": 0.183759,
+        "impact": "MODIFIER",
         "gene_symbol": "ATP7B",
-        "transcript_id": "ENST00000673772.1",
+        "transcript_id": "ENST00000673772.2",
+        "hgnc_id": "HGNC:870",
+        "biotype": "protein_coding",
+        "cdna_end": 7662,
+        "exon": "20/20",
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI00020658C2"
         ],
-        "hgnc_id": "HGNC:870",
-        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000673772.2:c.*2637G>A",
+        "cdna_start": 7662,
         "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "cadd_phred": 2.155,
-        "trembl": [
-          "A0A669KB88.24"
+          "3_prime_UTR_variant"
         ],
         "protein_id": "ENSP00000501168",
-        "variant_allele": "T",
-        "biotype": "protein_coding",
-        "distance": 2567,
         "strand": -1,
-        "gene_symbol_source": "HGNC",
-        "gene_id": "ENSG00000123191"
+        "trembl": [
+          "A0A669KB88.26"
+        ],
+        "cadd_phred": 2.155
       },
       {
-        "gene_symbol": "ATP7B",
-        "transcript_id": "ENST00000673864.2",
-        "cadd_raw": 0.183759,
-        "hgnc_id": "HGNC:870",
-        "uniparc": [
-          "UPI002645C554"
+        "strand": -1,
+        "trembl": [
+          "A0A669KB21.21"
         ],
-        "impact": "MODIFIER",
+        "cadd_phred": 2.155,
+        "distance": 550,
         "consequence_terms": [
           "downstream_gene_variant"
         ],
         "protein_id": "ENSP00000501045",
-        "cadd_phred": 2.155,
-        "trembl": [
-          "A0A669KB21.19"
-        ],
+        "transcript_id": "ENST00000673864.2",
         "biotype": "nonsense_mediated_decay",
-        "variant_allele": "T",
-        "distance": 550,
-        "strand": -1,
+        "hgnc_id": "HGNC:870",
+        "gene_id": "ENSG00000123191",
+        "uniparc": [
+          "UPI002645C554"
+        ],
         "gene_symbol_source": "HGNC",
-        "gene_id": "ENSG00000123191"
+        "cadd_raw": 0.183759,
+        "variant_allele": "T",
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B"
       },
       {
-        "gene_symbol_source": "HGNC",
-        "hgnc_id": "HGNC:870",
-        "biotype": "retained_intron",
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
         "variant_allele": "T",
         "cadd_raw": 0.183759,
-        "strand": -1,
-        "distance": 561,
+        "impact": "MODIFIER",
         "gene_symbol": "ATP7B",
         "transcript_id": "ENST00000673867.1",
-        "cadd_phred": 2.155,
-        "gene_id": "ENSG00000123191",
-        "impact": "MODIFIER",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ]
-      },
-      {
         "hgnc_id": "HGNC:870",
-        "gene_symbol_source": "HGNC",
-        "transcript_id": "ENST00000673923.1",
-        "gene_symbol": "ATP7B",
-        "strand": -1,
-        "cadd_raw": 0.183759,
-        "distance": 565,
-        "variant_allele": "T",
         "biotype": "retained_intron",
         "gene_id": "ENSG00000123191",
-        "cadd_phred": 2.155,
-        "impact": "MODIFIER",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ]
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "distance": 561,
+        "cadd_phred": 2.155
       },
       {
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "variant_allele": "T",
+        "cadd_raw": 0.183759,
+        "gene_symbol": "ATP7B",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "gene_id": "ENSG00000123191",
+        "hgnc_id": "HGNC:870",
+        "transcript_id": "ENST00000673923.1",
+        "biotype": "retained_intron",
+        "gene_symbol_source": "HGNC",
+        "distance": 565,
+        "cadd_phred": 2.155
+      },
+      {
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B",
+        "variant_allele": "T",
         "uniprot_isoform": [
           "P35670-2"
         ],
-        "gene_id": "ENSG00000123191",
-        "distance": 555,
-        "strand": -1,
-        "variant_allele": "T",
-        "biotype": "protein_coding",
-        "gene_symbol_source": "HGNC",
-        "swissprot": [
-          "P35670.247"
-        ],
-        "impact": "MODIFIER",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "trembl": [
-          "A0A669KA36.23"
-        ],
-        "cadd_phred": 2.155,
-        "protein_id": "ENSP00000500964",
         "cadd_raw": 0.183759,
-        "transcript_id": "ENST00000674147.2",
-        "gene_symbol": "ATP7B",
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000674147.3:c.*2637G>A",
+        "transcript_id": "ENST00000674147.3",
+        "hgnc_id": "HGNC:870",
+        "cdna_end": 7275,
+        "biotype": "protein_coding",
+        "exon": "17/17",
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI00001FCE1A"
         ],
-        "hgnc_id": "HGNC:870"
+        "protein_id": "ENSP00000500964",
+        "cdna_start": 7275,
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "swissprot": [
+          "P35670.249"
+        ],
+        "cadd_phred": 2.155,
+        "strand": -1,
+        "trembl": [
+          "A0A669KA36.25"
+        ]
       },
       {
-        "impact": "MODIFIER",
+        "strand": -1,
+        "trembl": [
+          "A0AAQ5BGP2.5"
+        ],
+        "cadd_phred": 2.155,
+        "cdna_start": 7248,
         "consequence_terms": [
           "3_prime_UTR_variant"
         ],
         "protein_id": "ENSP00000518961",
-        "exon": "17/17",
-        "trembl": [
-          "A0AAQ5BGP2.3"
-        ],
-        "cadd_phred": 2.155,
-        "transcript_id": "ENST00000713659.1",
-        "gene_symbol": "ATP7B",
-        "cadd_raw": 0.183759,
+        "transcript_id": "ENST00000713659.2",
         "hgnc_id": "HGNC:870",
-        "hgvsc": "ENST00000713659.1:c.*2637G>A",
+        "biotype": "protein_coding",
+        "cdna_end": 7248,
+        "exon": "17/17",
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI0020179C02"
         ],
-        "gene_id": "ENSG00000123191",
-        "cdna_end": 7165,
-        "strand": -1,
-        "cdna_start": 7165,
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000713659.2:c.*2637G>A",
         "variant_allele": "T",
-        "biotype": "protein_coding",
-        "gene_symbol_source": "HGNC"
+        "cadd_raw": 0.183759,
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B"
       },
       {
-        "gene_id": "ENSG00000123191",
-        "gene_symbol_source": "HGNC",
-        "biotype": "protein_coding",
-        "variant_allele": "T",
-        "strand": -1,
-        "distance": 555,
-        "cadd_phred": 2.155,
-        "trembl": [
-          "A0AAQ5BGL6.3"
-        ],
-        "protein_id": "ENSP00000518962",
-        "impact": "MODIFIER",
         "consequence_terms": [
-          "downstream_gene_variant"
+          "3_prime_UTR_variant"
         ],
+        "cdna_start": 7410,
+        "protein_id": "ENSP00000518962",
+        "strand": -1,
+        "trembl": [
+          "A0AAQ5BGL6.5"
+        ],
+        "cadd_phred": 2.155,
+        "cadd_raw": 0.183759,
+        "variant_allele": "T",
+        "gene_symbol": "ATP7B",
+        "impact": "MODIFIER",
         "uniparc": [
           "UPI0000229610"
         ],
+        "gene_id": "ENSG00000123191",
+        "transcript_id": "ENST00000713660.2",
         "hgnc_id": "HGNC:870",
-        "cadd_raw": 0.183759,
-        "gene_symbol": "ATP7B",
-        "transcript_id": "ENST00000713660.1"
+        "cdna_end": 7410,
+        "biotype": "protein_coding",
+        "exon": "18/18",
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000713660.2:c.*2637G>A"
       },
       {
-        "impact": "MODIFIER",
+        "protein_id": "ENSP00000543626",
+        "cdna_start": 7252,
         "consequence_terms": [
-          "downstream_gene_variant"
+          "3_prime_UTR_variant"
         ],
         "cadd_phred": 2.155,
-        "protein_id": "ENSP00000543626",
-        "cadd_raw": 0.183759,
+        "strand": -1,
+        "impact": "MODIFIER",
         "gene_symbol": "ATP7B",
-        "transcript_id": "ENST00000873567.1",
+        "cadd_raw": 0.183759,
+        "variant_allele": "T",
+        "hgvsc": "ENST00000873567.2:c.*2637G>A",
+        "gene_symbol_source": "HGNC",
+        "exon": "22/22",
+        "transcript_id": "ENST00000873567.2",
+        "cdna_end": 7252,
+        "hgnc_id": "HGNC:870",
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI00001FCE15"
-        ],
-        "hgnc_id": "HGNC:870",
-        "gene_id": "ENSG00000123191",
-        "variant_allele": "T",
-        "biotype": "protein_coding",
-        "distance": 550,
-        "strand": -1,
-        "gene_symbol_source": "HGNC"
+        ]
       },
       {
-        "gene_id": "ENSG00000123191",
-        "variant_allele": "T",
-        "biotype": "protein_coding",
-        "strand": -1,
-        "distance": 550,
-        "gene_symbol_source": "HGNC",
-        "impact": "MODIFIER",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "cadd_phred": 2.155,
         "protein_id": "ENSP00000543627",
-        "cadd_raw": 0.183759,
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "cdna_start": 7108,
+        "cadd_phred": 2.155,
+        "strand": -1,
         "gene_symbol": "ATP7B",
-        "transcript_id": "ENST00000873568.1",
+        "impact": "MODIFIER",
+        "variant_allele": "T",
+        "cadd_raw": 0.183759,
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000873568.2:c.*2637G>A",
         "uniparc": [
           "UPI000189A747"
         ],
-        "hgnc_id": "HGNC:870"
+        "gene_id": "ENSG00000123191",
+        "hgnc_id": "HGNC:870",
+        "transcript_id": "ENST00000873568.2",
+        "biotype": "protein_coding",
+        "cdna_end": 7108,
+        "exon": "22/22"
       },
       {
-        "gene_symbol_source": "HGNC",
-        "strand": -1,
-        "distance": 550,
-        "biotype": "protein_coding",
+        "cadd_raw": 0.183759,
         "variant_allele": "T",
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B",
+        "exon": "21/21",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000873569.2",
+        "cdna_end": 7890,
+        "hgnc_id": "HGNC:870",
         "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI002016B45C"
         ],
-        "hgnc_id": "HGNC:870",
-        "cadd_raw": 0.183759,
-        "transcript_id": "ENST00000873569.1",
-        "gene_symbol": "ATP7B",
-        "cadd_phred": 2.155,
+        "hgvsc": "ENST00000873569.2:c.*2637G>A",
+        "gene_symbol_source": "HGNC",
+        "cdna_start": 7890,
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
         "protein_id": "ENSP00000543628",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "impact": "MODIFIER"
+        "strand": -1,
+        "cadd_phred": 2.155
       },
       {
-        "distance": 1036,
-        "strand": -1,
         "variant_allele": "T",
-        "biotype": "protein_coding",
-        "gene_symbol_source": "HGNC",
-        "gene_id": "ENSG00000123191",
         "cadd_raw": 0.183759,
-        "transcript_id": "ENST00000873570.1",
+        "impact": "MODIFIER",
         "gene_symbol": "ATP7B",
+        "exon": "22/22",
+        "hgnc_id": "HGNC:870",
+        "transcript_id": "ENST00000873570.2",
+        "biotype": "protein_coding",
+        "cdna_end": 7204,
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI002016B45C"
         ],
-        "hgnc_id": "HGNC:870",
-        "impact": "MODIFIER",
+        "hgvsc": "ENST00000873570.2:c.*2637G>A",
+        "gene_symbol_source": "HGNC",
+        "cdna_start": 7204,
         "consequence_terms": [
-          "downstream_gene_variant"
+          "3_prime_UTR_variant"
         ],
-        "cadd_phred": 2.155,
-        "protein_id": "ENSP00000543629"
+        "protein_id": "ENSP00000543629",
+        "strand": -1,
+        "cadd_phred": 2.155
       },
       {
-        "gene_id": "ENSG00000123191",
-        "gene_symbol_source": "HGNC",
-        "strand": -1,
-        "distance": 556,
-        "variant_allele": "T",
-        "biotype": "protein_coding",
-        "protein_id": "ENSP00000581560",
-        "cadd_phred": 2.155,
-        "impact": "MODIFIER",
+        "cdna_start": 7517,
         "consequence_terms": [
-          "downstream_gene_variant"
+          "3_prime_UTR_variant"
         ],
+        "protein_id": "ENSP00000581560",
+        "strand": -1,
+        "cadd_phred": 2.155,
+        "cadd_raw": 0.183759,
+        "variant_allele": "T",
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B",
+        "exon": "22/22",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000911501.2",
+        "cdna_end": 7517,
         "hgnc_id": "HGNC:870",
+        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI00001FCE15"
         ],
-        "transcript_id": "ENST00000911501.1",
-        "gene_symbol": "ATP7B",
-        "cadd_raw": 0.183759
+        "hgvsc": "ENST00000911501.2:c.*2637G>A",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "strand": -1,
+        "cadd_phred": 2.155,
+        "cdna_start": 7896,
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "protein_id": "ENSP00000802300",
+        "exon": "21/21",
+        "transcript_id": "ENST00001132191.1",
+        "biotype": "protein_coding",
+        "cdna_end": 7896,
+        "hgnc_id": "HGNC:870",
+        "gene_id": "ENSG00000123191",
+        "uniparc": [
+          "UPI00001FCE15"
+        ],
+        "hgvsc": "ENST00001132191.1:c.*2637G>A",
+        "gene_symbol_source": "HGNC",
+        "cadd_raw": 0.183759,
+        "variant_allele": "T",
+        "impact": "MODIFIER",
+        "gene_symbol": "ATP7B"
       }
     ]
   }

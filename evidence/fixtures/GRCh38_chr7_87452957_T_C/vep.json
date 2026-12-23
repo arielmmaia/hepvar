@@ -1,0 +1,2695 @@
+[
+  {
+    "most_severe_consequence": "missense_variant",
+    "start": 87452957,
+    "id": "7_87452957_T/C",
+    "transcript_consequences": [
+      {
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "uniprot_isoform": [
+          "P21439-1"
+        ],
+        "strand": -1,
+        "protein_id": "ENSP00000265723",
+        "hgvsc": "ENST00000265723.9:c.523A>G",
+        "spliceai": {
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4",
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_DG": -13,
+          "DP_AL": -2
+        },
+        "cadd_phred": 25,
+        "polyphen_prediction": "possibly_damaging",
+        "uniparc": [
+          "UPI000013D66B"
+        ],
+        "variant_allele": "C",
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cdna_start": 765,
+        "codons": "Acg/Gcg",
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "db": "ENSP_mappings",
+            "name": "6s7p"
+          },
+          {
+            "name": "7niu",
+            "db": "ENSP_mappings"
+          },
+          {
+            "name": "7niv",
+            "db": "ENSP_mappings"
+          },
+          {
+            "db": "ENSP_mappings",
+            "name": "7niw"
+          },
+          {
+            "db": "ENSP_mappings",
+            "name": "AF"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "protein_end": 175,
+        "exon": "6/28",
+        "transcript_id": "ENST00000265723.9",
+        "amino_acids": "T/A",
+        "biotype": "protein_coding",
+        "polyphen_score": 0.742,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "hgvsp": "ENSP00000265723.4:p.Thr175Ala",
+        "protein_start": 175,
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "cdna_end": 765,
+        "swissprot": [
+          "P21439.231"
+        ],
+        "cds_end": 523,
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "sift_prediction": "deleterious_low_confidence",
+        "impact": "MODERATE"
+      },
+      {
+        "exon": "6/28",
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "db": "ENSP_mappings",
+            "name": "AF"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          }
+        ],
+        "protein_end": 175,
+        "biotype": "protein_coding",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000359206.9",
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI000012EE8B"
+        ],
+        "cdna_start": 840,
+        "codons": "Acg/Gcg",
+        "protein_id": "ENSP00000352135",
+        "polyphen_prediction": "possibly_damaging",
+        "cadd_phred": 25,
+        "hgvsc": "ENST00000359206.9:c.523A>G",
+        "spliceai": {
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "strand": -1,
+        "uniprot_isoform": [
+          "P21439-2"
+        ],
+        "sift_prediction": "deleterious_low_confidence",
+        "impact": "MODERATE",
+        "cds_end": 523,
+        "swissprot": [
+          "P21439.231"
+        ],
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "protein_start": 175,
+        "cdna_end": 840,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "polyphen_score": 0.625,
+        "hgvsp": "ENSP00000352135.3:p.Thr175Ala"
+      },
+      {
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI000004C4B9"
+        ],
+        "codons": "Acg/Gcg",
+        "cdna_start": 523,
+        "exon": "5/26",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "AF",
+            "db": "ENSP_mappings"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "biotype": "protein_coding",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000453593.5",
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "strand": -1,
+        "uniprot_isoform": [
+          "P21439-3"
+        ],
+        "protein_id": "ENSP00000392983",
+        "polyphen_prediction": "benign",
+        "cadd_phred": 25,
+        "spliceai": {
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "hgvsc": "ENST00000453593.5:c.523A>G",
+        "cds_end": 523,
+        "swissprot": [
+          "P21439.231"
+        ],
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "sift_prediction": "deleterious_low_confidence",
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "polyphen_score": 0.42,
+        "hgvsp": "ENSP00000392983.1:p.Thr175Ala",
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "protein_start": 175,
+        "cdna_end": 523
+      },
+      {
+        "strand": -1,
+        "gene_id": "ENSG00000005471",
+        "consequence_terms": [
+          "non_coding_transcript_exon_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "cdna_end": 530,
+        "hgvsc": "ENST00000473795.1:n.530A>G",
+        "cadd_phred": 25,
+        "hgnc_id": "HGNC:45",
+        "cdna_start": 530,
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "C",
+        "transcript_id": "ENST00000473795.1",
+        "impact": "MODIFIER",
+        "biotype": "retained_intron",
+        "exon": "5/5"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "cds_end": 466,
+        "impact": "MODERATE",
+        "trembl": [
+          "A0A2R8Y8A1.32"
+        ],
+        "sift_prediction": "deleterious_low_confidence",
+        "hgvsp": "ENSP00000496629.1:p.Thr156Ala",
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant",
+          "NMD_transcript_variant"
+        ],
+        "polyphen_score": 0.005,
+        "cdna_end": 466,
+        "protein_start": 156,
+        "cds_start": 466,
+        "hgnc_id": "HGNC:45",
+        "cdna_start": 466,
+        "codons": "Acg/Gcg",
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI000D1914AA"
+        ],
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000643670.1",
+        "biotype": "nonsense_mediated_decay",
+        "protein_end": 156,
+        "domains": [
+          {
+            "db": "ENSP_mappings",
+            "name": "AF"
+          }
+        ],
+        "exon": "5/17",
+        "strand": -1,
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "spliceai": {
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42
+        },
+        "hgvsc": "ENST00000643670.1:c.466A>G",
+        "polyphen_prediction": "benign",
+        "cadd_phred": 25,
+        "flags": [
+          "cds_start_NF"
+        ],
+        "protein_id": "ENSP00000496629"
+      },
+      {
+        "cds_end": 523,
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "sift_prediction": "deleterious",
+        "trembl": [
+          "A0A2R8Y291.31"
+        ],
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant",
+          "NMD_transcript_variant"
+        ],
+        "polyphen_score": 0.421,
+        "cadd_raw": 4.349374,
+        "hgvsp": "ENSP00000493477.1:p.Thr175Ala",
+        "protein_start": 175,
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "cdna_end": 554,
+        "uniparc": [
+          "UPI000D194D90"
+        ],
+        "variant_allele": "C",
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "codons": "Acg/Gcg",
+        "cdna_start": 554,
+        "protein_end": 175,
+        "domains": [
+          {
+            "db": "ENSP_mappings",
+            "name": "AF"
+          }
+        ],
+        "exon": "6/17",
+        "transcript_id": "ENST00000644106.1",
+        "amino_acids": "T/A",
+        "biotype": "nonsense_mediated_decay",
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "strand": -1,
+        "protein_id": "ENSP00000493477",
+        "hgvsc": "ENST00000644106.1:c.523A>G",
+        "spliceai": {
+          "DP_AG": 42,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "cadd_phred": 25,
+        "polyphen_prediction": "benign"
+      },
+      {
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000649586.2",
+        "biotype": "protein_coding",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "db": "ENSP_mappings",
+            "name": "AF"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          }
+        ],
+        "exon": "6/28",
+        "cdna_start": 576,
+        "codons": "Acg/Gcg",
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI000012EE8B"
+        ],
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "hgvsc": "ENST00000649586.2:c.523A>G",
+        "spliceai": {
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0,
+          "DP_AG": 42,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_DG": 0,
+          "DS_AG": 0
+        },
+        "polyphen_prediction": "possibly_damaging",
+        "cadd_phred": 25,
+        "protein_id": "ENSP00000496956",
+        "strand": -1,
+        "uniprot_isoform": [
+          "P21439-2"
+        ],
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "impact": "MODERATE",
+        "sift_prediction": "deleterious_low_confidence",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "swissprot": [
+          "P21439.231"
+        ],
+        "cds_end": 523,
+        "canonical": 1,
+        "cdna_end": 576,
+        "mane_select": "NM_000443.4",
+        "protein_start": 175,
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "hgvsp": "ENSP00000496956.2:p.Thr175Ala",
+        "mane": [
+          "MANE_Select"
+        ],
+        "polyphen_score": 0.625,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374
+      },
+      {
+        "protein_start": 175,
+        "protein_id": "ENSP00000536079",
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "hgvsc": "ENST00000866020.2:c.523A>G",
+        "spliceai": {
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4",
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42
+        },
+        "cdna_end": 765,
+        "cadd_phred": 25,
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "hgvsp": "ENSP00000536079.1:p.Thr175Ala",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          }
+        ],
+        "exon": "6/25",
+        "transcript_id": "ENST00000866020.2",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "cds_end": 523,
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "codons": "Acg/Gcg",
+        "cdna_start": 765,
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "intron": "5/26",
+        "biotype": "protein_coding",
+        "impact": "MODIFIER",
+        "transcript_id": "ENST00000866021.2",
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000536080",
+        "cadd_phred": 25,
+        "spliceai": {
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4",
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DP_AG": 42,
+          "DP_DL": -17,
+          "DS_AL": 0
+        },
+        "hgvsc": "ENST00000866021.2:c.345-1163A>G",
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_id": "ENSG00000005471",
+        "strand": -1
+      },
+      {
+        "variant_allele": "C",
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cds_end": 523,
+        "codons": "Acg/Gcg",
+        "cdna_start": 765,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          },
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          }
+        ],
+        "exon": "6/26",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "transcript_id": "ENST00000866022.2",
+        "biotype": "protein_coding",
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "hgvsp": "ENSP00000536081.1:p.Thr175Ala",
+        "strand": -1,
+        "protein_start": 175,
+        "cds_start": 523,
+        "protein_id": "ENSP00000536081",
+        "hgnc_id": "HGNC:45",
+        "cdna_end": 765,
+        "hgvsc": "ENST00000866022.2:c.523A>G",
+        "spliceai": {
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DP_AG": 42,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "cadd_phred": 25
+      },
+      {
+        "exon": "6/25",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          }
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000866023.2",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "cds_end": 523,
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "variant_allele": "C",
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "cdna_start": 765,
+        "codons": "Acg/Gcg",
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000536082",
+        "cds_start": 523,
+        "protein_start": 175,
+        "cadd_phred": 25,
+        "hgvsc": "ENST00000866023.2:c.523A>G",
+        "spliceai": {
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "cdna_end": 765,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "hgvsp": "ENSP00000536082.1:p.Thr175Ala",
+        "strand": -1
+      },
+      {
+        "protein_start": 175,
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "cdna_end": 558,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "polyphen_score": 0.625,
+        "hgvsp": "ENSP00000536083.1:p.Thr175Ala",
+        "sift_prediction": "deleterious_low_confidence",
+        "impact": "MODERATE",
+        "cds_end": 523,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "protein_id": "ENSP00000536083",
+        "hgvsc": "ENST00000866024.2:c.523A>G",
+        "spliceai": {
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "polyphen_prediction": "possibly_damaging",
+        "cadd_phred": 25,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "strand": -1,
+        "protein_end": 175,
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "exon": "6/28",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000866024.2",
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI000012EE8B"
+        ],
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "codons": "Acg/Gcg",
+        "cdna_start": 558
+      },
+      {
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "strand": -1,
+        "hgvsp": "ENSP00000536084.1:p.Thr175Ala",
+        "protein_start": 175,
+        "cds_start": 523,
+        "protein_id": "ENSP00000536084",
+        "hgnc_id": "HGNC:45",
+        "cdna_end": 765,
+        "hgvsc": "ENST00000866025.2:c.523A>G",
+        "spliceai": {
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4",
+          "DP_AG": 42,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_DG": -13,
+          "DP_AL": -2
+        },
+        "cadd_phred": 25,
+        "variant_allele": "C",
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cds_end": 523,
+        "codons": "Acg/Gcg",
+        "cdna_start": 765,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "sift_prediction": "deleterious_low_confidence",
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          }
+        ],
+        "protein_end": 175,
+        "exon": "6/26",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "transcript_id": "ENST00000866025.2",
+        "biotype": "protein_coding"
+      },
+      {
+        "protein_id": "ENSP00000536085",
+        "hgnc_id": "HGNC:45",
+        "hgvsc": "ENST00000866026.2:c.287-1240A>G",
+        "spliceai": {
+          "DP_AG": 42,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "cadd_phred": 25,
+        "gene_id": "ENSG00000005471",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "strand": -1,
+        "intron": "4/25",
+        "transcript_id": "ENST00000866026.2",
+        "impact": "MODIFIER",
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000536086",
+        "cds_start": 523,
+        "protein_start": 175,
+        "cadd_phred": 25,
+        "spliceai": {
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "cdna_end": 765,
+        "hgvsc": "ENST00000866027.2:c.523A>G",
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0.01,
+        "gene_id": "ENSG00000005471",
+        "strand": -1,
+        "hgvsp": "ENSP00000536086.1:p.Thr175Ala",
+        "exon": "6/27",
+        "protein_end": 175,
+        "sift_prediction": "deleterious_low_confidence",
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000866027.2",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "cds_end": 523,
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "variant_allele": "C",
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "cdna_start": 765,
+        "codons": "Acg/Gcg"
+      },
+      {
+        "cadd_phred": 25,
+        "cdna_end": 765,
+        "spliceai": {
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4",
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42
+        },
+        "hgvsc": "ENST00000866028.2:c.523A>G",
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000536087",
+        "cds_start": 523,
+        "protein_start": 175,
+        "hgvsp": "ENSP00000536087.1:p.Thr175Ala",
+        "strand": -1,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000866028.2",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "exon": "6/27",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          }
+        ],
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "codons": "Acg/Gcg",
+        "cdna_start": 765,
+        "cds_end": 523,
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "variant_allele": "C"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "codons": "Acg/Gcg",
+        "cdna_start": 765,
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "cds_end": 523,
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "transcript_id": "ENST00000866029.2",
+        "exon": "6/28",
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "strand": -1,
+        "hgvsp": "ENSP00000536088.1:p.Thr175Ala",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "cadd_phred": 25,
+        "cdna_end": 765,
+        "spliceai": {
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "hgvsc": "ENST00000866029.2:c.523A>G",
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000536088",
+        "protein_start": 175
+      },
+      {
+        "hgvsp": "ENSP00000536089.1:p.Thr175Ala",
+        "strand": -1,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0.01,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "hgvsc": "ENST00000866030.2:c.523A>G",
+        "spliceai": {
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_AL": -2,
+          "DP_DG": -13
+        },
+        "cdna_end": 765,
+        "cadd_phred": 25,
+        "protein_start": 175,
+        "cds_start": 523,
+        "protein_id": "ENSP00000536089",
+        "hgnc_id": "HGNC:45",
+        "cdna_start": 765,
+        "codons": "Acg/Gcg",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "variant_allele": "C",
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "cds_end": 523,
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "transcript_id": "ENST00000866030.2",
+        "biotype": "protein_coding",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "exon": "6/26"
+      },
+      {
+        "strand": -1,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "polyphen_prediction": "possibly_damaging",
+        "cadd_phred": 25,
+        "hgvsc": "ENST00000866031.2:c.523A>G",
+        "spliceai": {
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_AG": 42,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "protein_id": "ENSP00000536090",
+        "codons": "Acg/Gcg",
+        "cdna_start": 711,
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI000013D66B"
+        ],
+        "biotype": "protein_coding",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000866031.2",
+        "exon": "5/27",
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "protein_end": 175,
+        "hgvsp": "ENSP00000536090.1:p.Thr175Ala",
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "polyphen_score": 0.742,
+        "cdna_end": 711,
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "protein_start": 175,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "cds_end": 523,
+        "impact": "MODERATE",
+        "sift_prediction": "deleterious_low_confidence"
+      },
+      {
+        "protein_end": 175,
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "exon": "6/28",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000866032.2",
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI000013D66B"
+        ],
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cdna_start": 558,
+        "codons": "Acg/Gcg",
+        "protein_id": "ENSP00000536091",
+        "hgvsc": "ENST00000866032.2:c.523A>G",
+        "spliceai": {
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DP_AG": 42,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "polyphen_prediction": "possibly_damaging",
+        "cadd_phred": 25,
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "strand": -1,
+        "sift_prediction": "deleterious_low_confidence",
+        "impact": "MODERATE",
+        "cds_end": 523,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "protein_start": 175,
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "cdna_end": 558,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "polyphen_score": 0.742,
+        "cadd_raw": 4.349374,
+        "hgvsp": "ENSP00000536091.1:p.Thr175Ala"
+      },
+      {
+        "cadd_phred": 25,
+        "spliceai": {
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "cdna_end": 765,
+        "hgvsc": "ENST00000866033.2:c.523A>G",
+        "protein_id": "ENSP00000536092",
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "protein_start": 175,
+        "hgvsp": "ENSP00000536092.1:p.Thr175Ala",
+        "strand": -1,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0.08,
+        "gene_id": "ENSG00000005471",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000866033.2",
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "exon": "6/26",
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_end": 175,
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "codons": "Acg/Gcg",
+        "cdna_start": 765,
+        "cds_end": 523,
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "variant_allele": "C"
+      },
+      {
+        "cadd_phred": 25,
+        "spliceai": {
+          "DP_AG": 42,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "cdna_end": 558,
+        "hgvsc": "ENST00000866034.2:c.523A>G",
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000536093",
+        "cds_start": 523,
+        "protein_start": 175,
+        "strand": -1,
+        "hgvsp": "ENSP00000536093.1:p.Thr175Ala",
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000866034.2",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "exon": "6/27",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "codons": "Acg/Gcg",
+        "cdna_start": 558,
+        "cds_end": 523,
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "uniparc": [
+          "UPI0005D003EF"
+        ],
+        "variant_allele": "C"
+      },
+      {
+        "strand": -1,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "spliceai": {
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42
+        },
+        "hgvsc": "ENST00000866035.2:c.523A>G",
+        "cadd_phred": 25,
+        "polyphen_prediction": "possibly_damaging",
+        "protein_id": "ENSP00000536094",
+        "codons": "Acg/Gcg",
+        "cdna_start": 711,
+        "uniparc": [
+          "UPI000012EE8B"
+        ],
+        "variant_allele": "C",
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "transcript_id": "ENST00000866035.2",
+        "amino_acids": "T/A",
+        "biotype": "protein_coding",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "exon": "5/27",
+        "hgvsp": "ENSP00000536094.1:p.Thr175Ala",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "polyphen_score": 0.625,
+        "cdna_end": 711,
+        "protein_start": 175,
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "cds_end": 523,
+        "impact": "MODERATE",
+        "sift_prediction": "deleterious_low_confidence"
+      },
+      {
+        "cadd_phred": 25,
+        "hgvsc": "ENST00000939426.2:c.523A>G",
+        "cdna_end": 840,
+        "spliceai": {
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "cds_start": 523,
+        "protein_id": "ENSP00000609485",
+        "hgnc_id": "HGNC:45",
+        "protein_start": 175,
+        "hgvsp": "ENSP00000609485.1:p.Thr175Ala",
+        "strand": -1,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "biotype": "protein_coding",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "transcript_id": "ENST00000939426.2",
+        "exon": "6/26",
+        "sift_prediction": "deleterious_low_confidence",
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "protein_end": 175,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "codons": "Acg/Gcg",
+        "cdna_start": 840,
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cds_end": 523,
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI001FB0E2CC"
+        ]
+      },
+      {
+        "exon": "6/28",
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "protein_end": 175,
+        "biotype": "protein_coding",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000964815.2",
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI000013D66B"
+        ],
+        "cdna_start": 840,
+        "codons": "Acg/Gcg",
+        "protein_id": "ENSP00000634874",
+        "polyphen_prediction": "possibly_damaging",
+        "cadd_phred": 25,
+        "spliceai": {
+          "DP_AG": 42,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "hgvsc": "ENST00000964815.2:c.523A>G",
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "strand": -1,
+        "sift_prediction": "deleterious_low_confidence",
+        "impact": "MODERATE",
+        "cds_end": 523,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "protein_start": 175,
+        "cdna_end": 840,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "polyphen_score": 0.742,
+        "hgvsp": "ENSP00000634874.1:p.Thr175Ala"
+      },
+      {
+        "transcript_id": "ENST00000964816.2",
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "biotype": "protein_coding",
+        "protein_end": 175,
+        "sift_prediction": "deleterious_low_confidence",
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          }
+        ],
+        "exon": "6/28",
+        "codons": "Acg/Gcg",
+        "cdna_start": 840,
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "C",
+        "cds_end": 523,
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cdna_end": 840,
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "hgvsc": "ENST00000964816.2:c.523A>G",
+        "cadd_phred": 25,
+        "protein_start": 175,
+        "protein_id": "ENSP00000634875",
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "hgvsp": "ENSP00000634875.1:p.Thr175Ala",
+        "strand": -1,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374
+      },
+      {
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000964817.2",
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "exon": "6/26",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          }
+        ],
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "cdna_start": 840,
+        "codons": "Acg/Gcg",
+        "cds_end": 523,
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "variant_allele": "C",
+        "cadd_phred": 25,
+        "hgvsc": "ENST00000964817.2:c.523A>G",
+        "spliceai": {
+          "DP_AG": 42,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "cdna_end": 840,
+        "protein_id": "ENSP00000634876",
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "protein_start": 175,
+        "strand": -1,
+        "hgvsp": "ENSP00000634876.1:p.Thr175Ala",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0
+      },
+      {
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0.01,
+        "hgvsp": "ENSP00000634877.1:p.Thr175Ala",
+        "strand": -1,
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000634877",
+        "protein_start": 175,
+        "cadd_phred": 25,
+        "spliceai": {
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4",
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_AG": 42,
+          "DP_DL": -17,
+          "DS_AL": 0
+        },
+        "hgvsc": "ENST00000964818.2:c.523A>G",
+        "cdna_end": 840,
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "cds_end": 523,
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "codons": "Acg/Gcg",
+        "cdna_start": 840,
+        "exon": "6/27",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          }
+        ],
+        "biotype": "protein_coding",
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000964818.2"
+      },
+      {
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "strand": -1,
+        "hgvsp": "ENSP00000634878.1:p.Thr175Ala",
+        "protein_start": 175,
+        "cds_start": 523,
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000634878",
+        "hgvsc": "ENST00000964819.2:c.523A>G",
+        "cdna_end": 840,
+        "spliceai": {
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DP_AG": 42,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "cadd_phred": 25,
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI0005D003EF"
+        ],
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "cds_end": 523,
+        "cdna_start": 840,
+        "codons": "Acg/Gcg",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "name": 1,
+            "db": "Gene3D"
+          }
+        ],
+        "exon": "6/27",
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000964819.2",
+        "biotype": "protein_coding"
+      },
+      {
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI0005D039EE"
+        ],
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cds_end": 523,
+        "codons": "Acg/Gcg",
+        "cdna_start": 765,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "domains": [
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "db": "Gene3D",
+            "name": 1
+          }
+        ],
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "exon": "6/27",
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000964820.2",
+        "biotype": "protein_coding",
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "strand": -1,
+        "hgvsp": "ENSP00000634879.1:p.Thr175Ala",
+        "protein_start": 175,
+        "cds_start": 523,
+        "protein_id": "ENSP00000634879",
+        "hgnc_id": "HGNC:45",
+        "hgvsc": "ENST00000964820.2:c.523A>G",
+        "spliceai": {
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42
+        },
+        "cdna_end": 765,
+        "cadd_phred": 25
+      },
+      {
+        "cdna_start": 711,
+        "codons": "Acg/Gcg",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI0005D003EF"
+        ],
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cds_end": 523,
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "transcript_id": "ENST00000964821.2",
+        "biotype": "protein_coding",
+        "protein_end": 175,
+        "sift_prediction": "deleterious_low_confidence",
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "exon": "5/26",
+        "hgvsp": "ENSP00000634880.1:p.Thr175Ala",
+        "strand": -1,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "hgvsc": "ENST00000964821.2:c.523A>G",
+        "spliceai": {
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4",
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42
+        },
+        "cdna_end": 711,
+        "cadd_phred": 25,
+        "protein_start": 175,
+        "cds_start": 523,
+        "protein_id": "ENSP00000634880",
+        "hgnc_id": "HGNC:45"
+      },
+      {
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001007663.1",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "exon": "6/28",
+        "protein_end": 175,
+        "sift_prediction": "deleterious_low_confidence",
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          }
+        ],
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "codons": "Acg/Gcg",
+        "cdna_start": 765,
+        "cds_end": 523,
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "variant_allele": "C",
+        "cadd_phred": 25,
+        "hgvsc": "ENST00001007663.1:c.523A>G",
+        "spliceai": {
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_AG": 42,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "cdna_end": 765,
+        "protein_id": "ENSP00000677480",
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "protein_start": 175,
+        "hgvsp": "ENSP00000677480.1:p.Thr175Ala",
+        "strand": -1,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "ABCB4",
+        "codons": "Acg/Gcg",
+        "cdna_start": 765,
+        "alphamissense": {
+          "am_class": "likely_benign",
+          "am_pathogenicity": 0.1388
+        },
+        "cds_end": 523,
+        "variant_allele": "C",
+        "uniparc": [
+          "UPI0005D04046"
+        ],
+        "biotype": "protein_coding",
+        "amino_acids": "T/A",
+        "impact": "MODERATE",
+        "transcript_id": "ENST00001007664.1",
+        "exon": "6/28",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "hgvsp": "ENSP00000677481.1:p.Thr175Ala",
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cadd_raw": 4.349374,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "cadd_phred": 25,
+        "cdna_end": 765,
+        "spliceai": {
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DP_AG": 42,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4"
+        },
+        "hgvsc": "ENST00001007664.1:c.523A>G",
+        "cds_start": 523,
+        "protein_id": "ENSP00000677481",
+        "hgnc_id": "HGNC:45",
+        "protein_start": 175
+      },
+      {
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "cdna_start": 765,
+        "codons": "Acg/Gcg",
+        "cds_end": 523,
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "uniparc": [
+          "UPI0005D003EF"
+        ],
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001035879.1",
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "exon": "6/27",
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "name": "PS50929",
+            "db": "PROSITE_profiles"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "strand": -1,
+        "hgvsp": "ENSP00000705696.1:p.Thr175Ala",
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "cadd_phred": 25,
+        "spliceai": {
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42
+        },
+        "cdna_end": 765,
+        "hgvsc": "ENST00001035879.1:c.523A>G",
+        "protein_id": "ENSP00000705696",
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "protein_start": 175
+      },
+      {
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant",
+          "NMD_transcript_variant"
+        ],
+        "hgvsp": "ENSP00000705697.1:p.Thr175Ala",
+        "strand": -1,
+        "protein_start": 175,
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000705697",
+        "cds_start": 523,
+        "hgvsc": "ENST00001035880.1:c.523A>G",
+        "cdna_end": 629,
+        "spliceai": {
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_DL": -17,
+          "DS_AL": 0,
+          "DP_AG": 42
+        },
+        "cadd_phred": 25,
+        "variant_allele": "C",
+        "cds_end": 523,
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cdna_start": 629,
+        "codons": "Acg/Gcg",
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "exon": "6/29",
+        "transcript_id": "ENST00001035880.1",
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "biotype": "nonsense_mediated_decay"
+      },
+      {
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 175,
+        "domains": [
+          {
+            "db": "Gene3D",
+            "name": 1
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "PF00664",
+            "db": "Pfam"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR43394"
+          },
+          {
+            "name": "SSF90123",
+            "db": "Superfamily"
+          }
+        ],
+        "exon": "6/22",
+        "transcript_id": "ENST00001110354.1",
+        "impact": "MODERATE",
+        "amino_acids": "T/A",
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "cds_end": 523,
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "cdna_start": 765,
+        "codons": "Acg/Gcg",
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC",
+        "protein_start": 175,
+        "hgnc_id": "HGNC:45",
+        "protein_id": "ENSP00000780159",
+        "cds_start": 523,
+        "cdna_end": 765,
+        "hgvsc": "ENST00001110354.1:c.523A>G",
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_AG": 42,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_AL": -2,
+          "DP_DG": -13,
+          "SYMBOL": "ABCB4",
+          "DS_DL": 0
+        },
+        "cadd_phred": 25,
+        "gene_id": "ENSG00000005471",
+        "sift_score": 0,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "hgvsp": "ENSP00000780159.1:p.Thr175Ala",
+        "strand": -1
+      },
+      {
+        "protein_id": "ENSP00000815118",
+        "cadd_phred": 25,
+        "polyphen_prediction": "possibly_damaging",
+        "spliceai": {
+          "DS_DL": 0,
+          "SYMBOL": "ABCB4",
+          "DP_AG": 42,
+          "DS_AL": 0,
+          "DP_DL": -17,
+          "DP_DG": -13,
+          "DP_AL": -2,
+          "DS_DG": 0,
+          "DS_AG": 0
+        },
+        "hgvsc": "ENST00001142017.1:c.523A>G",
+        "sift_score": 0,
+        "gene_id": "ENSG00000005471",
+        "strand": -1,
+        "exon": "6/28",
+        "protein_end": 175,
+        "domains": [
+          {
+            "name": 1,
+            "db": "Gene3D"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00664"
+          },
+          {
+            "db": "PROSITE_profiles",
+            "name": "PS50929"
+          },
+          {
+            "name": "PTHR43394",
+            "db": "PANTHER"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF90123"
+          }
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001142017.1",
+        "amino_acids": "T/A",
+        "alphamissense": {
+          "am_pathogenicity": 0.1388,
+          "am_class": "likely_benign"
+        },
+        "uniparc": [
+          "UPI000012EE8B"
+        ],
+        "variant_allele": "C",
+        "cdna_start": 765,
+        "codons": "Acg/Gcg",
+        "hgnc_id": "HGNC:45",
+        "cds_start": 523,
+        "protein_start": 175,
+        "cdna_end": 765,
+        "cadd_raw": 4.349374,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "polyphen_score": 0.625,
+        "hgvsp": "ENSP00000815118.1:p.Thr175Ala",
+        "sift_prediction": "deleterious_low_confidence",
+        "impact": "MODERATE",
+        "cds_end": 523,
+        "gene_symbol": "ABCB4",
+        "gene_symbol_source": "HGNC"
+      }
+    ],
+    "strand": 1,
+    "allele_string": "T/C",
+    "end": 87452957,
+    "colocated_variants": [
+      {
+        "allele_string": "HGMD_MUTATION",
+        "id": "CM013505",
+        "seq_region_name": "7",
+        "start": 87452957,
+        "strand": 1,
+        "end": 87452957,
+        "phenotype_or_disease": 1
+      },
+      {
+        "id": "COSV55941178",
+        "allele_string": "COSMIC_MUTATION",
+        "seq_region_name": "7",
+        "strand": 1,
+        "start": 87452957,
+        "somatic": 1,
+        "end": 87452957,
+        "var_synonyms": {
+          "COSMIC": [
+            "COSM6472058"
+          ]
+        },
+        "phenotype_or_disease": 1
+      },
+      {
+        "allele_string": "T/C",
+        "id": "rs58238559",
+        "seq_region_name": "7",
+        "pubmed": [
+          25741868,
+          24033266,
+          27090252,
+          24914347,
+          28924228,
+          11313316,
+          25888430,
+          37208429
+        ],
+        "strand": 1,
+        "start": 87452957,
+        "end": 87452957,
+        "frequencies": {
+          "C": {
+            "gnomade_nfe": 0.00862,
+            "gnomade_mid": 0.004681,
+            "gnomade_eas": 0.0006551,
+            "gnomadg_amr": 0.007386,
+            "gnomade_fin": 0.03533,
+            "sas": 0.0123,
+            "gnomadg_ami": 0.009868,
+            "gnomadg_asj": 0.003456,
+            "gnomadg_remaining": 0.005676,
+            "af": 0.0064,
+            "gnomade_sas": 0.01361,
+            "gnomade_remaining": 0.007601,
+            "gnomadg_nfe": 0.01003,
+            "gnomadg_fin": 0.04176,
+            "gnomade_asj": 0.00509,
+            "eas": 0.001,
+            "gnomadg_afr": 0.001275,
+            "eur": 0.0119,
+            "gnomadg_sas": 0.01201,
+            "afr": 0.0015,
+            "amr": 0.0072,
+            "gnomadg_mid": 0.003401,
+            "gnomade": 0.00936,
+            "gnomade_afr": 0.001255,
+            "gnomadg_eas": 0.0003858,
+            "gnomade_amr": 0.007805,
+            "gnomadg": 0.009094
+          }
+        },
+        "clin_sig_ref_allele": "T",
+        "var_synonyms": {
+          "ClinVar": [
+            "RCV000244656",
+            "RCV000224371",
+            "RCV000014690",
+            "VCV000013691",
+            "RCV001165181",
+            "RCV001158467"
+          ],
+          "OMIM": [
+            171060.0006
+          ],
+          "UniProt": [
+            "VAR_023501"
+          ]
+        },
+        "clin_sig_allele": "C:likely_benign;C:benign/likely_benign;C:pathogenic",
+        "clin_sig": [
+          "benign",
+          "likely_benign",
+          "pathogenic"
+        ],
+        "phenotype_or_disease": 1
+      }
+    ],
+    "input": "7 87452957 87452957 T/C 1",
+    "assembly_name": "GRCh38",
+    "seq_region_name": "7"
+  }
+]

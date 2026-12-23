@@ -1,97 +1,103 @@
-import type { Report, StreamEvent, VariantInput, ChatEvent } from "./types";
+import type { StreamEvent, VariantInput } from "./types";
+import type { AudienceMode } from "./audience";
 
-// Talk directly to the FastAPI backend (CORS is wired in main.py).
-// The Next.js rewrite() proxy buffers SSE in dev so we bypass it.
-const API_BASE =
-  (typeof window !== "undefined" && (window as any).__HEPVAR_API__) ||
-  process.env.NEXT_PUBLIC_API_BASE ||
-  "http://localhost:8000";
+// The browser talks to FastAPI directly: the Next.js proxy buffers event streams.
+export const API_BASE = process.env.NEXT_PUBLIC_API_BASE || "http://localhost:8000";
+
+const OFFLINE = "HepVar's server is not answering. Check that it is running, then try again.";
+const FIELD_NAMES: Record<string, string> = { chrom: "Chromosome", pos: "Position", ref: "Reference", alt: "Alternate" };
+
+/** What the server says went wrong, as a sentence. */
+async function explain(r: Response): Promise<string> {
+  const body = await r.json().catch(() => null);
+  const detail = body?.detail;
+  if (typeof detail === "string") return detail;
+  if (Array.isArray(detail)) {
+    return detail
+      .map((d: any) => {
+        const field = FIELD_NAMES[d.loc?.[1]];
+        const text = String(d.msg).replace(/^Value error, /, "");
+        return field ? `${field}: ${text}` : text;
+      })
+      .join(". ");
+  }
+  return `The server returned an error (${r.status}).`;
+}
+
+export async function request(path: string, body?: unknown, method = body === undefined ? "GET" : "POST"): Promise<Response> {
+  let r: Response;
+  try {
+    r = await fetch(`${API_BASE}${path}`, {
+      method,
+      headers: body === undefined ? undefined : { "Content-Type": "application/json" },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch {
+    throw new Error(OFFLINE);
+  }
+  if (!r.ok) throw new Error(await explain(r));
+  return r;
+}
 
 export async function startAnalysis(v: VariantInput): Promise<{ jobId: string }> {
-  const r = await fetch(`${API_BASE}/api/analyze`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(v),
-  });
-  if (!r.ok) throw new Error(`/analyze failed: ${r.status}`);
-  const j = (await r.json()) as { jobId: string };
-  return j;
+  return (await request("/api/analyze", v)).json();
 }
 
+/** Follows an analysis. After a lost connection the browser resumes where it stopped. */
 export function streamJob(jobId: string, onEvent: (e: StreamEvent) => void): () => void {
   const es = new EventSource(`${API_BASE}/api/jobs/${jobId}/stream`);
-  // Defensive dedup: even though the backend uses Last-Event-ID for clean
-  // resume, if the browser EventSource ever re-delivers an id we've already
-  // processed (it shouldn't, but safety first), drop the duplicate.
-  const seen = new Set<string>();
+  let finished = false;
   es.onmessage = (m) => {
-    if (!m.data) return;
-    if (m.lastEventId && seen.has(m.lastEventId)) return;
-    if (m.lastEventId) seen.add(m.lastEventId);
-    try {
-      const ev = JSON.parse(m.data) as StreamEvent;
-      onEvent(ev);
-      if (ev.type === "done" || ev.type === "error") es.close();
-    } catch {
-      /* ignore malformed */
+    if (finished || !m.data) return;
+    const ev = JSON.parse(m.data) as StreamEvent;
+    if (ev.type === "done" || ev.type === "error") {
+      finished = true;
+      es.close();
     }
+    onEvent(ev);
   };
   es.onerror = () => {
-    /* SSE auto-reconnects unless closed. With Last-Event-ID set on the
-       browser side and respected on the backend, the new connection
-       resumes past the last-seen event instead of replaying from 0. */
+    // CLOSED means the browser gave up, for example because the job no longer exists.
+    if (finished || es.readyState !== EventSource.CLOSED) return;
+    finished = true;
+    request(`/api/jobs/${jobId}/report`)
+      .then(async (r) => onEvent({ type: "done", data: await r.json() }))
+      .catch((e: Error) => onEvent({ type: "error", text: e.message }));
   };
-  return () => es.close();
+  return () => {
+    finished = true;
+    es.close();
+  };
 }
 
-export async function getReport(jobId: string): Promise<Report> {
-  const r = await fetch(`${API_BASE}/api/jobs/${jobId}/report`);
-  if (!r.ok) throw new Error(`/report failed: ${r.status}`);
-  return (await r.json()) as Report;
-}
-
-export async function streamChat(
-  jobId: string,
-  history: { role: string; content: string }[],
-  question: string,
-  mode: "technical" | "clinician" | "patient",
-  onDelta: (text: string) => void,
-  onDone: () => void,
-): Promise<void> {
-  const r = await fetch(`${API_BASE}/api/chat`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ jobId, history, question, mode }),
-  });
-  if (!r.ok || !r.body) throw new Error(`/chat failed: ${r.status}`);
-  const reader = r.body.getReader();
-  const dec = new TextDecoder();
-  let buf = "";
-  // sse-starlette emits events terminated by CRLF-CRLF, not LF-LF — splitting on
-  // \n\n alone never finds a complete event and the chat appears to "do nothing".
-  const eventSep = /\r?\n\r?\n/;
+/** Streams text to `onDelta`. Rejects if the answer failed or is incomplete. */
+export async function streamText(path: string, body: unknown, onDelta: (text: string) => void): Promise<void> {
+  const r = await request(path, body);
+  const reader = r.body!.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
   while (true) {
     const { value, done } = await reader.read();
-    if (done) break;
-    buf += dec.decode(value, { stream: true });
-    const parts = buf.split(eventSep);
-    buf = parts.pop() ?? "";
-    for (const part of parts) {
-      const dataLine = part.split(/\r?\n/).find((l) => l.startsWith("data:"));
-      if (!dataLine) continue;
-      const json = dataLine.slice(5).trim();
-      if (!json) continue;
-      try {
-        const ev = JSON.parse(json) as ChatEvent;
-        if (ev.type === "chat_delta") onDelta(ev.text);
-        else if (ev.type === "chat_done") {
-          onDone();
-          return;
-        }
-      } catch {
-        /* ignore */
-      }
+    if (done) throw new Error("The connection was lost before the answer was complete.");
+    buffer += decoder.decode(value, { stream: true });
+    const events = buffer.split(/\r?\n\r?\n/);
+    buffer = events.pop() ?? "";
+    for (const event of events) {
+      const data = event.split(/\r?\n/).find((l) => l.startsWith("data:"))?.slice(5).trim();
+      if (!data) continue;
+      const { type, text } = JSON.parse(data) as { type?: string; text: string };
+      if (type === "delta") onDelta(text);
+      else if (type === "error") throw new Error(text);
+      else if (type === "done") return;
     }
   }
-  onDone();
+}
+
+export interface ChatTurn {
+  role: "user" | "assistant";
+  content: string;
+}
+
+export function streamChat(jobId: string, history: ChatTurn[], question: string, mode: AudienceMode, onDelta: (t: string) => void) {
+  return streamText("/api/chat", { jobId, history, question, mode }, onDelta);
 }

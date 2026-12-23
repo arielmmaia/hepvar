@@ -1,84 +1,57 @@
-# HepVar — Setup & Run
+# Working on HepVar
 
-## 0. Prerequisites
+Installation is in the [README](README.md). Run everything below from the project folder, with the virtual environment active.
 
-- Python 3.11+ (3.13/3.14 OK)
-- Node.js 20+ and npm
-- Git
-
-## 1. One-time setup
+## Development servers
 
 ```bash
-# Backend
-python3 -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
-pip install -e backend
-# (optional) pip install -e backend[dev,alphagenome]
-
-# Frontend
-cd frontend
-npm install
-cd ..
-
-# Environment
-cp .env.example .env
-# Edit .env with your real keys:
-#   ANTHROPIC_API_KEY=sk-ant-...
-#   NCBI_API_KEY=...
-#   NCBI_EMAIL=you@example.com
-#   ALPHAGENOME_API_KEY=...        (skip if you don't have it)
-```
-
-## 2. Quick smoke test of Opus 4.7 (verifies key + cache hits)
-
-```bash
-source .venv/bin/activate
-export $(grep -v '^#' .env | xargs)   # load env into shell
-python -m backend.scripts.test_opus
-```
-
-Expected output: two completions; the **second** call should show `cache_read_input_tokens > 0`.
-
-## 3. Run the unit tests
-
-```bash
-pip install pytest pytest-asyncio
-pytest backend/tests -q
-```
-
-## 4. Run the app
-
-Terminal 1 (backend):
-```bash
-source .venv/bin/activate
-export $(grep -v '^#' .env | xargs)
 uvicorn backend.api.main:app --reload --port 8000
 ```
 
-Terminal 2 (frontend):
 ```bash
-cd frontend
-npm run dev
-# http://localhost:3000
+cd frontend && npm run dev
 ```
 
-Open `http://localhost:3000`, click the **ABCB4 — LPAC / PFIC3** demo chip, hit `→`.
+## Checks
 
-## 5. Pre-cache the demo variant (offline-safe demo)
-
-After running the pipeline once against the demo variant with real internet, every external response is persisted under `evidence/fixtures/GRCh38_chr7_87408188_T_C/`. To force the demo to read fixtures only (no network calls during the recording):
+The same checks run on GitHub for every pull request.
 
 ```bash
-HEPVAR_DEMO_MODE=1 uvicorn backend.api.main:app --port 8000
+pip install -e "backend[dev]"
+pytest backend/tests -q
+ruff check --config backend/pyproject.toml backend shared
+cd frontend && npm run typecheck && npm run build
 ```
 
-Anthropic calls still go to the API (Opus 4.7 reasoning is live).
+The tests need neither internet nor keys.
 
-## 6. Health check
+## Settings
+
+HepVar reads them from the environment or from `.env`. [`.env.example`](.env.example) lists them all.
+
+## Saved responses for the examples
+
+`HEPVAR_DEMO_MODE=1` answers from `evidence/fixtures/`. To refresh a variant, delete its folder and `.cache/`, start the server with `HEPVAR_PERSIST_FIXTURES=1` and analyse the variant once.
+
+Do this only for variants that may be public: `evidence/fixtures/` is part of the repository.
+
+## Comparing with ClinVar
+
+After changing a rule in `backend/pipeline/acmg.py`, check what it does to variants whose classification is agreed on:
 
 ```bash
-curl -s http://localhost:8000/health | python -m json.tool
+python -m backend.scripts.benchmark 60 2028
 ```
 
-You should see `anthropic_configured: true` and `alphagenome_configured: true`.
+This scores 60 pathogenic and 60 benign variants drawn at random from ClinVar and takes about four minutes. The second number picks the draw: use a new one to judge a rule, because a rule tuned on one sample always looks good on it. The result is written to `evidence/benchmark/`.
+
+## If something does not work
+
+| What you see | What to do |
+|---|---|
+| "HepVar is not running" in the browser | Start the server on port 8000 and leave that terminal open |
+| "Could not be fully reached: …" in a report | The database did not answer. Wait a few minutes and analyse the variant again |
+| The PDF fails and the terminal mentions `pango` or `gobject` | Install Pango: `brew install pango` on macOS, `apt install libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0` on Debian or Ubuntu |
+| AlphaGenome is missing | It needs its key and `pip install -e "backend[alphagenome]"` |
+
+`curl http://localhost:8000/health` shows which keys the server found.

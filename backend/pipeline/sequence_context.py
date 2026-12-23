@@ -4,7 +4,6 @@ data already in the evidence packet, no extra API calls."""
 from __future__ import annotations
 
 import re
-from typing import Any
 
 from shared.schemas import SequenceAnnotation, SequenceContext
 
@@ -67,7 +66,7 @@ def build_sequence_context(
     if not sequence or not aa_position:
         return None
     n = len(sequence)
-    if not (1 <= aa_position <= n):
+    if not (1 <= aa_position <= n) or (aa_ref and sequence[aa_position - 1] != aa_ref):
         return None
 
     low = max(1, aa_position - WINDOW)
@@ -87,17 +86,10 @@ def build_sequence_context(
 
     # UniProt active sites + binding sites within window
     for site in (uniprot or {}).get("active_sites", []) or []:
-        pos = site.get("position")
-        if pos is None:
-            continue
-        if low <= pos <= high:
-            kind = "active_site"
-            desc = (site.get("description") or "").lower()
-            if "binding" in desc:
-                kind = "binding_site"
+        kind = "binding_site" if site["type"] == "Binding site" else "active_site"
+        for pos in range(max(low, site["begin"]), min(high, site["end"]) + 1):
             annotations.append(SequenceAnnotation(
-                position=pos, relative=pos - aa_position, kind=kind,
-                label=site.get("description") or kind,
+                position=pos, relative=pos - aa_position, kind=kind, label=site["description"],
             ))
 
     # UniProt domain boundaries within window

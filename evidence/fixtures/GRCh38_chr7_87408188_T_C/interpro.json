@@ -20,7 +20,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -67,7 +66,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -102,7 +100,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -147,7 +144,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -218,7 +214,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -269,7 +264,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -358,7 +352,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -426,7 +419,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -480,7 +472,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -551,7 +542,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -583,7 +573,32 @@
             "PTHR43394": "ATP-DEPENDENT PERMEASE MDL1, MITOCHONDRIAL"
           }
         },
-        "go_terms": null
+        "go_terms": [
+          {
+            "identifier": "GO:0005524",
+            "name": "ATP binding",
+            "category": {
+              "code": "F",
+              "name": "molecular_function"
+            }
+          },
+          {
+            "identifier": "GO:0042626",
+            "name": "ATPase-coupled transmembrane transporter activity",
+            "category": {
+              "code": "F",
+              "name": "molecular_function"
+            }
+          },
+          {
+            "identifier": "GO:0055085",
+            "name": "transmembrane transport",
+            "category": {
+              "code": "P",
+              "name": "biological_process"
+            }
+          }
+        ]
       },
       "proteins": [
         {
@@ -592,7 +607,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -627,7 +641,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -674,7 +687,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -721,7 +733,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -733,7 +744,7 @@
               ],
               "representative": false,
               "model": "PS00211",
-              "score": 0
+              "score": null
             },
             {
               "fragments": [
@@ -745,7 +756,7 @@
               ],
               "representative": false,
               "model": "PS00211",
-              "score": 0
+              "score": null
             }
           ]
         }
@@ -768,7 +779,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -780,7 +790,7 @@
               ],
               "representative": false,
               "model": "PS50893",
-              "score": 0
+              "score": null
             },
             {
               "fragments": [
@@ -792,7 +802,7 @@
               ],
               "representative": false,
               "model": "PS50893",
-              "score": 0
+              "score": null
             }
           ]
         }
@@ -815,7 +825,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -827,7 +836,7 @@
               ],
               "representative": false,
               "model": "PS50929",
-              "score": 0
+              "score": null
             },
             {
               "fragments": [
@@ -839,7 +848,7 @@
               ],
               "representative": false,
               "model": "PS50929",
-              "score": 0
+              "score": null
             }
           ]
         }
@@ -862,7 +871,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -901,7 +909,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -948,7 +955,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -995,7 +1001,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [

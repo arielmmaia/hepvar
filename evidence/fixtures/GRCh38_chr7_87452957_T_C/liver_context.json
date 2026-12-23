@@ -1,0 +1,12 @@
+{
+  "gtex": 28.6631,
+  "reactome": [
+    "PPARA activates gene expression",
+    "ABC-family protein mediated transport",
+    "Defective ABCB4 causes PFIC3, ICP3 and GBD1"
+  ],
+  "kegg": [
+    "ABC transporters",
+    "Bile secretion"
+  ]
+}

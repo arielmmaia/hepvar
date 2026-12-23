@@ -8,9 +8,9 @@
   "uniProtkbId": "ABCBB_HUMAN",
   "entryAudit": {
     "firstPublicDate": "2001-01-24",
-    "lastAnnotationUpdateDate": "2026-01-28",
+    "lastAnnotationUpdateDate": "2026-11-04",
     "lastSequenceUpdateDate": "2009-11-03",
-    "entryVersion": 213,
+    "entryVersion": 216,
     "sequenceVersion": 2
   },
   "annotationScore": 5.0,
@@ -3565,7 +3565,7 @@
           "modifier": "EXACT"
         }
       },
-      "description": "deacreases localization to the cell membrane; decreases the trafficking to the plasma membrane; dbSNP:rs118109635",
+      "description": "decreases localization to the cell membrane; decreases the trafficking to the plasma membrane; dbSNP:rs118109635",
       "featureCrossReferences": [
         {
           "database": "dbSNP",
@@ -4107,7 +4107,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 51,
+          "value": 49,
           "modifier": "EXACT"
         }
       },
@@ -4116,7 +4116,28 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 50,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 53,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
         }
       ]
     },
@@ -4128,7 +4149,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 99,
+          "value": 100,
           "modifier": "EXACT"
         }
       },
@@ -4137,7 +4158,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4145,11 +4166,11 @@
       "type": "Turn",
       "location": {
         "start": {
-          "value": 105,
+          "value": 106,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 107,
+          "value": 108,
           "modifier": "EXACT"
         }
       },
@@ -4158,19 +4179,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Beta strand",
+      "type": "Helix",
       "location": {
         "start": {
-          "value": 111,
+          "value": 115,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 115,
+          "value": 118,
           "modifier": "EXACT"
         }
       },
@@ -4179,7 +4200,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
@@ -4200,19 +4221,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Turn",
+      "type": "Beta strand",
       "location": {
         "start": {
-          "value": 126,
+          "value": 129,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 129,
+          "value": 131,
           "modifier": "EXACT"
         }
       },
@@ -4221,7 +4242,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
@@ -4242,7 +4263,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4254,7 +4275,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 190,
+          "value": 192,
           "modifier": "EXACT"
         }
       },
@@ -4263,7 +4284,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4272,6 +4293,48 @@
       "location": {
         "start": {
           "value": 195,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 200,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 201,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 205,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 206,
           "modifier": "EXACT"
         },
         "end": {
@@ -4284,7 +4347,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4292,11 +4355,11 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 216,
+          "value": 215,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 236,
+          "value": 235,
           "modifier": "EXACT"
         }
       },
@@ -4305,19 +4368,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Beta strand",
+      "type": "Helix",
       "location": {
         "start": {
-          "value": 237,
+          "value": 239,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 241,
+          "value": 246,
           "modifier": "EXACT"
         }
       },
@@ -4326,7 +4389,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMD"
+          "id": "9EGE"
         }
       ]
     },
@@ -4334,7 +4397,7 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 242,
+          "value": 249,
           "modifier": "EXACT"
         },
         "end": {
@@ -4347,7 +4410,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4359,7 +4422,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 294,
+          "value": 293,
           "modifier": "EXACT"
         }
       },
@@ -4368,7 +4431,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4380,7 +4443,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 343,
+          "value": 345,
           "modifier": "EXACT"
         }
       },
@@ -4389,28 +4452,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
-        }
-      ]
-    },
-    {
-      "type": "Helix",
-      "location": {
-        "start": {
-          "value": 344,
-          "modifier": "EXACT"
-        },
-        "end": {
-          "value": 348,
-          "modifier": "EXACT"
-        }
-      },
-      "description": "",
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0007829",
-          "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
@@ -4418,11 +4460,11 @@
       "type": "Turn",
       "location": {
         "start": {
-          "value": 349,
+          "value": 346,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 352,
+          "value": 349,
           "modifier": "EXACT"
         }
       },
@@ -4431,7 +4473,28 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 350,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 354,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
         }
       ]
     },
@@ -4443,7 +4506,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 374,
+          "value": 375,
           "modifier": "EXACT"
         }
       },
@@ -4452,7 +4515,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4464,7 +4527,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 397,
+          "value": 398,
           "modifier": "EXACT"
         }
       },
@@ -4473,7 +4536,28 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 399,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 401,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
         }
       ]
     },
@@ -4481,11 +4565,11 @@
       "type": "Beta strand",
       "location": {
         "start": {
-          "value": 407,
+          "value": 409,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 410,
+          "value": 411,
           "modifier": "EXACT"
         }
       },
@@ -4494,7 +4578,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
@@ -4506,7 +4590,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 428,
+          "value": 427,
           "modifier": "EXACT"
         }
       },
@@ -4515,7 +4599,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4536,7 +4620,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "36CG"
         }
       ]
     },
@@ -4544,11 +4628,11 @@
       "type": "Beta strand",
       "location": {
         "start": {
-          "value": 435,
+          "value": 438,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 445,
+          "value": 441,
           "modifier": "EXACT"
         }
       },
@@ -4557,7 +4641,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4569,7 +4653,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 454,
+          "value": 455,
           "modifier": "EXACT"
         }
       },
@@ -4578,7 +4662,28 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 456,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 462,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "36CG"
         }
       ]
     },
@@ -4586,7 +4691,7 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 461,
+          "value": 463,
           "modifier": "EXACT"
         },
         "end": {
@@ -4599,7 +4704,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4620,19 +4725,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Helix",
+      "type": "Beta strand",
       "location": {
         "start": {
-          "value": 486,
+          "value": 484,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 488,
+          "value": 486,
           "modifier": "EXACT"
         }
       },
@@ -4641,7 +4746,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4653,7 +4758,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 496,
+          "value": 495,
           "modifier": "EXACT"
         }
       },
@@ -4662,7 +4767,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4683,7 +4788,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4704,7 +4809,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4725,7 +4830,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4746,7 +4851,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4758,7 +4863,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 542,
+          "value": 543,
           "modifier": "EXACT"
         }
       },
@@ -4767,7 +4872,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4793,7 +4898,7 @@
       ]
     },
     {
-      "type": "Turn",
+      "type": "Helix",
       "location": {
         "start": {
           "value": 547,
@@ -4809,7 +4914,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4842,7 +4947,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 573,
+          "value": 574,
           "modifier": "EXACT"
         }
       },
@@ -4851,7 +4956,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4872,12 +4977,12 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Turn",
+      "type": "Helix",
       "location": {
         "start": {
           "value": 585,
@@ -4893,7 +4998,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -4902,6 +5007,27 @@
       "location": {
         "start": {
           "value": 591,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 600,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 601,
           "modifier": "EXACT"
         },
         "end": {
@@ -4914,28 +5040,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
-        }
-      ]
-    },
-    {
-      "type": "Turn",
-      "location": {
-        "start": {
-          "value": 605,
-          "modifier": "EXACT"
-        },
-        "end": {
-          "value": 607,
-          "modifier": "EXACT"
-        }
-      },
-      "description": "",
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0007829",
-          "source": "PDB",
-          "id": "8PMD"
+          "id": "9EGE"
         }
       ]
     },
@@ -4943,7 +5048,7 @@
       "type": "Beta strand",
       "location": {
         "start": {
-          "value": 609,
+          "value": 607,
           "modifier": "EXACT"
         },
         "end": {
@@ -4956,19 +5061,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Helix",
+      "type": "Turn",
       "location": {
         "start": {
           "value": 617,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 620,
+          "value": 619,
           "modifier": "EXACT"
         }
       },
@@ -4977,7 +5082,28 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "36CG"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 620,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 622,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
         }
       ]
     },
@@ -4998,7 +5124,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5024,14 +5150,14 @@
       ]
     },
     {
-      "type": "Turn",
+      "type": "Helix",
       "location": {
         "start": {
-          "value": 641,
+          "value": 640,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 645,
+          "value": 643,
           "modifier": "EXACT"
         }
       },
@@ -5040,28 +5166,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
-        }
-      ]
-    },
-    {
-      "type": "Turn",
-      "location": {
-        "start": {
-          "value": 648,
-          "modifier": "EXACT"
-        },
-        "end": {
-          "value": 652,
-          "modifier": "EXACT"
-        }
-      },
-      "description": "",
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0007829",
-          "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
@@ -5069,11 +5174,11 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 653,
+          "value": 649,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 655,
+          "value": 657,
           "modifier": "EXACT"
         }
       },
@@ -5082,19 +5187,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Turn",
+      "type": "Helix",
       "location": {
         "start": {
           "value": 688,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 700,
+          "value": 702,
           "modifier": "EXACT"
         }
       },
@@ -5103,7 +5208,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
@@ -5111,28 +5216,7 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 701,
-          "modifier": "EXACT"
-        },
-        "end": {
           "value": 703,
-          "modifier": "EXACT"
-        }
-      },
-      "description": "",
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0007829",
-          "source": "PDB",
-          "id": "6LR0"
-        }
-      ]
-    },
-    {
-      "type": "Beta strand",
-      "location": {
-        "start": {
-          "value": 704,
           "modifier": "EXACT"
         },
         "end": {
@@ -5145,7 +5229,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
@@ -5157,7 +5241,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 714,
+          "value": 713,
           "modifier": "EXACT"
         }
       },
@@ -5166,7 +5250,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
@@ -5174,7 +5258,28 @@
       "type": "Helix",
       "location": {
         "start": {
+          "value": 737,
+          "modifier": "EXACT"
+        },
+        "end": {
           "value": 740,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 741,
           "modifier": "EXACT"
         },
         "end": {
@@ -5187,7 +5292,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5208,7 +5313,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5220,29 +5325,8 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 780,
-          "modifier": "EXACT"
-        }
-      },
-      "description": "",
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0007829",
-          "source": "PDB",
-          "id": "8PMJ"
-        }
-      ]
-    },
-    {
-      "type": "Helix",
-      "location": {
-        "start": {
           "value": 782,
           "modifier": "EXACT"
-        },
-        "end": {
-          "value": 784,
-          "modifier": "EXACT"
         }
       },
       "description": "",
@@ -5250,7 +5334,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PM6"
+          "id": "9EGE"
         }
       ]
     },
@@ -5258,11 +5342,11 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 793,
+          "value": 788,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 840,
+          "value": 839,
           "modifier": "EXACT"
         }
       },
@@ -5271,7 +5355,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5283,7 +5367,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 847,
+          "value": 848,
           "modifier": "EXACT"
         }
       },
@@ -5292,7 +5376,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5313,7 +5397,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5325,7 +5409,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 872,
+          "value": 859,
           "modifier": "EXACT"
         }
       },
@@ -5334,7 +5418,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5342,11 +5426,11 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 875,
+          "value": 860,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 894,
+          "value": 864,
           "modifier": "EXACT"
         }
       },
@@ -5355,7 +5439,49 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 868,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 871,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 873,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 896,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
         }
       ]
     },
@@ -5367,7 +5493,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 907,
+          "value": 906,
           "modifier": "EXACT"
         }
       },
@@ -5376,7 +5502,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5384,7 +5510,7 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 909,
+          "value": 908,
           "modifier": "EXACT"
         },
         "end": {
@@ -5397,7 +5523,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5409,7 +5535,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 953,
+          "value": 952,
           "modifier": "EXACT"
         }
       },
@@ -5418,7 +5544,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5430,7 +5556,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1009,
+          "value": 966,
           "modifier": "EXACT"
         }
       },
@@ -5439,7 +5565,49 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 968,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 1005,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 1006,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 1010,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
         }
       ]
     },
@@ -5451,7 +5619,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1027,
+          "value": 1034,
           "modifier": "EXACT"
         }
       },
@@ -5460,19 +5628,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Helix",
+      "type": "Beta strand",
       "location": {
         "start": {
-          "value": 1030,
+          "value": 1035,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1036,
+          "value": 1037,
           "modifier": "EXACT"
         }
       },
@@ -5481,7 +5649,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "8PMD"
         }
       ]
     },
@@ -5493,7 +5661,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1040,
+          "value": 1056,
           "modifier": "EXACT"
         }
       },
@@ -5502,28 +5670,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
-        }
-      ]
-    },
-    {
-      "type": "Helix",
-      "location": {
-        "start": {
-          "value": 1041,
-          "modifier": "EXACT"
-        },
-        "end": {
-          "value": 1055,
-          "modifier": "EXACT"
-        }
-      },
-      "description": "",
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0007829",
-          "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5544,7 +5691,28 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 1088,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 1090,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9N1Y"
         }
       ]
     },
@@ -5565,7 +5733,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "36CG"
         }
       ]
     },
@@ -5573,11 +5741,11 @@
       "type": "Beta strand",
       "location": {
         "start": {
-          "value": 1095,
+          "value": 1096,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1097,
+          "value": 1099,
           "modifier": "EXACT"
         }
       },
@@ -5586,7 +5754,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5619,7 +5787,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1114,
+          "value": 1111,
           "modifier": "EXACT"
         }
       },
@@ -5628,7 +5796,28 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 1115,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 1118,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
         }
       ]
     },
@@ -5636,7 +5825,7 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 1119,
+          "value": 1121,
           "modifier": "EXACT"
         },
         "end": {
@@ -5649,19 +5838,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Beta strand",
+      "type": "Turn",
       "location": {
         "start": {
           "value": 1127,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1130,
+          "value": 1129,
           "modifier": "EXACT"
         }
       },
@@ -5670,7 +5859,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "9EGE"
         }
       ]
     },
@@ -5691,7 +5880,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5717,7 +5906,7 @@
       ]
     },
     {
-      "type": "Helix",
+      "type": "Turn",
       "location": {
         "start": {
           "value": 1144,
@@ -5733,7 +5922,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5745,7 +5934,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1154,
+          "value": 1155,
           "modifier": "EXACT"
         }
       },
@@ -5754,7 +5943,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5775,7 +5964,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5796,7 +5985,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5817,7 +6006,28 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 1176,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 1178,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
         }
       ]
     },
@@ -5838,7 +6048,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "36CG"
         }
       ]
     },
@@ -5859,7 +6069,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5880,7 +6090,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5901,12 +6111,12 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Turn",
+      "type": "Helix",
       "location": {
         "start": {
           "value": 1207,
@@ -5922,7 +6132,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5930,11 +6140,11 @@
       "type": "Helix",
       "location": {
         "start": {
-          "value": 1214,
+          "value": 1210,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1216,
+          "value": 1212,
           "modifier": "EXACT"
         }
       },
@@ -5943,7 +6153,49 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "8PM6"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 1213,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 1215,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "9EGE"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 1218,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 1220,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "36CG"
         }
       ]
     },
@@ -5964,7 +6216,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -5985,7 +6237,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -6018,7 +6270,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1264,
+          "value": 1265,
           "modifier": "EXACT"
         }
       },
@@ -6027,7 +6279,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -6035,7 +6287,7 @@
       "type": "Beta strand",
       "location": {
         "start": {
-          "value": 1266,
+          "value": 1268,
           "modifier": "EXACT"
         },
         "end": {
@@ -6048,19 +6300,19 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
     {
-      "type": "Helix",
+      "type": "Turn",
       "location": {
         "start": {
-          "value": 1277,
+          "value": 1278,
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1279,
+          "value": 1283,
           "modifier": "EXACT"
         }
       },
@@ -6069,7 +6321,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -6077,32 +6329,11 @@
       "type": "Beta strand",
       "location": {
         "start": {
-          "value": 1284,
-          "modifier": "EXACT"
-        },
-        "end": {
           "value": 1290,
           "modifier": "EXACT"
-        }
-      },
-      "description": "",
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0007829",
-          "source": "PDB",
-          "id": "8PMJ"
-        }
-      ]
-    },
-    {
-      "type": "Beta strand",
-      "location": {
-        "start": {
-          "value": 1293,
-          "modifier": "EXACT"
         },
         "end": {
-          "value": 1298,
+          "value": 1293,
           "modifier": "EXACT"
         }
       },
@@ -6111,7 +6342,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -6132,7 +6363,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     },
@@ -6144,7 +6375,7 @@
           "modifier": "EXACT"
         },
         "end": {
-          "value": 1316,
+          "value": 1314,
           "modifier": "EXACT"
         }
       },
@@ -6153,7 +6384,7 @@
         {
           "evidenceCode": "ECO:0007829",
           "source": "PDB",
-          "id": "8PMJ"
+          "id": "9EGE"
         }
       ]
     }
@@ -6856,7 +7087,7 @@
         "volume": "30"
       },
       "referencePositions": [
-        "STRUCTURE BY ELECTRON MICROSCOPY (3.50 ANGSTROMS)",
+        "STRUCTURE BY ELECTRON MICROSCOPY",
         "CATALYTIC ACTIVITY",
         "FUNCTION",
         "ACTIVITY REGULATION",
@@ -6866,7 +7097,7 @@
         {
           "evidenceCode": "ECO:0007744",
           "source": "PDB",
-          "id": "6LR0"
+          "id": "36CG"
         }
       ]
     },
@@ -7586,13 +7817,13 @@
       "properties": [
         {
           "key": "NucleotideSequenceId",
-          "value": "NM_003742.2"
+          "value": "NM_003742.4"
         }
       ]
     },
     {
       "database": "PDB",
-      "id": "6LR0",
+      "id": "36CG",
       "properties": [
         {
           "key": "Method",
@@ -7735,86 +7966,6 @@
       ]
     },
     {
-      "database": "PDBsum",
-      "id": "6LR0",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7DV5",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "7E1A",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8PM6",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8PMD",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "8PMJ",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "9EGE",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
-      "database": "PDBsum",
-      "id": "9N1Y",
-      "properties": [
-        {
-          "key": "Description",
-          "value": "-"
-        }
-      ]
-    },
-    {
       "database": "AlphaFoldDB",
       "id": "O95342",
       "properties": [
@@ -7940,7 +8091,7 @@
       "properties": [
         {
           "key": "Interactions",
-          "value": "10"
+          "value": "13"
         }
       ]
     },
@@ -7971,6 +8122,16 @@
         {
           "key": "Interactions",
           "value": "5"
+        }
+      ]
+    },
+    {
+      "database": "NDEx",
+      "id": "IQUERY-CP-ABCB11",
+      "properties": [
+        {
+          "key": "Evidences",
+          "value": "8 NDEx IQuery Curated Pathways"
         }
       ]
     },
@@ -8796,6 +8957,16 @@
     },
     {
       "database": "DrugBank",
+      "id": "DB16277",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Paltusotine"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
       "id": "DB01174",
       "properties": [
         {
@@ -8896,6 +9067,16 @@
     },
     {
       "database": "DrugBank",
+      "id": "DB16852",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Remibrutinib"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
       "id": "DB00912",
       "properties": [
         {
@@ -8931,6 +9112,16 @@
         {
           "key": "GenericName",
           "value": "Rifampin"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB17709",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Rilzabrutinib"
         }
       ]
     },
@@ -8981,6 +9172,16 @@
         {
           "key": "GenericName",
           "value": "Saquinavir"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB18305",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Sebetralstat"
         }
       ]
     },
@@ -9146,6 +9347,16 @@
     },
     {
       "database": "DrugBank",
+      "id": "DB17520",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Vimseltinib"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
       "id": "DB00570",
       "properties": [
         {
@@ -9276,7 +9487,7 @@
     },
     {
       "database": "PaxDb",
-      "id": "9606-ENSP00000263817",
+      "id": "9606-ENSP00000497931",
       "properties": [
         {
           "key": "Description",
@@ -9320,7 +9531,7 @@
       "properties": [
         {
           "key": "antibodies",
-          "value": "251 antibodies from 34 providers"
+          "value": "291 antibodies from 36 providers"
         }
       ]
     },
@@ -9598,7 +9809,7 @@
     },
     {
       "database": "OMA",
-      "id": "GFGQEEQ",
+      "id": "AACAPIM",
       "properties": [
         {
           "key": "Fingerprint",
@@ -9875,20 +10086,6 @@
     },
     {
       "database": "GO",
-      "id": "GO:0046581",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "C:intercellular canaliculus"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IEA:Ensembl"
-        }
-      ]
-    },
-    {
-      "database": "GO",
       "id": "GO:0046691",
       "properties": [
         {
@@ -10007,7 +10204,7 @@
         },
         {
           "key": "GoEvidenceType",
-          "value": "IEA:UniProtKB-KW"
+          "value": "IEA:InterPro"
         }
       ]
     },
@@ -10242,20 +10439,6 @@
           "evidenceCode": "ECO:0000315",
           "source": "PubMed",
           "id": "18829893"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:1904251",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "P:regulation of bile acid metabolic process"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "ISS:UniProtKB"
         }
       ]
     },
@@ -10728,9 +10911,9 @@
       "Natural variant": 44,
       "Mutagenesis": 2,
       "Sequence conflict": 1,
-      "Helix": 53,
-      "Turn": 11,
-      "Beta strand": 34
+      "Helix": 64,
+      "Turn": 9,
+      "Beta strand": 36
     },
     "uniParcId": "UPI0000163BFA"
   }

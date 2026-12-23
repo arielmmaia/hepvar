@@ -1,11 +1,10 @@
 {
-  "gtex": null,
-  "hpa": null,
+  "gtex": 18.8998,
   "reactome": [
     "Acyl chain remodeling of DAG and TAG"
   ],
   "kegg": [
-    "Glycerolipid metabolism - Homo sapiens (human)",
-    "Metabolic pathways - Homo sapiens (human)"
+    "Glycerolipid metabolism",
+    "Metabolic pathways"
   ]
 }

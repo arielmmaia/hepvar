@@ -1,1 +1,74 @@
-{}
+{
+  "records": [
+    {
+      "accession": "VCV004631113",
+      "title": "NM_014251.3(SLC25A13):c.850C>A (p.Arg284Ser)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2025-12-02",
+      "conditions": [
+        "Inborn genetic diseases"
+      ],
+      "spdis": [
+        "NC_000007.14:96189376:G:T"
+      ]
+    },
+    {
+      "accession": "VCV004631111",
+      "title": "NM_014251.3(SLC25A13):c.851G>T (p.Arg284Leu)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2025-09-22",
+      "conditions": [
+        "Inborn genetic diseases"
+      ],
+      "spdis": [
+        "NC_000007.14:96189375:C:A"
+      ]
+    },
+    {
+      "accession": "VCV002180246",
+      "title": "NM_014251.3(SLC25A13):c.850C>T (p.Arg284Cys)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "last_evaluated": "2025-03-18",
+      "conditions": [
+        "Citrin deficiency",
+        "SLC25A13-related disorder",
+        "Inborn genetic diseases"
+      ],
+      "spdis": [
+        "NC_000007.14:96189376:G:A"
+      ]
+    },
+    {
+      "accession": "VCV000597080",
+      "title": "NM_014251.3(SLC25A13):c.851G>A (p.Arg284His)",
+      "significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2018-05-03",
+      "conditions": [],
+      "spdis": [
+        "NC_000007.14:96189375:C:T"
+      ]
+    },
+    {
+      "accession": "VCV000225472",
+      "title": "NM_014251.3(SLC25A13):c.852_855del (p.Met285fs)",
+      "significance": "Pathogenic",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "last_evaluated": "2026-04-29",
+      "conditions": [
+        "SLC25A13-related disorder",
+        "Citrullinemia",
+        "Citrullinemia, type II, adult-onset",
+        "Neonatal intrahepatic cholestasis due to citrin deficiency",
+        "Citrin deficiency",
+        "Citrullinemia type II"
+      ],
+      "spdis": [
+        "NC_000007.14:96189371:CATAC:C"
+      ]
+    }
+  ]
+}

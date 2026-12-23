@@ -1,12 +1,48 @@
 {
-  "clinical_significance": "Uncertain significance",
-  "review_status": "criteria provided, multiple submitters, no conflicts",
-  "star_rating": 2,
-  "conditions": [
-    "not specified",
-    "not provided",
-    "Hemochromatosis type 1"
-  ],
-  "last_evaluated": "2023/05/01 00:00",
-  "accession": "VCV001315973"
+  "records": [
+    {
+      "accession": "VCV001633402",
+      "title": "NM_000410.4(HFE):c.843G>A (p.Thr281=)",
+      "significance": "Likely benign",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "last_evaluated": "2025-10-01",
+      "conditions": [
+        "Hereditary hemochromatosis"
+      ],
+      "spdis": [
+        "NC_000006.12:26092910:G:A"
+      ]
+    },
+    {
+      "accession": "VCV000000009",
+      "title": "NM_000410.4(HFE):c.845G>A (p.Cys282Tyr)",
+      "significance": "Pathogenic/Pathogenic, low penetrance; risk factor",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "last_evaluated": "2026-10-12",
+      "conditions": [
+        "HFE-related disorder",
+        "Hemochromatosis type 1",
+        "Microvascular complications of diabetes, susceptibility to, 7",
+        "Variegate porphyria",
+        "TRANSFERRIN SERUM LEVEL QUANTITATIVE TRAIT LOCUS 2",
+        "Familial porphyria cutanea tarda",
+        "Alzheimer disease type 1",
+        "Peripheral neuropathy",
+        "Abnormal peripheral nervous system morphology",
+        "Pain",
+        "Abdominal pain",
+        "Altered behavior",
+        "Congenital anomaly of nervous system",
+        "Abnormality of the male genitalia",
+        "Inborn genetic diseases",
+        "Hereditary hemochromatosis",
+        "Juvenile hemochromatosis",
+        "Hereditary cancer-predisposing syndrome",
+        "Cardiomyopathy"
+      ],
+      "spdis": [
+        "NC_000006.12:26092912:G:A"
+      ]
+    }
+  ]
 }

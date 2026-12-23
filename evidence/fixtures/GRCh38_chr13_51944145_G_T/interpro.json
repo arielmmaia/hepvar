@@ -1,6 +1,6 @@
 {
-  "count": 39,
-  "next": "https://www.ebi.ac.uk/interpro/api/entry/all/protein/UniProt/P35670?cursor=source%7Cs%7Cipr059000",
+  "count": 40,
+  "next": null,
   "previous": null,
   "results": [
     {
@@ -20,7 +20,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -115,7 +114,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -150,7 +148,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -185,7 +182,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -280,7 +276,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -315,7 +310,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -355,14 +349,6 @@
         },
         "go_terms": [
           {
-            "identifier": "GO:0005215",
-            "name": "transporter activity",
-            "category": {
-              "code": "F",
-              "name": "molecular_function"
-            }
-          },
-          {
             "identifier": "GO:0005524",
             "name": "ATP binding",
             "category": {
@@ -395,7 +381,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -461,7 +446,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -569,7 +553,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -668,7 +651,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -716,7 +698,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -815,7 +796,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -854,7 +834,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -893,7 +872,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -944,7 +922,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -1011,7 +988,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -1059,7 +1035,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -1158,7 +1133,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -1197,7 +1171,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -1236,7 +1209,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -1249,6 +1221,1168 @@
               "representative": false,
               "model": null,
               "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PF00122",
+        "name": "P-type ATPase actuator domain",
+        "source_database": "pfam",
+        "type": "domain",
+        "integrated": "IPR059000",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 799,
+                  "end": 904,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00122",
+              "score": 8.1e-21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PF00403",
+        "name": "Heavy-metal-associated domain",
+        "source_database": "pfam",
+        "type": "domain",
+        "integrated": "IPR006121",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 61,
+                  "end": 112,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00403",
+              "score": 1.4e-07
+            },
+            {
+              "fragments": [
+                {
+                  "start": 147,
+                  "end": 207,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00403",
+              "score": 1e-07
+            },
+            {
+              "fragments": [
+                {
+                  "start": 261,
+                  "end": 317,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00403",
+              "score": 2.6e-10
+            },
+            {
+              "fragments": [
+                {
+                  "start": 363,
+                  "end": 423,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00403",
+              "score": 3.3e-12
+            },
+            {
+              "fragments": [
+                {
+                  "start": 492,
+                  "end": 552,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00403",
+              "score": 1.1e-08
+            },
+            {
+              "fragments": [
+                {
+                  "start": 568,
+                  "end": 628,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00403",
+              "score": 2e-10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PF00702",
+        "name": "haloacid dehalogenase-like hydrolase",
+        "source_database": "pfam",
+        "type": "domain",
+        "integrated": null,
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 1021,
+                  "end": 1279,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF00702",
+              "score": 4e-31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PF33096",
+        "name": "CopB transmembrane domain",
+        "source_database": "pfam",
+        "type": "domain",
+        "integrated": null,
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 646,
+                  "end": 788,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF33096",
+              "score": 8.1e-39
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PR00119",
+        "name": "CATATPASE",
+        "source_database": "prints",
+        "type": "family",
+        "integrated": null,
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 853,
+                  "end": 867,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00119",
+              "score": 51.64
+            },
+            {
+              "fragments": [
+                {
+                  "start": 1025,
+                  "end": 1039,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00119",
+              "score": 48.11
+            },
+            {
+              "fragments": [
+                {
+                  "start": 1190,
+                  "end": 1201,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00119",
+              "score": 26.65
+            },
+            {
+              "fragments": [
+                {
+                  "start": 1212,
+                  "end": 1222,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00119",
+              "score": 51.45
+            },
+            {
+              "fragments": [
+                {
+                  "start": 1265,
+                  "end": 1284,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00119",
+              "score": 64.98
+            },
+            {
+              "fragments": [
+                {
+                  "start": 1288,
+                  "end": 1300,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00119",
+              "score": 54.56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PR00942",
+        "name": "CUATPASEI",
+        "source_database": "prints",
+        "type": "family",
+        "integrated": null,
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 269,
+                  "end": 287,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00942",
+              "score": 64.21
+            },
+            {
+              "fragments": [
+                {
+                  "start": 287,
+                  "end": 304,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00942",
+              "score": 64.44
+            },
+            {
+              "fragments": [
+                {
+                  "start": 489,
+                  "end": 514,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00942",
+              "score": 77.69
+            },
+            {
+              "fragments": [
+                {
+                  "start": 515,
+                  "end": 538,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00942",
+              "score": 78.75
+            },
+            {
+              "fragments": [
+                {
+                  "start": 544,
+                  "end": 564,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00942",
+              "score": 60
+            },
+            {
+              "fragments": [
+                {
+                  "start": 588,
+                  "end": 609,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00942",
+              "score": 73.64
+            },
+            {
+              "fragments": [
+                {
+                  "start": 654,
+                  "end": 675,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00942",
+              "score": 74.55
+            },
+            {
+              "fragments": [
+                {
+                  "start": 692,
+                  "end": 712,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00942",
+              "score": 71.9
+            },
+            {
+              "fragments": [
+                {
+                  "start": 712,
+                  "end": 737,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PR00942",
+              "score": 87.69
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PS00154",
+        "name": "E1-E2 ATPases phosphorylation site",
+        "source_database": "prosite",
+        "type": "conserved_site",
+        "integrated": "IPR018303",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 1027,
+                  "end": 1033,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS00154",
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PS01047",
+        "name": "Heavy-metal-associated domain",
+        "source_database": "prosite",
+        "type": "conserved_site",
+        "integrated": "IPR017969",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 64,
+                  "end": 93,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS01047",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 149,
+                  "end": 178,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS01047",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 263,
+                  "end": 292,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS01047",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 365,
+                  "end": 394,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS01047",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 494,
+                  "end": 523,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS01047",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 570,
+                  "end": 599,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS01047",
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PS50846",
+        "name": "Heavy-metal-associated domain profile",
+        "source_database": "profile",
+        "type": "domain",
+        "integrated": "IPR006121",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 58,
+                  "end": 124,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50846",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 143,
+                  "end": 209,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50846",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 257,
+                  "end": 323,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50846",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 359,
+                  "end": 425,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50846",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 488,
+                  "end": 554,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50846",
+              "score": null
+            },
+            {
+              "fragments": [
+                {
+                  "start": 564,
+                  "end": 630,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PS50846",
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PTHR46594",
+        "name": "MerP/CopZ Metal Ion Transport",
+        "source_database": "panther",
+        "type": "family",
+        "integrated": null,
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 351,
+                  "end": 1422,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "PTHR46594:SF8",
+              "score": 0,
+              "subfamily": {
+                "accession": "PTHR46594:SF8",
+                "name": "P-TYPE CU(+) TRANSPORTER"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SFLDF00027",
+        "name": "p-type atpase",
+        "source_database": "sfld",
+        "type": "family",
+        "integrated": "IPR044492",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 1007,
+                  "end": 1316,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "SFLDF00027",
+              "score": 2.1e-56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SFLDG00002",
+        "name": "C1.7: P-type atpase like",
+        "source_database": "sfld",
+        "type": "family",
+        "integrated": null,
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 1007,
+                  "end": 1316,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "SFLDG00002",
+              "score": 2.1e-56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SFLDS00003",
+        "name": "Haloacid Dehalogenase",
+        "source_database": "sfld",
+        "type": "family",
+        "integrated": null,
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 1007,
+                  "end": 1316,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "SFLDS00003",
+              "score": 2.1e-56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SSF55008",
+        "name": "HMA, heavy metal-associated domain",
+        "source_database": "ssf",
+        "type": "homologous_superfamily",
+        "integrated": "IPR036163",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 55,
+                  "end": 126,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0048906",
+              "score": 5.63e-16
+            },
+            {
+              "fragments": [
+                {
+                  "start": 140,
+                  "end": 210,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0048906",
+              "score": 5.5e-19
+            },
+            {
+              "fragments": [
+                {
+                  "start": 253,
+                  "end": 318,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0048906",
+              "score": 2.75e-16
+            },
+            {
+              "fragments": [
+                {
+                  "start": 356,
+                  "end": 428,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "0048906",
+              "score": 1.44e-21
+            },
+            {
+              "fragments": [
+                {
+                  "start": 488,
+                  "end": 557,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0048906",
+              "score": 4.97e-18
+            },
+            {
+              "fragments": [
+                {
+                  "start": 566,
+                  "end": 635,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0048906",
+              "score": 8.12e-19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SSF56784",
+        "name": "HAD-like",
+        "source_database": "ssf",
+        "type": "homologous_superfamily",
+        "integrated": "IPR036412",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 1024,
+                  "end": 1043,
+                  "dc-status": "C_TERMINAL_DISC"
+                },
+                {
+                  "start": 1147,
+                  "end": 1370,
+                  "dc-status": "N_TERMINAL_DISC"
+                }
+              ],
+              "representative": false,
+              "model": "0053649",
+              "score": 1.19e-55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SSF81653",
+        "name": "Calcium ATPase, transduction domain A",
+        "source_database": "ssf",
+        "type": "homologous_superfamily",
+        "integrated": "IPR008250",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 817,
+                  "end": 903,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0049471",
+              "score": 4.58e-23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SSF81665",
+        "name": "Calcium ATPase, transmembrane domain M",
+        "source_database": "ssf",
+        "type": "homologous_superfamily",
+        "integrated": "IPR023298",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 757,
+                  "end": 801,
+                  "dc-status": "C_TERMINAL_DISC"
+                },
+                {
+                  "start": 904,
+                  "end": 1016,
+                  "dc-status": "N_TERMINAL_DISC"
+                }
+              ],
+              "representative": false,
+              "model": "0049473",
+              "score": 1.2e-09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "TIGR00003",
+        "name": "copper ion binding protein",
+        "source_database": "ncbifam",
+        "type": "family",
+        "integrated": "IPR006122",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 61,
+                  "end": 123,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "TIGR00003",
+              "score": 1.1e-06
+            },
+            {
+              "fragments": [
+                {
+                  "start": 146,
+                  "end": 208,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "TIGR00003",
+              "score": 1.8e-08
+            },
+            {
+              "fragments": [
+                {
+                  "start": 260,
+                  "end": 316,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "TIGR00003",
+              "score": 5.2e-07
+            },
+            {
+              "fragments": [
+                {
+                  "start": 363,
+                  "end": 424,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "TIGR00003",
+              "score": 1.8e-07
+            },
+            {
+              "fragments": [
+                {
+                  "start": 492,
+                  "end": 553,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "TIGR00003",
+              "score": 2.4e-06
+            },
+            {
+              "fragments": [
+                {
+                  "start": 566,
+                  "end": 628,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "TIGR00003",
+              "score": 3.1e-05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "TIGR01494",
+        "name": "HAD-IC family P-type ATPase",
+        "source_database": "ncbifam",
+        "type": "family",
+        "integrated": "IPR001757",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 771,
+                  "end": 942,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "TIGR01494",
+              "score": 1.4e-14
+            },
+            {
+              "fragments": [
+                {
+                  "start": 1163,
+                  "end": 1344,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "TIGR01494",
+              "score": 1.4e-37
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "TIGR01525",
+        "name": "heavy metal translocating P-type ATPase",
+        "source_database": "ncbifam",
+        "type": "family",
+        "integrated": "IPR027256",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "p35670",
+          "protein_length": 1465,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 729,
+                  "end": 1373,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "TIGR01525",
+              "score": 0
             }
           ]
         }

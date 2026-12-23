@@ -1,13 +1,18 @@
 from __future__ import annotations
 
-import os
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import AliasChoices, Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+def _hepvar(name: str, default):
+    """A setting read from HEPVAR_<NAME>, in the environment or in .env."""
+    return Field(default, validation_alias=AliasChoices(f"HEPVAR_{name.upper()}", name))
 
 
 class Settings(BaseSettings):
@@ -22,40 +27,21 @@ class Settings(BaseSettings):
     ncbi_email: str = "hepvar@example.com"
     alphagenome_api_key: str | None = None
 
-    @staticmethod
-    def _looks_real(value: str | None) -> bool:
-        """Reject obvious placeholders like 'sk-ant-...', '...', 'CHANGEME', empty."""
-        if not value:
-            return False
-        v = value.strip()
-        if not v or v in ("...", "CHANGEME"):
-            return False
-        if v.endswith("..."):
-            return False
-        return True
-
-    demo_mode: bool = False
-    cache_dir: str = ".cache"
-    log_level: str = "INFO"
+    demo_mode: bool = _hepvar("demo_mode", False)
+    persist_fixtures: bool = _hepvar("persist_fixtures", False)
+    cache_dir: str = _hepvar("cache_dir", str(REPO_ROOT / ".cache"))
+    log_level: str = _hepvar("log_level", "INFO")
+    opus_model: str = _hepvar("model", "claude-opus-4-7")
     allowed_origin: str = "http://localhost:3000"
-
-    opus_model: str = "claude-opus-4-7"
-    thinking_budget_tokens: int = 8000
 
     fixtures_dir: str = str(REPO_ROOT / "evidence" / "fixtures")
     gene_panel_path: str = str(REPO_ROOT / "backend" / "data" / "gene_panel.json")
 
-    def __init__(self, **values):
-        for env_alias, attr in (
-            ("HEPVAR_DEMO_MODE", "demo_mode"),
-            ("HEPVAR_CACHE_DIR", "cache_dir"),
-            ("HEPVAR_LOG_LEVEL", "log_level"),
-            ("ALLOWED_ORIGIN", "allowed_origin"),
-        ):
-            v = os.environ.get(env_alias)
-            if v is not None and attr not in values:
-                values[attr] = v
-        super().__init__(**values)
+    @staticmethod
+    def _looks_real(value: str | None) -> bool:
+        """Reject obvious placeholders like 'sk-ant-...', '...', 'CHANGEME', empty."""
+        v = (value or "").strip()
+        return bool(v) and v not in ("...", "CHANGEME") and not v.endswith("...")
 
 
 @lru_cache

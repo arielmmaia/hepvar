@@ -2,33 +2,15 @@
   {
     "colocated_variants": [
       {
+        "id": "CM930059",
+        "start": 51944145,
         "phenotype_or_disease": 1,
         "allele_string": "HGMD_MUTATION",
-        "id": "CM930059",
-        "end": 51944145,
         "strand": 1,
-        "start": 51944145,
-        "seq_region_name": "13"
+        "seq_region_name": "13",
+        "end": 51944145
       },
       {
-        "seq_region_name": "13",
-        "var_synonyms": {
-          "OMIM": [
-            606882.0006
-          ],
-          "ClinVar": [
-            "RCV002321470",
-            "RCV000078049",
-            "RCV000004052",
-            "VCV000003848",
-            "RCV003502350",
-            "VCV002746502"
-          ],
-          "UniProt": [
-            "VAR_000758"
-          ]
-        },
-        "start": 51944145,
         "pubmed": [
           25741868,
           23757202,
@@ -57,56 +39,50 @@
           30026388,
           36192438,
           39056796,
-          39498263
+          39498263,
+          40970488
         ],
+        "strand": 1,
+        "clin_sig_ref_allele": "G",
+        "seq_region_name": "13",
+        "var_synonyms": {
+          "ClinVar": [
+            "RCV000004052",
+            "VCV000003848",
+            "RCV000078049",
+            "RCV003502350",
+            "VCV002746502",
+            "RCV002321470"
+          ],
+          "OMIM": [
+            606882.0006
+          ],
+          "UniProt": [
+            "VAR_000758"
+          ]
+        },
+        "end": 51944145,
+        "id": "rs76151636",
         "clin_sig": [
           "likely_benign",
           "pathogenic"
         ],
-        "strand": 1,
-        "id": "rs76151636",
-        "clin_sig_allele": "A:likely_benign;T:pathogenic",
-        "end": 51944145,
+        "start": 51944145,
         "phenotype_or_disease": 1,
+        "clin_sig_allele": "A:likely_benign;T:pathogenic",
         "allele_string": "G/A/T"
       }
     ],
-    "input": "13 51944145 51944145 G/A 1",
+    "start": 51944145,
     "end": 51944145,
-    "id": "13_51944145_G/A",
-    "allele_string": "G/A",
-    "strand": 1,
-    "most_severe_consequence": "synonymous_variant",
     "seq_region_name": "13",
+    "input": "13 51944145 51944145 G/A 1",
+    "allele_string": "G/A",
+    "id": "13_51944145_G/A",
     "transcript_consequences": [
       {
-        "protein_end": 1069,
-        "gene_symbol": "ATP7B",
-        "cds_end": 3207,
-        "biotype": "protein_coding",
-        "cdna_end": 3320,
-        "cadd_phred": 8.019,
-        "swissprot": [
-          "P35670.247"
-        ],
-        "variant_allele": "A",
-        "protein_start": 1069,
-        "cadd_raw": 0.77085,
         "hgvsp": "ENSP00000242839.5:p.His1069=",
-        "strand": -1,
         "cds_start": 3207,
-        "uniprot_isoform": [
-          "P35670-1"
-        ],
-        "exon": "14/21",
-        "cdna_start": 3320,
-        "canonical": 1,
-        "codons": "caC/caT",
-        "hgnc_id": "HGNC:870",
-        "uniparc": [
-          "UPI00001FCE15"
-        ],
-        "transcript_id": "ENST00000242839.10",
         "domains": [
           {
             "db": "ENSP_mappings",
@@ -117,48 +93,28 @@
             "db": "ENSP_mappings"
           },
           {
-            "db": "Gene3D",
-            "name": 3
+            "db": "ENSP_mappings",
+            "name": "7xuk"
           },
           {
-            "name": 3,
-            "db": "Gene3D"
-          },
-          {
-            "name": "7xuk",
+            "name": "7xum",
             "db": "ENSP_mappings"
           },
           {
             "db": "ENSP_mappings",
-            "name": "7xum"
-          },
-          {
-            "name": "7xun",
-            "db": "ENSP_mappings"
+            "name": "7xun"
           },
           {
             "name": "7xuo",
             "db": "ENSP_mappings"
           },
           {
-            "db": "ENSP_mappings",
-            "name": "8ioy"
+            "name": "8ioy",
+            "db": "ENSP_mappings"
           },
           {
-            "db": "ENSP_mappings",
-            "name": "AF"
-          },
-          {
-            "db": "Phobius",
-            "name": "CYTOPLASMIC_DOMAIN"
-          },
-          {
-            "name": "PF00702",
-            "db": "Pfam"
-          },
-          {
-            "name": "PTHR46594",
-            "db": "PANTHER"
+            "name": "SSF56784",
+            "db": "Superfamily"
           },
           {
             "name": "SFLDF00027",
@@ -169,48 +125,235 @@
             "db": "SFLD"
           },
           {
-            "db": "Superfamily",
-            "name": "SSF56784"
+            "name": "TIGR01525",
+            "db": "NCBIFAM"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00702"
+          },
+          {
+            "db": "Gene3D",
+            "name": 3
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "db": "PANTHER",
+            "name": "PTHR46594"
+          },
+          {
+            "name": "cd02094",
+            "db": "CDD"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "name": "AF",
+            "db": "ENSP_mappings"
+          }
+        ],
+        "amino_acids": "H",
+        "hgvsc": "ENST00000242839.10:c.3207C>T",
+        "cdna_start": 3320,
+        "cdna_end": 3320,
+        "canonical": 1,
+        "exon": "14/21",
+        "mane": [
+          "MANE_Select"
+        ],
+        "protein_start": 1069,
+        "impact": "LOW",
+        "strand": -1,
+        "variant_allele": "A",
+        "cds_end": 3207,
+        "protein_id": "ENSP00000242839",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000242839.10",
+        "cadd_phred": 8.019,
+        "spliceai": {
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DP_DL": 42,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "DS_AG": 0
+        },
+        "gene_symbol": "ATP7B",
+        "protein_end": 1069,
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "uniprot_isoform": [
+          "P35670-1"
+        ],
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "hgnc_id": "HGNC:870",
+        "uniparc": [
+          "UPI00001FCE15"
+        ],
+        "codons": "caC/caT",
+        "swissprot": [
+          "P35670.249"
+        ],
+        "mane_select": "NM_000053.4",
+        "biotype": "protein_coding"
+      },
+      {
+        "hgnc_id": "HGNC:870",
+        "variant_allele": "A",
+        "cds_end": 2874,
+        "protein_id": "ENSP00000383217",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000400366.6",
+        "uniparc": [
+          "UPI0001A51B93"
+        ],
+        "codons": "caC/caT",
+        "swissprot": [
+          "P35670.249"
+        ],
+        "cadd_phred": 8.019,
+        "biotype": "protein_coding",
+        "hgvsp": "ENSP00000383217.3:p.His958=",
+        "gene_symbol": "ATP7B",
+        "protein_end": 958,
+        "spliceai": {
+          "DP_AL": 41,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_DL": 0,
+          "DS_AG": 0,
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DS_AL": 0
+        },
+        "cds_start": 2874,
+        "cadd_raw": 0.77085,
+        "gene_id": "ENSG00000123191",
+        "domains": [
+          {
+            "name": "cd02094",
+            "db": "CDD"
+          },
+          {
+            "name": "SSF56784",
+            "db": "Superfamily"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "name": "PTHR43520",
+            "db": "PANTHER"
+          },
+          {
+            "db": "SFLD",
+            "name": "SFLDF00027"
+          },
+          {
+            "name": "SFLDG00002",
+            "db": "SFLD"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": "PF00702",
+            "db": "Pfam"
           },
           {
             "db": "NCBIFAM",
             "name": "TIGR01525"
           },
           {
-            "name": "cd02094",
-            "db": "CDD"
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "db": "ENSP_mappings",
+            "name": "AF"
           }
         ],
+        "amino_acids": "H",
+        "hgvsc": "ENST00000400366.6:c.2874C>T",
+        "cdna_start": 2874,
+        "cdna_end": 2874,
+        "uniprot_isoform": [
+          "P35670-3"
+        ],
+        "exon": "15/22",
         "consequence_terms": [
           "synonymous_variant"
         ],
-        "gene_id": "ENSG00000123191",
-        "amino_acids": "H",
-        "protein_id": "ENSP00000242839",
-        "hgvsc": "ENST00000242839.10:c.3207C>T",
-        "gene_symbol_source": "HGNC",
-        "impact": "LOW"
+        "impact": "LOW",
+        "strand": -1,
+        "protein_start": 958
       },
       {
-        "consequence_terms": [
-          "synonymous_variant"
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "cds_end": 1917,
+        "protein_id": "ENSP00000383221",
+        "transcript_id": "ENST00000400370.9",
+        "gene_symbol_source": "HGNC",
+        "codons": "caC/caT",
+        "uniparc": [
+          "UPI00015DFE00"
         ],
+        "cadd_phred": 8.019,
+        "trembl": [
+          "F5H562.103"
+        ],
+        "biotype": "protein_coding",
+        "hgvsp": "ENSP00000383221.3:p.His639=",
+        "protein_end": 639,
+        "gene_symbol": "ATP7B",
+        "cds_start": 1917,
+        "spliceai": {
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_AG": 0,
+          "DS_DL": 0
+        },
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
         "domains": [
           {
-            "db": "Gene3D",
-            "name": 3
-          },
-          {
-            "db": "Gene3D",
-            "name": 3
-          },
-          {
-            "name": "AF",
-            "db": "ENSP_mappings"
+            "name": "PTHR46594",
+            "db": "PANTHER"
           },
           {
             "db": "Phobius",
             "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "name": "SSF56784",
+            "db": "Superfamily"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": "TIGR01525",
+            "db": "NCBIFAM"
           },
           {
             "name": "PF00702",
@@ -225,82 +368,127 @@
             "name": "SFLDG00002"
           },
           {
-            "db": "Superfamily",
-            "name": "SSF56784"
-          },
-          {
-            "db": "NCBIFAM",
-            "name": "TIGR01525"
-          },
-          {
-            "db": "CDD",
-            "name": "cd02094"
+            "name": "AF",
+            "db": "ENSP_mappings"
           }
         ],
-        "transcript_id": "ENST00000400366.6",
-        "uniparc": [
-          "UPI0001A51B93"
-        ],
-        "hgnc_id": "HGNC:870",
-        "codons": "caC/caT",
-        "exon": "15/22",
-        "cdna_start": 2874,
-        "impact": "LOW",
-        "gene_symbol_source": "HGNC",
-        "hgvsc": "ENST00000400366.6:c.2874C>T",
-        "protein_id": "ENSP00000383217",
-        "gene_id": "ENSG00000123191",
         "amino_acids": "H",
-        "variant_allele": "A",
-        "cdna_end": 2874,
-        "cadd_phred": 8.019,
-        "swissprot": [
-          "P35670.247"
-        ],
-        "biotype": "protein_coding",
-        "gene_symbol": "ATP7B",
-        "cds_end": 2874,
-        "protein_end": 958,
-        "uniprot_isoform": [
-          "P35670-3"
-        ],
-        "cds_start": 2874,
-        "strand": -1,
-        "hgvsp": "ENSP00000383217.3:p.His958=",
-        "protein_start": 958,
-        "cadd_raw": 0.77085
-      },
-      {
-        "gene_symbol_source": "HGNC",
-        "impact": "LOW",
-        "protein_id": "ENSP00000383221",
-        "hgvsc": "ENST00000400370.8:c.1917C>T",
-        "amino_acids": "H",
-        "gene_id": "ENSG00000123191",
-        "transcript_id": "ENST00000400370.8",
+        "cdna_start": 2778,
+        "hgvsc": "ENST00000400370.9:c.1917C>T",
+        "cdna_end": 2778,
+        "exon": "6/13",
         "consequence_terms": [
           "synonymous_variant"
         ],
+        "strand": -1,
+        "protein_start": 639,
+        "impact": "LOW"
+      },
+      {
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "cds_end": 3012,
+        "protein_id": "ENSP00000393343",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000418097.8",
+        "codons": "caC/caT",
+        "uniparc": [
+          "UPI00020658C6"
+        ],
+        "cadd_phred": 8.019,
+        "trembl": [
+          "F5H748.99"
+        ],
+        "biotype": "protein_coding",
+        "hgvsp": "ENSP00000393343.2:p.His1004=",
+        "gene_symbol": "ATP7B",
+        "cds_start": 3012,
+        "spliceai": {
+          "DP_AL": 41,
+          "DP_DL": 42,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "DS_AG": 0,
+          "DP_DG": -36,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DS_AL": 0
+        },
+        "protein_end": 1004,
+        "cadd_raw": 0.77085,
+        "gene_id": "ENSG00000123191",
         "domains": [
           {
-            "name": "PF00702",
-            "db": "Pfam"
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
           },
           {
-            "name": 3,
-            "db": "Gene3D"
-          },
-          {
-            "db": "NCBIFAM",
-            "name": "TIGR01525"
+            "db": "SFLD",
+            "name": "SFLDG00002"
           },
           {
             "name": "SFLDF00027",
             "db": "SFLD"
           },
           {
-            "name": "SFLDG00002",
-            "db": "SFLD"
+            "name": "cd02094",
+            "db": "CDD"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF56784"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00702"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          }
+        ],
+        "hgvsc": "ENST00000418097.8:c.3012C>T",
+        "amino_acids": "H",
+        "cdna_start": 3873,
+        "cdna_end": 3873,
+        "exon": "13/20",
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "protein_start": 1004,
+        "impact": "LOW",
+        "strand": -1
+      },
+      {
+        "hgvsp": "ENSP00000416738.3:p.His985=",
+        "gene_symbol": "ATP7B",
+        "cds_start": 2955,
+        "protein_end": 985,
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DP_AL": 41
+        },
+        "cdna_start": 3816,
+        "hgvsc": "ENST00000448424.8:c.2955C>T",
+        "amino_acids": "H",
+        "cdna_end": 3816,
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "domains": [
+          {
+            "db": "Superfamily",
+            "name": "SSF56784"
           },
           {
             "name": "PTHR46594",
@@ -311,345 +499,257 @@
             "db": "Phobius"
           },
           {
-            "name": "SSF56784",
-            "db": "Superfamily"
-          },
-          {
-            "name": "AF",
-            "db": "ENSP_mappings"
-          }
-        ],
-        "hgnc_id": "HGNC:870",
-        "uniparc": [
-          "UPI00015DFE00"
-        ],
-        "cdna_start": 1991,
-        "exon": "6/13",
-        "codons": "caC/caT",
-        "strand": -1,
-        "cds_start": 1917,
-        "hgvsp": "ENSP00000383221.3:p.His639=",
-        "cadd_raw": 0.77085,
-        "protein_start": 639,
-        "trembl": [
-          "F5H562.101"
-        ],
-        "variant_allele": "A",
-        "cadd_phred": 8.019,
-        "cdna_end": 1991,
-        "protein_end": 639,
-        "gene_symbol": "ATP7B",
-        "cds_end": 1917,
-        "biotype": "protein_coding"
-      },
-      {
-        "cadd_raw": 0.77085,
-        "protein_start": 1004,
-        "trembl": [
-          "F5H748.97"
-        ],
-        "hgvsp": "ENSP00000393343.2:p.His1004=",
-        "cds_start": 3012,
-        "strand": -1,
-        "protein_end": 1004,
-        "biotype": "protein_coding",
-        "gene_symbol": "ATP7B",
-        "cds_end": 3012,
-        "cadd_phred": 8.019,
-        "cdna_end": 3086,
-        "variant_allele": "A",
-        "gene_id": "ENSG00000123191",
-        "amino_acids": "H",
-        "hgvsc": "ENST00000418097.7:c.3012C>T",
-        "protein_id": "ENSP00000393343",
-        "gene_symbol_source": "HGNC",
-        "impact": "LOW",
-        "cdna_start": 3086,
-        "exon": "13/20",
-        "codons": "caC/caT",
-        "hgnc_id": "HGNC:870",
-        "uniparc": [
-          "UPI00020658C6"
-        ],
-        "transcript_id": "ENST00000418097.7",
-        "consequence_terms": [
-          "synonymous_variant"
-        ],
-        "domains": [
-          {
-            "name": 3,
-            "db": "Gene3D"
-          },
-          {
-            "name": 3,
-            "db": "Gene3D"
-          },
-          {
-            "db": "Phobius",
-            "name": "CYTOPLASMIC_DOMAIN"
-          },
-          {
-            "name": "PF00702",
-            "db": "Pfam"
-          },
-          {
-            "name": "SFLDF00027",
-            "db": "SFLD"
-          },
-          {
-            "db": "SFLD",
-            "name": "SFLDG00002"
-          },
-          {
-            "db": "Superfamily",
-            "name": "SSF56784"
-          },
-          {
             "name": "cd02094",
             "db": "CDD"
-          }
-        ]
-      },
-      {
-        "protein_end": 985,
-        "gene_symbol": "ATP7B",
-        "cds_end": 2955,
-        "biotype": "protein_coding",
-        "variant_allele": "A",
-        "cdna_end": 3208,
-        "cadd_phred": 8.019,
-        "trembl": [
-          "E7ET55.106"
-        ],
-        "cadd_raw": 0.77085,
-        "protein_start": 985,
-        "strand": -1,
-        "cds_start": 2955,
-        "hgvsp": "ENSP00000416738.3:p.His985=",
-        "exon": "12/19",
-        "cdna_start": 3208,
-        "codons": "caC/caT",
-        "transcript_id": "ENST00000448424.7",
-        "consequence_terms": [
-          "synonymous_variant"
-        ],
-        "domains": [
-          {
-            "name": 3,
-            "db": "Gene3D"
           },
           {
-            "name": 3,
-            "db": "Gene3D"
-          },
-          {
-            "db": "Phobius",
-            "name": "CYTOPLASMIC_DOMAIN"
-          },
-          {
-            "name": "PF00702",
-            "db": "Pfam"
+            "name": "SFLDG00002",
+            "db": "SFLD"
           },
           {
             "db": "SFLD",
             "name": "SFLDF00027"
           },
           {
-            "db": "SFLD",
-            "name": "SFLDG00002"
+            "name": 3,
+            "db": "Gene3D"
           },
           {
-            "db": "Superfamily",
-            "name": "SSF56784"
+            "db": "Gene3D",
+            "name": 3
           },
           {
-            "db": "NCBIFAM",
-            "name": "TIGR01525"
+            "db": "Pfam",
+            "name": "PF00702"
           },
           {
-            "name": "cd02094",
-            "db": "CDD"
+            "name": "TIGR01525",
+            "db": "NCBIFAM"
           }
         ],
+        "exon": "12/19",
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "strand": -1,
+        "impact": "LOW",
+        "protein_start": 985,
+        "cds_end": 2955,
+        "variant_allele": "A",
         "hgnc_id": "HGNC:870",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000448424.8",
+        "protein_id": "ENSP00000416738",
+        "codons": "caC/caT",
         "uniparc": [
           "UPI000387C1B7"
         ],
-        "amino_acids": "H",
-        "gene_id": "ENSG00000123191",
-        "gene_symbol_source": "HGNC",
-        "impact": "LOW",
-        "hgvsc": "ENST00000448424.7:c.2955C>T",
-        "protein_id": "ENSP00000416738"
+        "biotype": "protein_coding",
+        "cadd_phred": 8.019,
+        "trembl": [
+          "E7ET55.108"
+        ]
       },
       {
-        "strand": -1,
-        "cadd_raw": 0.77085,
-        "variant_allele": "A",
-        "cdna_end": 427,
-        "cadd_phred": 8.019,
+        "spliceai": {
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DP_DG": -36,
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DS_DL": 0,
+          "DS_AG": 0,
+          "DS_DG": 0,
+          "DP_DL": 42
+        },
         "gene_symbol": "ATP7B",
-        "biotype": "retained_intron",
-        "impact": "MODIFIER",
-        "gene_symbol_source": "HGNC",
-        "hgvsc": "ENST00000466629.1:n.427C>T",
         "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "cdna_start": 427,
+        "hgvsc": "ENST00000466629.1:n.427C>T",
+        "cdna_end": 427,
+        "exon": "2/2",
         "consequence_terms": [
           "non_coding_transcript_exon_variant"
         ],
-        "transcript_id": "ENST00000466629.1",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "variant_allele": "A",
         "hgnc_id": "HGNC:870",
-        "exon": "2/2",
-        "cdna_start": 427
+        "transcript_id": "ENST00000466629.1",
+        "gene_symbol_source": "HGNC",
+        "cadd_phred": 8.019,
+        "biotype": "retained_intron"
       },
       {
-        "intron": "12/18",
-        "strand": -1,
-        "trembl": [
-          "A0A0U1RRG1.30"
-        ],
-        "cadd_raw": 0.77085,
         "cadd_phred": 8.019,
-        "variant_allele": "A",
-        "gene_symbol": "ATP7B",
+        "trembl": [
+          "A0A0U1RRG1.32"
+        ],
         "biotype": "nonsense_mediated_decay",
-        "protein_id": "ENSP00000489512",
-        "hgvsc": "ENST00000634296.2:c.*894-1591C>T",
-        "impact": "MODIFIER",
-        "gene_symbol_source": "HGNC",
-        "gene_id": "ENSG00000123191",
         "uniparc": [
           "UPI002644FE11"
         ],
+        "protein_id": "ENSP00000489512",
+        "transcript_id": "ENST00000634296.2",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
         "hgnc_id": "HGNC:870",
         "consequence_terms": [
           "intron_variant",
           "NMD_transcript_variant"
         ],
-        "transcript_id": "ENST00000634296.2"
+        "impact": "MODIFIER",
+        "strand": -1,
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "intron": "12/18",
+        "hgvsc": "ENST00000634296.2:c.*894-1591C>T",
+        "spliceai": {
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DP_DG": -36,
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DP_DL": 42,
+          "DS_DG": 0
+        },
+        "gene_symbol": "ATP7B"
       },
       {
-        "cdna_start": 3065,
-        "exon": "14/21",
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000634308.1",
+        "protein_id": "ENSP00000489234",
         "uniparc": [
           "UPI000719A0CF"
         ],
-        "hgnc_id": "HGNC:870",
+        "biotype": "nonsense_mediated_decay",
+        "trembl": [
+          "A0A0U1RQY8.52"
+        ],
+        "cadd_phred": 8.019,
+        "gene_symbol": "ATP7B",
+        "spliceai": {
+          "DS_AL": 0,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DP_DG": -36,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DP_AL": 41
+        },
+        "cdna_end": 3065,
+        "hgvsc": "ENST00000634308.1:c.*308C>T",
+        "cdna_start": 3065,
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "exon": "14/21",
+        "impact": "MODIFIER",
+        "strand": -1,
         "consequence_terms": [
           "3_prime_UTR_variant",
           "NMD_transcript_variant"
-        ],
-        "transcript_id": "ENST00000634308.1",
-        "gene_id": "ENSG00000123191",
-        "protein_id": "ENSP00000489234",
-        "hgvsc": "ENST00000634308.1:c.*308C>T",
-        "impact": "MODIFIER",
-        "gene_symbol_source": "HGNC",
-        "gene_symbol": "ATP7B",
-        "biotype": "nonsense_mediated_decay",
-        "cadd_phred": 8.019,
-        "cdna_end": 3065,
-        "variant_allele": "A",
-        "trembl": [
-          "A0A0U1RQY8.50"
-        ],
-        "cadd_raw": 0.77085,
-        "strand": -1
+        ]
       },
       {
-        "strand": -1,
+        "gene_id": "ENSG00000123191",
         "cadd_raw": 0.77085,
-        "cadd_phred": 8.019,
         "cdna_end": 3951,
-        "variant_allele": "A",
-        "gene_symbol": "ATP7B",
-        "biotype": "retained_intron",
         "hgvsc": "ENST00000634620.1:n.3951C>T",
-        "impact": "MODIFIER",
-        "gene_symbol_source": "HGNC",
-        "gene_id": "ENSG00000123191",
-        "hgnc_id": "HGNC:870",
-        "consequence_terms": [
-          "non_coding_transcript_exon_variant"
-        ],
-        "transcript_id": "ENST00000634620.1",
-        "exon": "10/17",
-        "cdna_start": 3951
-      },
-      {
-        "cdna_start": 2552,
-        "exon": "7/14",
-        "consequence_terms": [
-          "non_coding_transcript_exon_variant"
-        ],
-        "transcript_id": "ENST00000634810.1",
-        "hgnc_id": "HGNC:870",
-        "gene_id": "ENSG00000123191",
-        "impact": "MODIFIER",
-        "gene_symbol_source": "HGNC",
-        "hgvsc": "ENST00000634810.1:n.2552C>T",
-        "biotype": "retained_intron",
+        "cdna_start": 3951,
+        "spliceai": {
+          "DP_AL": 41,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DS_AL": 0
+        },
         "gene_symbol": "ATP7B",
-        "variant_allele": "A",
-        "cadd_phred": 8.019,
-        "cdna_end": 2552,
-        "cadd_raw": 0.77085,
-        "strand": -1
-      },
-      {
         "strand": -1,
-        "cds_start": 3063,
-        "hgvsp": "ENSP00000489398.1:p.His1021=",
-        "protein_start": 1021,
-        "trembl": [
-          "B7ZLR4.113"
-        ],
-        "cadd_raw": 0.77085,
-        "variant_allele": "A",
-        "cdna_end": 3137,
-        "cadd_phred": 8.019,
-        "protein_end": 1021,
-        "gene_symbol": "ATP7B",
-        "cds_end": 3063,
-        "biotype": "protein_coding",
-        "gene_symbol_source": "HGNC",
-        "impact": "LOW",
-        "protein_id": "ENSP00000489398",
-        "hgvsc": "ENST00000634844.1:c.3063C>T",
-        "gene_id": "ENSG00000123191",
-        "amino_acids": "H",
-        "transcript_id": "ENST00000634844.1",
+        "impact": "MODIFIER",
         "consequence_terms": [
-          "synonymous_variant"
+          "non_coding_transcript_exon_variant"
         ],
+        "exon": "10/17",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000634620.1",
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "cadd_phred": 8.019,
+        "biotype": "retained_intron"
+      },
+      {
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000634810.1",
+        "cadd_phred": 8.019,
+        "biotype": "retained_intron",
+        "spliceai": {
+          "DP_DG": -36,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DP_DL": 42,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "DS_AG": 0
+        },
+        "gene_symbol": "ATP7B",
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "cdna_end": 2552,
+        "cdna_start": 2552,
+        "hgvsc": "ENST00000634810.1:n.2552C>T",
+        "exon": "7/14",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "consequence_terms": [
+          "non_coding_transcript_exon_variant"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
         "domains": [
           {
             "db": "Superfamily",
             "name": "SSF56784"
           },
           {
-            "db": "SFLD",
-            "name": "SFLDG00002"
+            "name": "SFLDG00002",
+            "db": "SFLD"
           },
           {
             "name": "SFLDF00027",
             "db": "SFLD"
           },
           {
-            "name": "cd02094",
-            "db": "CDD"
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
           },
           {
             "name": 3,
             "db": "Gene3D"
           },
           {
-            "name": 3,
-            "db": "Gene3D"
+            "db": "Pfam",
+            "name": "PF00702"
           },
           {
-            "name": "PF00702",
-            "db": "Pfam"
+            "db": "Gene3D",
+            "name": 3
           },
           {
             "db": "NCBIFAM",
@@ -660,96 +760,117 @@
             "name": "PTHR46594"
           },
           {
-            "db": "Phobius",
-            "name": "CYTOPLASMIC_DOMAIN"
+            "db": "CDD",
+            "name": "cd02094"
           }
         ],
+        "hgvsc": "ENST00000634844.2:c.3063C>T",
+        "cdna_start": 3924,
+        "amino_acids": "H",
+        "cdna_end": 3924,
+        "hgvsp": "ENSP00000489398.1:p.His1021=",
+        "spliceai": {
+          "DP_AL": 41,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DP_DG": -36,
+          "DS_AL": 0
+        },
+        "gene_symbol": "ATP7B",
+        "cds_start": 3063,
+        "protein_end": 1021,
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "strand": -1,
+        "impact": "LOW",
+        "protein_start": 1021,
+        "exon": "14/21",
+        "protein_id": "ENSP00000489398",
+        "transcript_id": "ENST00000634844.2",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
         "hgnc_id": "HGNC:870",
+        "cds_end": 3063,
+        "cadd_phred": 8.019,
+        "trembl": [
+          "B7ZLR4.115"
+        ],
+        "biotype": "protein_coding",
         "uniparc": [
           "UPI000189A747"
         ],
-        "cdna_start": 3137,
-        "exon": "14/21",
         "codons": "caC/caT"
+      },
+      {
+        "cadd_phred": 8.019,
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "strand": -1,
+        "impact": "MODIFIER",
+        "biotype": "protein_coding_CDS_not_defined",
+        "distance": 47,
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000635406.1",
+        "variant_allele": "A",
+        "gene_symbol": "ATP7B",
+        "spliceai": {
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DP_DG": -36,
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": 42
+        },
+        "hgnc_id": "HGNC:870"
       },
       {
         "gene_id": "ENSG00000123191",
         "cadd_raw": 0.77085,
         "gene_symbol_source": "HGNC",
-        "strand": -1,
-        "impact": "MODIFIER",
-        "distance": 47,
-        "biotype": "protein_coding_CDS_not_defined",
-        "gene_symbol": "ATP7B",
-        "variant_allele": "A",
-        "transcript_id": "ENST00000635406.1",
-        "consequence_terms": [
-          "downstream_gene_variant"
-        ],
-        "hgnc_id": "HGNC:870",
-        "cadd_phred": 8.019
-      },
-      {
-        "hgnc_id": "HGNC:870",
-        "cadd_phred": 8.019,
         "transcript_id": "ENST00000673696.1",
         "variant_allele": "A",
+        "spliceai": {
+          "DP_DG": -36,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_AG": 0,
+          "DS_DL": 0
+        },
+        "gene_symbol": "ATP7B",
+        "hgnc_id": "HGNC:870",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "cadd_phred": 8.019,
         "consequence_terms": [
           "upstream_gene_variant"
         ],
-        "distance": 4155,
         "biotype": "retained_intron",
-        "gene_symbol": "ATP7B",
-        "gene_symbol_source": "HGNC",
-        "strand": -1,
-        "impact": "MODIFIER",
-        "gene_id": "ENSG00000123191",
-        "cadd_raw": 0.77085
+        "distance": 4155
       },
       {
-        "gene_id": "ENSG00000123191",
-        "amino_acids": "H",
-        "gene_symbol_source": "HGNC",
+        "strand": -1,
         "impact": "LOW",
-        "hgvsc": "ENST00000673772.1:c.2973C>T",
-        "protein_id": "ENSP00000501168",
+        "protein_start": 991,
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
         "exon": "13/20",
-        "cdna_start": 3047,
-        "codons": "caC/caT",
-        "transcript_id": "ENST00000673772.1",
         "domains": [
-          {
-            "name": "CYTOPLASMIC_DOMAIN",
-            "db": "Phobius"
-          },
-          {
-            "db": "Gene3D",
-            "name": 3
-          },
-          {
-            "name": 3,
-            "db": "Gene3D"
-          },
-          {
-            "name": "PF00702",
-            "db": "Pfam"
-          },
-          {
-            "db": "NCBIFAM",
-            "name": "TIGR01525"
-          },
-          {
-            "name": "SFLDF00027",
-            "db": "SFLD"
-          },
-          {
-            "name": "SFLDG00002",
-            "db": "SFLD"
-          },
-          {
-            "name": "cd02094",
-            "db": "CDD"
-          },
           {
             "db": "Superfamily",
             "name": "SSF56784"
@@ -757,124 +878,238 @@
           {
             "name": "PTHR46594",
             "db": "PANTHER"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "name": "SFLDF00027",
+            "db": "SFLD"
+          },
+          {
+            "db": "SFLD",
+            "name": "SFLDG00002"
+          },
+          {
+            "db": "CDD",
+            "name": "cd02094"
+          },
+          {
+            "name": "PF00702",
+            "db": "Pfam"
+          },
+          {
+            "db": "Gene3D",
+            "name": 3
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": "TIGR01525",
+            "db": "NCBIFAM"
           }
         ],
-        "consequence_terms": [
-          "synonymous_variant"
+        "cadd_raw": 0.77085,
+        "gene_id": "ENSG00000123191",
+        "cdna_end": 3834,
+        "amino_acids": "H",
+        "hgvsc": "ENST00000673772.2:c.2973C>T",
+        "cdna_start": 3834,
+        "gene_symbol": "ATP7B",
+        "cds_start": 2973,
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DP_AL": 41
+        },
+        "protein_end": 991,
+        "hgvsp": "ENSP00000501168.1:p.His991=",
+        "trembl": [
+          "A0A669KB88.26"
         ],
-        "hgnc_id": "HGNC:870",
+        "cadd_phred": 8.019,
+        "biotype": "protein_coding",
+        "codons": "caC/caT",
         "uniparc": [
           "UPI00020658C2"
         ],
-        "cadd_raw": 0.77085,
-        "protein_start": 991,
-        "trembl": [
-          "A0A669KB88.24"
-        ],
-        "strand": -1,
-        "cds_start": 2973,
-        "hgvsp": "ENSP00000501168.1:p.His991=",
-        "protein_end": 991,
-        "gene_symbol": "ATP7B",
-        "cds_end": 2973,
-        "biotype": "protein_coding",
+        "protein_id": "ENSP00000501168",
+        "transcript_id": "ENST00000673772.2",
+        "gene_symbol_source": "HGNC",
         "variant_allele": "A",
-        "cadd_phred": 8.019,
-        "cdna_end": 3047
+        "hgnc_id": "HGNC:870",
+        "cds_end": 2973
       },
       {
-        "impact": "MODIFIER",
-        "gene_symbol_source": "HGNC",
-        "hgvsc": "ENST00000673864.2:c.*1951C>T",
-        "protein_id": "ENSP00000501045",
-        "gene_id": "ENSG00000123191",
+        "exon": "15/22",
         "consequence_terms": [
           "3_prime_UTR_variant",
           "NMD_transcript_variant"
         ],
-        "transcript_id": "ENST00000673864.2",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "spliceai": {
+          "DP_DL": 42,
+          "DS_DG": 0,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DP_AL": 41,
+          "DS_AL": 0,
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B"
+        },
+        "gene_symbol": "ATP7B",
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "cdna_start": 3744,
+        "hgvsc": "ENST00000673864.2:c.*1951C>T",
+        "cdna_end": 3744,
         "uniparc": [
           "UPI002645C554"
         ],
-        "hgnc_id": "HGNC:870",
-        "cdna_start": 3744,
-        "exon": "15/22",
-        "strand": -1,
-        "cadd_raw": 0.77085,
-        "trembl": [
-          "A0A669KB21.19"
-        ],
-        "variant_allele": "A",
         "cadd_phred": 8.019,
-        "cdna_end": 3744,
-        "gene_symbol": "ATP7B",
-        "biotype": "nonsense_mediated_decay"
+        "trembl": [
+          "A0A669KB21.21"
+        ],
+        "biotype": "nonsense_mediated_decay",
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "protein_id": "ENSP00000501045",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000673864.2"
       },
       {
-        "cadd_raw": 0.77085,
-        "strand": -1,
         "biotype": "retained_intron",
-        "gene_symbol": "ATP7B",
-        "cdna_end": 3346,
         "cadd_phred": 8.019,
-        "variant_allele": "A",
-        "gene_id": "ENSG00000123191",
-        "hgvsc": "ENST00000673867.1:n.3346C>T",
         "gene_symbol_source": "HGNC",
-        "impact": "MODIFIER",
-        "exon": "1/8",
-        "cdna_start": 3346,
-        "hgnc_id": "HGNC:870",
         "transcript_id": "ENST00000673867.1",
+        "hgnc_id": "HGNC:870",
+        "variant_allele": "A",
+        "impact": "MODIFIER",
+        "strand": -1,
         "consequence_terms": [
           "non_coding_transcript_exon_variant"
-        ]
-      },
-      {
-        "gene_symbol_source": "HGNC",
-        "strand": -1,
-        "impact": "MODIFIER",
-        "gene_id": "ENSG00000123191",
-        "cadd_raw": 0.77085,
-        "hgnc_id": "HGNC:870",
-        "cadd_phred": 8.019,
-        "variant_allele": "A",
-        "transcript_id": "ENST00000673923.1",
-        "consequence_terms": [
-          "upstream_gene_variant"
         ],
-        "distance": 4530,
-        "biotype": "retained_intron",
+        "exon": "1/8",
+        "cdna_end": 3346,
+        "hgvsc": "ENST00000673867.1:n.3346C>T",
+        "cdna_start": 3346,
+        "cadd_raw": 0.77085,
+        "gene_id": "ENSG00000123191",
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DP_DG": -36,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DP_AL": 41
+        },
         "gene_symbol": "ATP7B"
       },
       {
-        "gene_symbol": "ATP7B",
-        "biotype": "retained_intron",
-        "variant_allele": "A",
-        "cadd_phred": 8.019,
-        "cdna_end": 3570,
+        "gene_id": "ENSG00000123191",
         "cadd_raw": 0.77085,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000673923.1",
+        "gene_symbol": "ATP7B",
+        "variant_allele": "A",
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DP_AL": 41
+        },
+        "hgnc_id": "HGNC:870",
+        "cadd_phred": 8.019,
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "impact": "MODIFIER",
         "strand": -1,
-        "exon": "2/4",
+        "biotype": "retained_intron",
+        "distance": 4530
+      },
+      {
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_DG": -36,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DP_AL": 41
+        },
+        "gene_symbol": "ATP7B",
+        "hgvsc": "ENST00000674126.1:n.3570C>T",
         "cdna_start": 3570,
-        "transcript_id": "ENST00000674126.1",
+        "cdna_end": 3570,
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "exon": "2/4",
         "consequence_terms": [
           "non_coding_transcript_exon_variant"
         ],
-        "hgnc_id": "HGNC:870",
-        "gene_id": "ENSG00000123191",
-        "gene_symbol_source": "HGNC",
         "impact": "MODIFIER",
-        "hgvsc": "ENST00000674126.1:n.3570C>T"
+        "strand": -1,
+        "hgnc_id": "HGNC:870",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000674126.1",
+        "biotype": "retained_intron",
+        "cadd_phred": 8.019
       },
       {
-        "gene_symbol_source": "HGNC",
+        "exon": "10/17",
+        "uniprot_isoform": [
+          "P35670-2"
+        ],
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
         "impact": "LOW",
-        "hgvsc": "ENST00000674147.2:c.2586C>T",
-        "protein_id": "ENSP00000500964",
+        "protein_start": 862,
+        "strand": -1,
+        "hgvsp": "ENSP00000500964.2:p.His862=",
+        "gene_symbol": "ATP7B",
+        "cds_start": 2586,
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DP_DG": -36,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DP_AL": 41
+        },
+        "protein_end": 862,
         "amino_acids": "H",
+        "cdna_start": 3447,
+        "hgvsc": "ENST00000674147.3:c.2586C>T",
+        "cdna_end": 3447,
         "gene_id": "ENSG00000123191",
-        "transcript_id": "ENST00000674147.2",
+        "cadd_raw": 0.77085,
         "domains": [
           {
             "db": "Gene3D",
@@ -885,324 +1120,171 @@
             "db": "Gene3D"
           },
           {
-            "name": "AF",
-            "db": "ENSP_mappings"
+            "db": "Pfam",
+            "name": "PF00702"
           },
           {
-            "db": "ENSP_mappings",
-            "name": "AF"
+            "db": "NCBIFAM",
+            "name": "TIGR01525"
+          },
+          {
+            "db": "CDD",
+            "name": "cd02094"
           },
           {
             "db": "Phobius",
             "name": "NON_CYTOPLASMIC_DOMAIN"
           },
           {
-            "db": "Pfam",
-            "name": "PF00702"
-          },
-          {
-            "name": "PTHR46594",
-            "db": "PANTHER"
-          },
-          {
             "name": "SFLDF00027",
             "db": "SFLD"
           },
           {
             "db": "SFLD",
             "name": "SFLDS00003"
-          },
-          {
-            "name": "SSF56784",
-            "db": "Superfamily"
-          },
-          {
-            "name": "TIGR01525",
-            "db": "NCBIFAM"
-          },
-          {
-            "db": "CDD",
-            "name": "cd02094"
-          }
-        ],
-        "consequence_terms": [
-          "synonymous_variant"
-        ],
-        "hgnc_id": "HGNC:870",
-        "uniparc": [
-          "UPI00001FCE1A"
-        ],
-        "exon": "10/17",
-        "cdna_start": 2699,
-        "codons": "caC/caT",
-        "cds_start": 2586,
-        "uniprot_isoform": [
-          "P35670-2"
-        ],
-        "strand": -1,
-        "hgvsp": "ENSP00000500964.2:p.His862=",
-        "trembl": [
-          "A0A669KA36.23"
-        ],
-        "cadd_raw": 0.77085,
-        "protein_start": 862,
-        "variant_allele": "A",
-        "cdna_end": 2699,
-        "cadd_phred": 8.019,
-        "swissprot": [
-          "P35670.247"
-        ],
-        "protein_end": 862,
-        "gene_symbol": "ATP7B",
-        "biotype": "protein_coding",
-        "cds_end": 2586
-      },
-      {
-        "gene_id": "ENSG00000123191",
-        "amino_acids": "H",
-        "gene_symbol_source": "HGNC",
-        "impact": "LOW",
-        "hgvsc": "ENST00000713659.1:c.2559C>T",
-        "protein_id": "ENSP00000518961",
-        "cdna_start": 3337,
-        "exon": "10/17",
-        "codons": "caC/caT",
-        "transcript_id": "ENST00000713659.1",
-        "domains": [
-          {
-            "db": "Gene3D",
-            "name": 3
-          },
-          {
-            "db": "Gene3D",
-            "name": 3
-          },
-          {
-            "db": "Phobius",
-            "name": "CYTOPLASMIC_DOMAIN"
-          },
-          {
-            "db": "Pfam",
-            "name": "PF00702"
-          },
-          {
-            "name": "PTHR46594",
-            "db": "PANTHER"
-          },
-          {
-            "db": "SFLD",
-            "name": "SFLDF00027"
-          },
-          {
-            "name": "SFLDG00002",
-            "db": "SFLD"
-          },
-          {
-            "name": "SSF56784",
-            "db": "Superfamily"
-          },
-          {
-            "db": "NCBIFAM",
-            "name": "TIGR01525"
-          },
-          {
-            "db": "CDD",
-            "name": "cd02094"
-          }
-        ],
-        "consequence_terms": [
-          "synonymous_variant"
-        ],
-        "hgnc_id": "HGNC:870",
-        "uniparc": [
-          "UPI0020179C02"
-        ],
-        "protein_start": 853,
-        "cadd_raw": 0.77085,
-        "trembl": [
-          "A0AAQ5BGP2.3"
-        ],
-        "cds_start": 2559,
-        "strand": -1,
-        "hgvsp": "ENSP00000518961.1:p.His853=",
-        "protein_end": 853,
-        "gene_symbol": "ATP7B",
-        "biotype": "protein_coding",
-        "cds_end": 2559,
-        "variant_allele": "A",
-        "cadd_phred": 8.019,
-        "cdna_end": 3337
-      },
-      {
-        "protein_id": "ENSP00000518962",
-        "hgvsc": "ENST00000713660.1:c.2721C>T",
-        "impact": "LOW",
-        "gene_symbol_source": "HGNC",
-        "gene_id": "ENSG00000123191",
-        "amino_acids": "H",
-        "uniparc": [
-          "UPI0000229610"
-        ],
-        "hgnc_id": "HGNC:870",
-        "consequence_terms": [
-          "synonymous_variant"
-        ],
-        "domains": [
-          {
-            "db": "Gene3D",
-            "name": 3
-          },
-          {
-            "db": "Gene3D",
-            "name": 3
-          },
-          {
-            "db": "Phobius",
-            "name": "CYTOPLASMIC_DOMAIN"
-          },
-          {
-            "name": "PF00702",
-            "db": "Pfam"
-          },
-          {
-            "name": "PTHR46594",
-            "db": "PANTHER"
-          },
-          {
-            "name": "SFLDF00027",
-            "db": "SFLD"
-          },
-          {
-            "db": "SFLD",
-            "name": "SFLDG00002"
-          },
-          {
-            "name": "SSF56784",
-            "db": "Superfamily"
-          },
-          {
-            "name": "TIGR01525",
-            "db": "NCBIFAM"
-          },
-          {
-            "name": "cd02094",
-            "db": "CDD"
-          }
-        ],
-        "transcript_id": "ENST00000713660.1",
-        "codons": "caC/caT",
-        "cdna_start": 2775,
-        "exon": "11/18",
-        "hgvsp": "ENSP00000518962.1:p.His907=",
-        "cds_start": 2721,
-        "strand": -1,
-        "trembl": [
-          "A0AAQ5BGL6.3"
-        ],
-        "protein_start": 907,
-        "cadd_raw": 0.77085,
-        "cadd_phred": 8.019,
-        "cdna_end": 2775,
-        "variant_allele": "A",
-        "gene_symbol": "ATP7B",
-        "cds_end": 2721,
-        "biotype": "protein_coding",
-        "protein_end": 907
-      },
-      {
-        "cds_start": 3207,
-        "strand": -1,
-        "hgvsp": "ENSP00000543626.1:p.His1069=",
-        "protein_start": 1069,
-        "cadd_raw": 0.77085,
-        "variant_allele": "A",
-        "cdna_end": 3408,
-        "cadd_phred": 8.019,
-        "protein_end": 1069,
-        "gene_symbol": "ATP7B",
-        "biotype": "protein_coding",
-        "cds_end": 3207,
-        "gene_symbol_source": "HGNC",
-        "impact": "LOW",
-        "hgvsc": "ENST00000873567.1:c.3207C>T",
-        "protein_id": "ENSP00000543626",
-        "amino_acids": "H",
-        "gene_id": "ENSG00000123191",
-        "transcript_id": "ENST00000873567.1",
-        "domains": [
-          {
-            "name": 3,
-            "db": "Gene3D"
-          },
-          {
-            "db": "Gene3D",
-            "name": 3
-          },
-          {
-            "name": "CYTOPLASMIC_DOMAIN",
-            "db": "Phobius"
-          },
-          {
-            "db": "Pfam",
-            "name": "PF00702"
           },
           {
             "db": "PANTHER",
             "name": "PTHR46594"
           },
           {
-            "name": "SFLDF00027",
-            "db": "SFLD"
+            "name": "SSF56784",
+            "db": "Superfamily"
+          },
+          {
+            "db": "ENSP_mappings",
+            "name": "AF"
+          },
+          {
+            "name": "AF",
+            "db": "ENSP_mappings"
+          }
+        ],
+        "swissprot": [
+          "P35670.249"
+        ],
+        "uniparc": [
+          "UPI00001FCE1A"
+        ],
+        "codons": "caC/caT",
+        "biotype": "protein_coding",
+        "cadd_phred": 8.019,
+        "trembl": [
+          "A0A669KA36.25"
+        ],
+        "cds_end": 2586,
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000674147.3",
+        "protein_id": "ENSP00000500964"
+      },
+      {
+        "impact": "LOW",
+        "strand": -1,
+        "protein_start": 853,
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "exon": "10/17",
+        "domains": [
+          {
+            "name": "SSF56784",
+            "db": "Superfamily"
           },
           {
             "db": "SFLD",
-            "name": "SFLDS00003"
+            "name": "SFLDF00027"
           },
           {
-            "db": "Superfamily",
-            "name": "SSF56784"
+            "name": "SFLDG00002",
+            "db": "SFLD"
           },
           {
-            "name": "TIGR01525",
-            "db": "NCBIFAM"
+            "db": "PANTHER",
+            "name": "PTHR46594"
           },
           {
             "name": "cd02094",
             "db": "CDD"
-          }
-        ],
-        "consequence_terms": [
-          "synonymous_variant"
-        ],
-        "hgnc_id": "HGNC:870",
-        "uniparc": [
-          "UPI00001FCE15"
-        ],
-        "cdna_start": 3408,
-        "exon": "15/22",
-        "codons": "caC/caT"
-      },
-      {
-        "codons": "caC/caT",
-        "exon": "15/22",
-        "cdna_start": 3262,
-        "domains": [
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "db": "NCBIFAM",
+            "name": "TIGR01525"
+          },
           {
             "db": "Gene3D",
             "name": 3
           },
           {
+            "name": "PF00702",
+            "db": "Pfam"
+          },
+          {
             "name": 3,
             "db": "Gene3D"
-          },
-          {
-            "name": "CYTOPLASMIC_DOMAIN",
-            "db": "Phobius"
-          },
-          {
-            "db": "Pfam",
-            "name": "PF00702"
-          },
+          }
+        ],
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "cdna_end": 3420,
+        "hgvsc": "ENST00000713659.2:c.2559C>T",
+        "amino_acids": "H",
+        "cdna_start": 3420,
+        "gene_symbol": "ATP7B",
+        "spliceai": {
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DP_DG": -36,
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DS_DL": 0,
+          "DS_AG": 0,
+          "DP_DL": 42,
+          "DS_DG": 0
+        },
+        "protein_end": 853,
+        "cds_start": 2559,
+        "hgvsp": "ENSP00000518961.1:p.His853=",
+        "trembl": [
+          "A0AAQ5BGP2.5"
+        ],
+        "cadd_phred": 8.019,
+        "biotype": "protein_coding",
+        "codons": "caC/caT",
+        "uniparc": [
+          "UPI0020179C02"
+        ],
+        "protein_id": "ENSP00000518961",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000713659.2",
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "cds_end": 2559
+      },
+      {
+        "protein_id": "ENSP00000518962",
+        "transcript_id": "ENST00000713660.2",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:870",
+        "variant_allele": "A",
+        "cds_end": 2721,
+        "cadd_phred": 8.019,
+        "trembl": [
+          "A0AAQ5BGL6.5"
+        ],
+        "biotype": "protein_coding",
+        "codons": "caC/caT",
+        "uniparc": [
+          "UPI0000229610"
+        ],
+        "cadd_raw": 0.77085,
+        "gene_id": "ENSG00000123191",
+        "domains": [
           {
             "name": "PTHR46594",
             "db": "PANTHER"
@@ -1215,6 +1297,75 @@
             "name": "SFLDG00002",
             "db": "SFLD"
           },
+          {
+            "name": "SSF56784",
+            "db": "Superfamily"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": "PF00702",
+            "db": "Pfam"
+          },
+          {
+            "name": "TIGR01525",
+            "db": "NCBIFAM"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": "cd02094",
+            "db": "CDD"
+          }
+        ],
+        "hgvsc": "ENST00000713660.2:c.2721C>T",
+        "amino_acids": "H",
+        "cdna_start": 3582,
+        "cdna_end": 3582,
+        "hgvsp": "ENSP00000518962.1:p.His907=",
+        "gene_symbol": "ATP7B",
+        "protein_end": 907,
+        "spliceai": {
+          "DP_AL": 41,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_DL": 0,
+          "DS_AG": 0,
+          "DP_DG": -36,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DS_AL": 0
+        },
+        "cds_start": 2721,
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "protein_start": 907,
+        "impact": "LOW",
+        "strand": -1,
+        "exon": "11/18"
+      },
+      {
+        "impact": "LOW",
+        "protein_start": 1069,
+        "strand": -1,
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "exon": "15/22",
+        "cdna_end": 3424,
+        "cdna_start": 3424,
+        "hgvsc": "ENST00000873567.2:c.3207C>T",
+        "amino_acids": "H",
+        "domains": [
           {
             "name": "SSF56784",
             "db": "Superfamily"
@@ -1224,133 +1375,183 @@
             "name": "TIGR01525"
           },
           {
-            "name": "cd02094",
-            "db": "CDD"
-          }
-        ],
-        "consequence_terms": [
-          "synonymous_variant"
-        ],
-        "transcript_id": "ENST00000873568.1",
-        "uniparc": [
-          "UPI000189A747"
-        ],
-        "hgnc_id": "HGNC:870",
-        "amino_acids": "H",
-        "gene_id": "ENSG00000123191",
-        "impact": "LOW",
-        "gene_symbol_source": "HGNC",
-        "hgvsc": "ENST00000873568.1:c.3063C>T",
-        "protein_id": "ENSP00000543627",
-        "cds_end": 3063,
-        "gene_symbol": "ATP7B",
-        "biotype": "protein_coding",
-        "protein_end": 1021,
-        "variant_allele": "A",
-        "cadd_phred": 8.019,
-        "cdna_end": 3262,
-        "protein_start": 1021,
-        "cadd_raw": 0.77085,
-        "cds_start": 3063,
-        "strand": -1,
-        "hgvsp": "ENSP00000543627.1:p.His1021="
-      },
-      {
-        "consequence_terms": [
-          "synonymous_variant"
-        ],
-        "domains": [
+            "db": "Pfam",
+            "name": "PF00702"
+          },
           {
             "name": 3,
             "db": "Gene3D"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": "cd02094",
+            "db": "CDD"
+          },
+          {
+            "db": "SFLD",
+            "name": "SFLDF00027"
+          },
+          {
+            "db": "SFLD",
+            "name": "SFLDS00003"
+          },
+          {
+            "name": "PTHR46594",
+            "db": "PANTHER"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          }
+        ],
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "gene_symbol": "ATP7B",
+        "protein_end": 1069,
+        "spliceai": {
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DP_DL": 42,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "DS_AG": 0
+        },
+        "cds_start": 3207,
+        "hgvsp": "ENSP00000543626.1:p.His1069=",
+        "biotype": "protein_coding",
+        "cadd_phred": 8.019,
+        "uniparc": [
+          "UPI00001FCE15"
+        ],
+        "codons": "caC/caT",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000873567.2",
+        "protein_id": "ENSP00000543626",
+        "cds_end": 3207,
+        "hgnc_id": "HGNC:870",
+        "variant_allele": "A"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000873568.2",
+        "protein_id": "ENSP00000543627",
+        "cds_end": 3063,
+        "hgnc_id": "HGNC:870",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "cadd_phred": 8.019,
+        "codons": "caC/caT",
+        "uniparc": [
+          "UPI000189A747"
+        ],
+        "cdna_end": 3280,
+        "hgvsc": "ENST00000873568.2:c.3063C>T",
+        "amino_acids": "H",
+        "cdna_start": 3280,
+        "domains": [
+          {
+            "name": "PTHR46594",
+            "db": "PANTHER"
           },
           {
             "name": "CYTOPLASMIC_DOMAIN",
             "db": "Phobius"
           },
           {
-            "name": "PF00702",
-            "db": "Pfam"
+            "db": "CDD",
+            "name": "cd02094"
           },
           {
-            "name": "PTHR46594",
-            "db": "PANTHER"
+            "name": "SFLDG00002",
+            "db": "SFLD"
           },
           {
-            "db": "SFLD",
-            "name": "SFLDF00027"
-          },
-          {
-            "db": "SFLD",
-            "name": "SFLDG00002"
+            "name": "SFLDF00027",
+            "db": "SFLD"
           },
           {
             "name": "SSF56784",
             "db": "Superfamily"
           },
           {
-            "name": "TIGR01525",
-            "db": "NCBIFAM"
-          },
-          {
-            "name": "cd02094",
-            "db": "CDD"
-          }
-        ],
-        "transcript_id": "ENST00000873569.1",
-        "uniparc": [
-          "UPI002016B45C"
-        ],
-        "hgnc_id": "HGNC:870",
-        "codons": "caC/caT",
-        "cdna_start": 3993,
-        "exon": "14/21",
-        "impact": "LOW",
-        "gene_symbol_source": "HGNC",
-        "hgvsc": "ENST00000873569.1:c.3201C>T",
-        "protein_id": "ENSP00000543628",
-        "amino_acids": "H",
-        "gene_id": "ENSG00000123191",
-        "variant_allele": "A",
-        "cdna_end": 3993,
-        "cadd_phred": 8.019,
-        "cds_end": 3201,
-        "gene_symbol": "ATP7B",
-        "biotype": "protein_coding",
-        "protein_end": 1067,
-        "strand": -1,
-        "cds_start": 3201,
-        "hgvsp": "ENSP00000543628.1:p.His1067=",
-        "protein_start": 1067,
-        "cadd_raw": 0.77085
-      },
-      {
-        "consequence_terms": [
-          "synonymous_variant"
-        ],
-        "domains": [
-          {
-            "name": 3,
-            "db": "Gene3D"
-          },
-          {
-            "db": "Phobius",
-            "name": "CYTOPLASMIC_DOMAIN"
+            "db": "Gene3D",
+            "name": 3
           },
           {
             "name": "PF00702",
             "db": "Pfam"
           },
           {
-            "name": "PTHR46594",
-            "db": "PANTHER"
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": "TIGR01525",
+            "db": "NCBIFAM"
+          }
+        ],
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "spliceai": {
+          "DP_AL": 41,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DP_DG": -36,
+          "DS_AL": 0
+        },
+        "gene_symbol": "ATP7B",
+        "cds_start": 3063,
+        "protein_end": 1021,
+        "hgvsp": "ENSP00000543627.1:p.His1021=",
+        "strand": -1,
+        "protein_start": 1021,
+        "impact": "LOW",
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "exon": "15/22"
+      },
+      {
+        "impact": "LOW",
+        "protein_start": 1067,
+        "strand": -1,
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "exon": "14/21",
+        "cdna_end": 4062,
+        "hgvsc": "ENST00000873569.2:c.3201C>T",
+        "cdna_start": 4062,
+        "amino_acids": "H",
+        "domains": [
+          {
+            "db": "PANTHER",
+            "name": "PTHR46594"
+          },
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "cd02094",
+            "db": "CDD"
           },
           {
             "db": "SFLD",
-            "name": "SFLDF00027"
+            "name": "SFLDG00002"
           },
           {
-            "name": "SFLDG00002",
+            "name": "SFLDF00027",
             "db": "SFLD"
           },
           {
@@ -1358,53 +1559,155 @@
             "name": "SSF56784"
           },
           {
+            "db": "Gene3D",
+            "name": 3
+          },
+          {
             "name": "TIGR01525",
             "db": "NCBIFAM"
           },
           {
-            "name": "cd02094",
-            "db": "CDD"
+            "name": "PF00702",
+            "db": "Pfam"
           }
         ],
-        "transcript_id": "ENST00000873570.1",
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "spliceai": {
+          "DS_DL": 0,
+          "DS_AG": 0,
+          "DP_DL": 42,
+          "DS_DG": 0,
+          "DP_AL": 41,
+          "DS_AL": 0,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DP_DG": -36
+        },
+        "gene_symbol": "ATP7B",
+        "cds_start": 3201,
+        "protein_end": 1067,
+        "hgvsp": "ENSP00000543628.1:p.His1067=",
+        "biotype": "protein_coding",
+        "cadd_phred": 8.019,
+        "codons": "caC/caT",
         "uniparc": [
           "UPI002016B45C"
         ],
-        "hgnc_id": "HGNC:870",
-        "codons": "caC/caT",
-        "cdna_start": 3376,
-        "exon": "15/22",
-        "impact": "LOW",
+        "transcript_id": "ENST00000873569.2",
         "gene_symbol_source": "HGNC",
-        "protein_id": "ENSP00000543629",
-        "hgvsc": "ENST00000873570.1:c.3201C>T",
-        "gene_id": "ENSG00000123191",
-        "amino_acids": "H",
-        "variant_allele": "A",
-        "cadd_phred": 8.019,
-        "cdna_end": 3376,
-        "gene_symbol": "ATP7B",
-        "biotype": "protein_coding",
+        "protein_id": "ENSP00000543628",
         "cds_end": 3201,
-        "protein_end": 1067,
-        "strand": -1,
-        "cds_start": 3201,
-        "hgvsp": "ENSP00000543629.1:p.His1067=",
-        "protein_start": 1067,
-        "cadd_raw": 0.77085
+        "hgnc_id": "HGNC:870",
+        "variant_allele": "A"
       },
       {
-        "codons": "caC/caT",
-        "cdna_start": 3689,
-        "exon": "15/22",
+        "biotype": "protein_coding",
+        "cadd_phred": 8.019,
         "uniparc": [
-          "UPI00001FCE15"
+          "UPI002016B45C"
         ],
+        "codons": "caC/caT",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000873570.2",
+        "protein_id": "ENSP00000543629",
+        "cds_end": 3201,
         "hgnc_id": "HGNC:870",
+        "variant_allele": "A",
         "consequence_terms": [
           "synonymous_variant"
         ],
+        "impact": "LOW",
+        "strand": -1,
+        "protein_start": 1067,
+        "exon": "15/22",
+        "amino_acids": "H",
+        "hgvsc": "ENST00000873570.2:c.3201C>T",
+        "cdna_start": 3376,
+        "cdna_end": 3376,
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
         "domains": [
+          {
+            "name": "PTHR46594",
+            "db": "PANTHER"
+          },
+          {
+            "db": "Phobius",
+            "name": "CYTOPLASMIC_DOMAIN"
+          },
+          {
+            "name": "cd02094",
+            "db": "CDD"
+          },
+          {
+            "db": "SFLD",
+            "name": "SFLDG00002"
+          },
+          {
+            "name": "SFLDF00027",
+            "db": "SFLD"
+          },
+          {
+            "db": "Superfamily",
+            "name": "SSF56784"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "db": "NCBIFAM",
+            "name": "TIGR01525"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00702"
+          }
+        ],
+        "hgvsp": "ENSP00000543629.1:p.His1067=",
+        "spliceai": {
+          "DP_AL": 41,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DP_DG": -36,
+          "DP_AG": 45,
+          "SYMBOL": "ATP7B",
+          "DS_AL": 0
+        },
+        "gene_symbol": "ATP7B",
+        "cds_start": 3201,
+        "protein_end": 1067
+      },
+      {
+        "hgvsp": "ENSP00000581560.1:p.His1069=",
+        "spliceai": {
+          "DP_DG": -36,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45,
+          "DS_AL": 0,
+          "DP_AL": 41,
+          "DS_DG": 0,
+          "DP_DL": 42,
+          "DS_AG": 0,
+          "DS_DL": 0
+        },
+        "gene_symbol": "ATP7B",
+        "cds_start": 3207,
+        "protein_end": 1069,
+        "gene_id": "ENSG00000123191",
+        "cadd_raw": 0.77085,
+        "domains": [
+          {
+            "db": "NCBIFAM",
+            "name": "TIGR01525"
+          },
+          {
+            "db": "Pfam",
+            "name": "PF00702"
+          },
           {
             "db": "Gene3D",
             "name": 3
@@ -1418,12 +1721,12 @@
             "db": "Phobius"
           },
           {
-            "db": "Pfam",
-            "name": "PF00702"
+            "db": "CDD",
+            "name": "cd02094"
           },
           {
-            "name": "PTHR46594",
-            "db": "PANTHER"
+            "db": "PANTHER",
+            "name": "PTHR46594"
           },
           {
             "name": "SFLDF00027",
@@ -1436,38 +1739,119 @@
           {
             "db": "Superfamily",
             "name": "SSF56784"
+          }
+        ],
+        "cdna_start": 3689,
+        "hgvsc": "ENST00000911501.2:c.3207C>T",
+        "amino_acids": "H",
+        "cdna_end": 3689,
+        "exon": "15/22",
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "strand": -1,
+        "impact": "LOW",
+        "protein_start": 1069,
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "cds_end": 3207,
+        "protein_id": "ENSP00000581560",
+        "transcript_id": "ENST00000911501.2",
+        "gene_symbol_source": "HGNC",
+        "uniparc": [
+          "UPI00001FCE15"
+        ],
+        "codons": "caC/caT",
+        "cadd_phred": 8.019,
+        "biotype": "protein_coding"
+      },
+      {
+        "exon": "14/21",
+        "protein_start": 1069,
+        "impact": "LOW",
+        "strand": -1,
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "gene_symbol": "ATP7B",
+        "cds_start": 3207,
+        "protein_end": 1069,
+        "spliceai": {
+          "DP_DL": 42,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "DS_AG": 0,
+          "DP_AL": 41,
+          "DS_AL": 0,
+          "DP_DG": -36,
+          "SYMBOL": "ATP7B",
+          "DP_AG": 45
+        },
+        "hgvsp": "ENSP00000802300.1:p.His1069=",
+        "cdna_end": 4068,
+        "cdna_start": 4068,
+        "amino_acids": "H",
+        "hgvsc": "ENST00001132191.1:c.3207C>T",
+        "domains": [
+          {
+            "name": "CYTOPLASMIC_DOMAIN",
+            "db": "Phobius"
+          },
+          {
+            "name": "SSF56784",
+            "db": "Superfamily"
+          },
+          {
+            "db": "SFLD",
+            "name": "SFLDF00027"
+          },
+          {
+            "name": "SFLDS00003",
+            "db": "SFLD"
           },
           {
             "db": "NCBIFAM",
             "name": "TIGR01525"
           },
           {
+            "db": "Pfam",
+            "name": "PF00702"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": 3,
+            "db": "Gene3D"
+          },
+          {
+            "name": "PTHR46594",
+            "db": "PANTHER"
+          },
+          {
             "name": "cd02094",
             "db": "CDD"
           }
         ],
-        "transcript_id": "ENST00000911501.1",
-        "amino_acids": "H",
-        "gene_id": "ENSG00000123191",
-        "protein_id": "ENSP00000581560",
-        "hgvsc": "ENST00000911501.1:c.3207C>T",
-        "impact": "LOW",
-        "gene_symbol_source": "HGNC",
-        "biotype": "protein_coding",
-        "gene_symbol": "ATP7B",
-        "cds_end": 3207,
-        "protein_end": 1069,
-        "cadd_phred": 8.019,
-        "cdna_end": 3689,
-        "variant_allele": "A",
-        "protein_start": 1069,
         "cadd_raw": 0.77085,
-        "hgvsp": "ENSP00000581560.1:p.His1069=",
-        "strand": -1,
-        "cds_start": 3207
+        "gene_id": "ENSG00000123191",
+        "codons": "caC/caT",
+        "uniparc": [
+          "UPI00001FCE15"
+        ],
+        "biotype": "protein_coding",
+        "cadd_phred": 8.019,
+        "cds_end": 3207,
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:870",
+        "transcript_id": "ENST00001132191.1",
+        "gene_symbol_source": "HGNC",
+        "protein_id": "ENSP00000802300"
       }
     ],
+    "strand": 1,
     "assembly_name": "GRCh38",
-    "start": 51944145
+    "most_severe_consequence": "synonymous_variant"
   }
 ]

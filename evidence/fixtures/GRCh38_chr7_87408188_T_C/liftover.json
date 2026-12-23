@@ -1,6 +1,4 @@
 {
-  "target_assembly": "GRCh37",
   "target_pos": 87037504,
-  "target_chrom": "7",
-  "wrong_assembly_gene": null
+  "wrong_assembly_gene": "RUNDC3B"
 }

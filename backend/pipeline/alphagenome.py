@@ -1,15 +1,13 @@
-"""AlphaGenome (Google DeepMind) liver-cell-track predictions.
+"""AlphaGenome (Google DeepMind) predictions for liver tracks. Optional: needs a key.
 
-Uses the official `alphagenome` Python client when installed and the API key is set.
-Falls back gracefully (status: missing) so the rest of the pipeline still runs.
-
-Beyond the scalar `splice_delta` / `rna_log2fc` summaries, we emit a per-modality
-breakdown including a position-resolved Δ sparkline (mean across tracks within a
-±N bp window centred on the variant) so the dashboard can visualise the signal
-shape, not just a single number.
+The numbers are the largest absolute difference between the reference and the alternate
+prediction in each output type. They have not been calibrated against known pathogenic
+variants, so they are shown for context and never feed the classification. SpliceAI,
+which has been calibrated, is what counts for splicing.
 """
 from __future__ import annotations
 
+import asyncio
 import logging
 
 from backend.cache.store import cached_fetch, variant_key
@@ -19,17 +17,14 @@ from shared.schemas import AlphaGenomeModality, AlphaGenomePrediction, AlphaGeno
 
 log = logging.getLogger(__name__)
 
-LIVER_TRACK_KEYWORDS = ("liver", "hepatocyte", "hepg2", "huh7", "primary hepatocyte")
-
 
 async def predict_alphagenome(v: VariantInput) -> AlphaGenomePrediction:
     s = get_settings()
-    if not s._looks_real(s.alphagenome_api_key):
-        return AlphaGenomePrediction(flags=["AlphaGenome API key not configured"])
-
     vk = variant_key(v.chrom, v.pos, v.ref, v.alt, v.assembly)
 
-    async def fetcher() -> dict:
+    def predict() -> dict:
+        if not s._looks_real(s.alphagenome_api_key):
+            return {"error": "AlphaGenome API key not configured"}
         try:
             from alphagenome.data import genome  # type: ignore
             from alphagenome.models import dna_client  # type: ignore
@@ -40,11 +35,10 @@ async def predict_alphagenome(v: VariantInput) -> AlphaGenomePrediction:
             import numpy as np
 
             client = dna_client.create(s.alphagenome_api_key)
-            chrom = v.chrom if v.chrom.startswith("chr") else f"chr{v.chrom}"
             # AlphaGenome supports window sizes [16384, 131072, 524288, 1048576] only.
             half = 8192
-            interval = genome.Interval(chromosome=chrom, start=max(0, v.pos - half), end=v.pos + half)
-            variant = genome.Variant(chromosome=chrom, position=v.pos, reference_bases=v.ref, alternate_bases=v.alt)
+            interval = genome.Interval(chromosome=v.chrom, start=v.pos - half, end=v.pos + half)
+            variant = genome.Variant(chromosome=v.chrom, position=v.pos, reference_bases=v.ref, alternate_bases=v.alt)
             outputs = client.predict_variant(
                 interval=interval,
                 variant=variant,
@@ -85,9 +79,9 @@ async def predict_alphagenome(v: VariantInput) -> AlphaGenomePrediction:
                 sum_abs = float(abs_delta.sum())
 
                 # Centre on variant: AlphaGenome interval is [interval.start, interval.end);
-                # variant index = v.pos - interval.start. Take a ±half_window slice and
+                # its start is 0-based and v.pos is 1-based. Take a ±half_window slice and
                 # downsample to `sparkline_n` mean buckets across all tracks.
-                pos_idx = max(0, min(ref_v.shape[0] - 1, v.pos - interval.start))
+                pos_idx = max(0, min(ref_v.shape[0] - 1, v.pos - 1 - interval.start))
                 window = 512  # bp half-window around the variant
                 lo = max(0, pos_idx - window)
                 hi = min(ref_v.shape[0], pos_idx + window)
@@ -134,21 +128,14 @@ async def predict_alphagenome(v: VariantInput) -> AlphaGenomePrediction:
                     "tracks": track_list,
                 })
 
-            # Backwards-compatible scalar summaries for the original card.
             def _mod_max(name: str) -> float | None:
                 for m in modalities:
                     if m["output_type"] == name:
                         return m["max_abs_delta"]
                 return None
 
-            # TODO(rna_log2fc): RNA-seq max_abs_delta is returning None despite the
-            # rna_seq modality being present in the outputs. The RNA-seq track values
-            # may need a different aggregation (e.g. mean over a centred window, or
-            # log2(alt/ref) computed before abs-max). Splice delta works correctly
-            # and is the higher-priority signal for coding variants — revisit this
-            # after confirming the output shape of rna_seq.values for non-liver tracks.
             return {
-                "rna_log2fc": _mod_max("rna_seq"),
+                "rna_delta": _mod_max("rna_seq"),
                 "splice_delta": _mod_max("splice_sites") or _mod_max("splice_site_usage"),
                 "atac_delta": _mod_max("atac"),
                 "tracks_used": ["liver"],
@@ -158,20 +145,10 @@ async def predict_alphagenome(v: VariantInput) -> AlphaGenomePrediction:
             log.warning("alphagenome call failed: %s", exc)
             return {"error": str(exc)}
 
-    raw = await cached_fetch(variant_key_str=vk, source="alphagenome", fetcher=fetcher, persist_fixture=True)
-    if not raw or "error" in raw:
-        return AlphaGenomePrediction(flags=[raw.get("error") if raw else "no AlphaGenome response"])
-
-    flags: list[str] = []
-    splice = raw.get("splice_delta")
-    rna = raw.get("rna_log2fc")
-    atac = raw.get("atac_delta")
-    if splice is not None and abs(splice) >= 0.2:
-        flags.append(f"splicing_disruption_predicted (|Δ|={splice:.2f})")
-    if rna is not None and abs(rna) >= 1.0:
-        flags.append(f"liver_expression_change_predicted (|log2FC|={rna:.2f})")
-    if atac is not None and abs(atac) >= 0.2:
-        flags.append(f"chromatin_accessibility_change (|Δ|={atac:.2f})")
+    # The client is synchronous; in a thread it does not freeze every other request.
+    raw = await cached_fetch(variant_key_str=vk, source="alphagenome", fetcher=lambda: asyncio.to_thread(predict))
+    if "error" in raw:
+        return AlphaGenomePrediction(flags=[raw["error"]])
 
     modalities = [AlphaGenomeModality(
         output_type=m["output_type"],
@@ -184,10 +161,9 @@ async def predict_alphagenome(v: VariantInput) -> AlphaGenomePrediction:
     ) for m in raw.get("modalities", []) or []]
 
     return AlphaGenomePrediction(
-        splice_delta=splice,
-        expression_log2fc=rna,
-        chromatin_accessibility_delta=atac,
+        splice_delta=raw.get("splice_delta"),
+        expression_delta=raw.get("rna_delta"),
+        chromatin_accessibility_delta=raw.get("atac_delta"),
         liver_tracks_used=raw.get("tracks_used", []),
-        flags=flags,
         modalities=modalities,
     )

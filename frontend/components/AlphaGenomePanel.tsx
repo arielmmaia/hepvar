@@ -4,8 +4,8 @@ import type { AlphaGenomeModality, AlphaGenomePrediction } from "@/lib/types";
 
 const MODALITY_LABEL: Record<string, { name: string; assay: string; tone: string }> = {
   rna_seq:            { name: "RNA-seq",          assay: "expression",          tone: "text-oxblood bg-oxblood/10" },
-  splice_sites:       { name: "Splice sites",     assay: "ΔPSI",                tone: "text-amber bg-amber/10" },
-  splice_site_usage:  { name: "Splice usage",     assay: "ΔSSU",                tone: "text-amber bg-amber/15" },
+  splice_sites:       { name: "Splice sites",     assay: "splicing",                tone: "text-amber bg-amber/10" },
+  splice_site_usage:  { name: "Splice usage",     assay: "splicing",                tone: "text-amber bg-amber/15" },
   atac:               { name: "ATAC-seq",         assay: "chromatin",           tone: "text-teal bg-teal/10" },
   cage:               { name: "CAGE",             assay: "transcription start", tone: "text-leaf bg-leaf/10" },
   chip_tf:            { name: "ChIP-TF",          assay: "TF binding",          tone: "text-coral bg-coral/10" },
@@ -13,19 +13,26 @@ const MODALITY_LABEL: Record<string, { name: string; assay: string; tone: string
 };
 
 export function AlphaGenomePanel({ pred }: { pred: AlphaGenomePrediction }) {
+  return (
+    <>
+      <p className="mb-3 text-[13px] text-muted">
+        Differences in predicted signal, with no agreed threshold for what matters. Research use only: they do not count
+        towards the classification.
+      </p>
+      <Predictions pred={pred} />
+    </>
+  );
+}
+
+function Predictions({ pred }: { pred: AlphaGenomePrediction }) {
   if (!pred.modalities || pred.modalities.length === 0) {
     return (
       <div>
         <div className="grid grid-cols-3 gap-3 text-[13px]">
           <Stat label="splice Δ" value={pred.splice_delta} />
-          <Stat label="expr log2FC" value={pred.expression_log2fc} />
+          <Stat label="expression Δ" value={pred.expression_delta} />
           <Stat label="ATAC Δ" value={pred.chromatin_accessibility_delta} />
         </div>
-        {pred.flags && pred.flags.length > 0 && (
-          <ul className="mt-3 text-[12px] text-amber space-y-1">
-            {pred.flags.map((f, i) => <li key={i}>· {f}</li>)}
-          </ul>
-        )}
       </div>
     );
   }
@@ -35,11 +42,6 @@ export function AlphaGenomePanel({ pred }: { pred: AlphaGenomePrediction }) {
       {pred.modalities.map((m) => (
         <ModalityRow key={m.output_type} m={m} />
       ))}
-      {pred.flags && pred.flags.length > 0 && (
-        <ul className="pt-2 border-t hairline text-[12px] text-amber space-y-1">
-          {pred.flags.map((f, i) => <li key={i}>· {f}</li>)}
-        </ul>
-      )}
     </div>
   );
 }
@@ -47,7 +49,6 @@ export function AlphaGenomePanel({ pred }: { pred: AlphaGenomePrediction }) {
 function ModalityRow({ m }: { m: AlphaGenomeModality }) {
   const meta = MODALITY_LABEL[m.output_type] ?? { name: m.output_type, assay: "—", tone: "text-ink2 bg-bg/40" };
   const max = m.max_abs_delta ?? 0;
-  const flagged = max >= 0.2;
   return (
     <div className="rounded-xl border hairline px-3 py-2.5 bg-surface">
       <div className="flex items-center justify-between mb-1.5">
@@ -59,7 +60,7 @@ function ModalityRow({ m }: { m: AlphaGenomeModality }) {
           <span className="text-[10px] font-mono text-muted">{m.n_tracks ?? 0} tracks</span>
         </div>
         <div className="font-mono text-[12px] text-ink">
-          max |Δ| <strong className={flagged ? "text-coral" : "text-ink"}>{max.toFixed(3)}</strong>
+          max |Δ| <strong>{max.toFixed(3)}</strong>
         </div>
       </div>
       {m.sparkline && m.sparkline.length > 0 && (

@@ -1,52 +1,46 @@
 [project]
 name = "hepvar"
-version = "0.1.0"
-description = "Hepatology rare-variant clinical intelligence powered by Opus 4.7"
+version = "0.2.0"
+description = "Gathers, scores and explains public evidence on variants in liver genes"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "PolyForm-Noncommercial-1.0.0" }
 authors = [{ name = "Ariel Maia" }]
 dependencies = [
+  "anthropic>=2.0,<3",
+  "diskcache>=5.6",
   "fastapi>=0.115",
-  "uvicorn[standard]>=0.32",
-  "sse-starlette>=2.1",
   "httpx[http2]>=0.27",
-  "anthropic>=0.39",
+  "jinja2>=3.1",
+  "markdown-it-py>=3.0",
   "pydantic>=2.9",
   "pydantic-settings>=2.5",
-  "python-dotenv>=1.0",
-  "diskcache>=5.6",
+  "sse-starlette>=2.1",
   "tenacity>=9.0",
-  "structlog>=24.4",
-  "biopython>=1.84",
-  "orjson>=3.10",
-  "jinja2>=3.1",
+  "uvicorn[standard]>=0.32",
   "weasyprint>=66",
 ]
 
 [project.optional-dependencies]
-dev = [
-  "pytest>=8.3",
-  "pytest-asyncio>=0.24",
-  "respx>=0.21",
-  "ruff>=0.7",
-]
-alphagenome = [
-  "alphagenome",
-]
+dev = ["pytest>=8.3", "pytest-asyncio>=0.24", "ruff>=0.7"]
+alphagenome = ["alphagenome"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
-testpaths = ["tests"]
-pythonpath = ["."]
+asyncio_default_fixture_loop_scope = "function"
 
 [tool.ruff]
-line-length = 100
+line-length = 120
 target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B"]  # real mistakes only, no style rules
+ignore = ["B008", "B905"]
 
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
-[tool.setuptools.packages.find]
-where = ["."]
-include = ["api*", "pipeline*", "reasoning*", "cache*"]
+# HepVar runs from the repository root (`uvicorn backend.api.main:app`). This file only
+# declares what it needs, so nothing is packaged.
+[tool.setuptools]
+packages = []

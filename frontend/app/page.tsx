@@ -6,106 +6,100 @@ import { getSetupStatus, type SetupStatus } from "@/lib/setup";
 
 export default function Home() {
   const [status, setStatus] = useState<SetupStatus | null>(null);
-  const [forceLanding, setForceLanding] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [showSetup, setShowSetup] = useState(false);
 
-  useEffect(() => {
-    let cancelled = false;
-    (async () => {
-      try {
-        const s = await getSetupStatus();
-        if (!cancelled) setStatus(s);
-      } catch {
-        if (!cancelled) setStatus({ anthropic: "missing", ncbi: "missing", alphagenome: "missing", all_ready: false });
-      }
-    })();
-    return () => { cancelled = true; };
-  }, []);
+  async function load() {
+    setError(null);
+    try {
+      const s = await getSetupStatus();
+      setStatus(s);
+      setShowSetup(!s.ready);
+    } catch (e: any) {
+      setError(e.message);
+    }
+  }
+  useEffect(() => { void load(); }, []);
 
-  if (status === null) {
+  if (!status) {
     return (
-      <main className="max-w-[1180px] mx-auto px-6 md:px-10 pt-32 text-center text-muted font-mono text-[12px] uppercase tracking-[0.25em]">
-        loading…
+      <main className="max-w-[640px] mx-auto px-6 pt-32 text-[16px] leading-relaxed text-ink2">
+        {error ? (
+          <>
+            <h1 className="font-display text-3xl text-ink mb-3">HepVar is not running</h1>
+            <p>The page is open, but the server behind it does not answer. Start it from the project folder:</p>
+            <pre className="my-4 rounded-xl bg-ink text-surface px-4 py-3 text-[14px] overflow-x-auto">uvicorn backend.api.main:app --port 8000</pre>
+            <button onClick={load} className="rounded-xl bg-oxblood text-surface px-4 py-2">Try again</button>
+          </>
+        ) : <p className="text-muted">Loading…</p>}
       </main>
     );
   }
 
-  if (!status.all_ready && !forceLanding) {
-    return <SetupWizard initialStatus={status} onComplete={() => setForceLanding(true)} />;
+  if (showSetup) {
+    return <SetupWizard initialStatus={status} onComplete={() => { setShowSetup(false); void getSetupStatus().then(setStatus).catch(() => {}); }} />;
   }
 
   return (
     <main className="max-w-[1180px] mx-auto px-6 md:px-10 pt-12 md:pt-20 pb-24">
       <header className="flex items-center justify-between">
-        <div className="flex items-baseline gap-3">
-          <span className="font-display text-2xl tracking-tightest font-semibold text-oxblood">HepVar</span>
-          <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-muted">v0.1 · opus 4.7</span>
-        </div>
-        <nav className="flex items-center gap-6 text-[13px] text-ink2">
-          <button onClick={() => setForceLanding(false)} className="hover:text-oxblood transition font-mono text-[12px] uppercase tracking-[0.18em] text-muted">
-            reconfigure keys
-          </button>
-          <a className="hover:text-oxblood transition" href="https://github.com" target="_blank" rel="noreferrer">github</a>
-          <a className="hover:text-oxblood transition" href="#about">about</a>
+        <span className="font-display text-2xl tracking-tightest font-semibold text-oxblood">HepVar</span>
+        <nav className="flex items-center gap-6 text-[14px] text-ink2">
+          <button onClick={() => setShowSetup(true)} className="hover:text-oxblood transition">Keys</button>
+          <a className="hover:text-oxblood transition" href="https://github.com/arielmmaia/hepvar" target="_blank" rel="noreferrer">GitHub</a>
+          <a className="hover:text-oxblood transition" href="#about">About</a>
         </nav>
       </header>
 
-      <section className="mt-16 md:mt-24 grid md:grid-cols-12 gap-10 items-end">
-        <div className="md:col-span-8">
-          <h1 className="font-display font-light text-[56px] md:text-[88px] leading-[0.95] tracking-tightest text-ink">
-            <span>The clinician's</span><br/>
-            <span className="serif-italic text-oxblood">interpretation layer</span><br/>
-            <span>for rare liver disease.</span>
-          </h1>
-          <p className="mt-7 max-w-[58ch] text-[17px] leading-relaxed text-ink2">
-            A Brazilian patient's exome comes back with a missense in <span className="font-mono">ABCB4</span>.
-            The sequencing report says <em className="serif-italic">"variant of uncertain significance — no link to disease established."</em>
-            HepVar reasons over gnomAD, ClinVar, AlphaFold, AlphaGenome, AlphaMissense, and multilingual
-            case literature with <strong className="text-oxblood">Claude Opus 4.7</strong> to give the
-            hepatologist an answer — and to say exactly which assay would resolve a residual VUS.
-          </p>
-        </div>
-        <div className="md:col-span-4 text-right">
-          <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-muted mb-2">Built for the</p>
-          <p className="font-display text-2xl text-ink leading-tight">Built with Opus 4.7<br/>Cerebral Valley Hackathon<br/><span className="text-muted text-base">April 21–26, 2026</span></p>
-        </div>
+      <section className="mt-16 md:mt-20">
+        <h1 className="font-display font-light text-[48px] md:text-[80px] leading-[0.95] tracking-tightest text-ink">
+          The clinician&apos;s<br />
+          <span className="serif-italic text-oxblood">interpretation layer</span><br />
+          for rare liver disease.
+        </h1>
+        <p className="mt-7 max-w-[62ch] text-[17px] leading-relaxed text-ink2">
+          A patient&apos;s exome comes back with a missense variant in <span className="font-mono">ABCB4</span>, and the report
+          says &ldquo;uncertain significance&rdquo;. HepVar collects what public databases and papers in five languages know about
+          that exact variant, scores it with the ACMG rules, explains the result, and names what would settle the question.
+        </p>
       </section>
 
-      <div className="mt-14">
-        <VariantInput />
-      </div>
+      <div className="mt-12"><VariantInput /></div>
+      {!status.ready && (
+        <p className="mt-4 text-[14px] text-ink2">
+          No Anthropic key is set, so reports come without the written explanation and the chat.{" "}
+          <button onClick={() => setShowSetup(true)} className="underline hover:text-oxblood">Add a key</button>
+        </p>
+      )}
 
       <section id="about" className="mt-24 grid md:grid-cols-3 gap-8 text-[15px] leading-relaxed">
-        <Pillar
-          eyebrow="Equity"
-          title="In-silico tools as the equalizer"
-          body="ClinVar, OMIM, and most variant literature are Eurocentric. AlphaGenome, AlphaFold, ESMFold, and AlphaMissense provide ancestry-neutral evidence that compensates for missing population data — the central methodological premise."
-        />
-        <Pillar
-          eyebrow="Multilingual"
-          title="The Portuguese case report no curator submitted"
-          body="A meaningful fraction of rare hepatology variant evidence lives only in Portuguese, Spanish, Italian, and French regional journals never submitted to ClinVar. Opus 4.7 reads them in original language and synthesises them into the clinical decision."
-        />
-        <Pillar
-          eyebrow="Meta-cognition"
-          title="What test would resolve this VUS?"
-          body="The most clinically actionable output for a VUS is not just a label — it is a prescriptive recommendation. HepVar names the functional assay, family co-segregation study, or population cohort that would push the variant to LP or LB."
-        />
+        <Pillar title="Gaps are shown, not hidden">
+          Variant databases were built mostly from people of European ancestry. For every population HepVar shows how many
+          alleles were actually sequenced, so &ldquo;never seen&rdquo; is not mistaken for &ldquo;does not occur&rdquo;.
+        </Pillar>
+        <Pillar title="Papers beyond English">
+          Case reports in Portuguese, Spanish, Italian and French often never reach ClinVar. HepVar searches for them, marks
+          those that name the variant, and reads the abstracts in the original language.
+        </Pillar>
+        <Pillar title="What would settle it">
+          An uncertain result is only useful if it says what to do next. HepVar lists the evidence that only the patient or
+          the family can give, and what each piece would change.
+        </Pillar>
       </section>
 
-      <footer className="mt-24 border-t hairline pt-6 text-[12px] text-muted flex justify-between">
-        <span>MIT licensed · Built solo, April 25–26 2026 · Ariel Maia · CPBMF / INCT-TB · Porto Alegre, Brazil</span>
-        <span className="font-mono">claude-opus-4-7 · adaptive thinking · prompt caching</span>
+      <footer className="mt-24 border-t hairline pt-6 text-[13px] leading-relaxed text-muted">
+        <p>Research use only. HepVar is not a medical device and does not give a diagnosis.</p>
+        <p>Ariel Maia · CPBMF / INCT-TB · Porto Alegre, Brazil · free for non-commercial use</p>
       </footer>
     </main>
   );
 }
 
-function Pillar({ eyebrow, title, body }: { eyebrow: string; title: string; body: string }) {
+function Pillar({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="border-t-2 border-oxblood pt-5">
-      <p className="text-[11px] uppercase tracking-[0.25em] text-oxblood font-mono">{eyebrow}</p>
-      <h3 className="mt-2 font-display text-[22px] leading-tight text-ink">{title}</h3>
-      <p className="mt-3 text-ink2">{body}</p>
+      <h2 className="font-display text-[22px] leading-tight text-ink">{title}</h2>
+      <p className="mt-3 text-ink2">{children}</p>
     </div>
   );
 }

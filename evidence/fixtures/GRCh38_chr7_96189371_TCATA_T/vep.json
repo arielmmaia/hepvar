@@ -1,0 +1,1229 @@
+[
+  {
+    "assembly_name": "GRCh38",
+    "transcript_consequences": [
+      {
+        "gene_symbol": "SLC25A13",
+        "hgvsp": "ENSP00000265631.6:p.Met285ProfsTer2",
+        "protein_end": 285,
+        "uniprot_isoform": [
+          "Q9UJS0-1"
+        ],
+        "mane_select": "NM_014251.3",
+        "cds_end": 855,
+        "variant_allele": "-",
+        "transcript_id": "ENST00000265631.10",
+        "codons": "cgTATG/cg",
+        "canonical": 1,
+        "swissprot": [
+          "Q9UJS0.229"
+        ],
+        "hgnc_id": "HGNC:10983",
+        "cds_start": 852,
+        "spliceai": {
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DP_DG": 27,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0
+        },
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000265631.10:c.852_855del",
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "cdna_end": 997,
+        "cdna_start": 994,
+        "cadd_phred": 34,
+        "domains": [
+          {
+            "name": "4p5w",
+            "db": "ENSP_mappings"
+          },
+          {
+            "db": "ENSP_mappings",
+            "name": "4p5w"
+          },
+          {
+            "name": "PTHR45678",
+            "db": "PANTHER"
+          },
+          {
+            "db": "ENSP_mappings",
+            "name": "AF"
+          }
+        ],
+        "protein_id": "ENSP00000265631",
+        "strand": -1,
+        "biotype": "protein_coding",
+        "mane": [
+          "MANE_Select"
+        ],
+        "gene_id": "ENSG00000004864",
+        "uniparc": [
+          "UPI0000127BC3"
+        ],
+        "exon": "9/18",
+        "protein_start": 284,
+        "impact": "HIGH",
+        "amino_acids": "RM/X",
+        "cadd_raw": 6.211221
+      },
+      {
+        "gene_symbol": "SLC25A13",
+        "hgvsc": "ENST00000416240.7:c.852_855del",
+        "hgvsp": "ENSP00000400101.2:p.Met285ProfsTer2",
+        "gene_symbol_source": "HGNC",
+        "domains": [
+          {
+            "db": "ENSP_mappings",
+            "name": "AF"
+          },
+          {
+            "name": "PTHR45678",
+            "db": "PANTHER"
+          }
+        ],
+        "protein_id": "ENSP00000400101",
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "cdna_start": 1077,
+        "protein_end": 285,
+        "cdna_end": 1080,
+        "cadd_phred": 34,
+        "uniprot_isoform": [
+          "Q9UJS0-2"
+        ],
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000004864",
+        "codons": "cgTATG/cg",
+        "transcript_id": "ENST00000416240.7",
+        "strand": -1,
+        "cds_end": 855,
+        "hgnc_id": "HGNC:10983",
+        "impact": "HIGH",
+        "cds_start": 852,
+        "amino_acids": "RM/X",
+        "spliceai": {
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0,
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0
+        },
+        "cadd_raw": 6.211221,
+        "swissprot": [
+          "Q9UJS0.229"
+        ],
+        "uniparc": [
+          "UPI0000001663"
+        ],
+        "protein_start": 284,
+        "exon": "9/18"
+      },
+      {
+        "variant_allele": "-",
+        "trembl": [
+          "R4GN64.61"
+        ],
+        "biotype": "nonsense_mediated_decay",
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00000472162.2",
+        "strand": -1,
+        "distance": 3773,
+        "spliceai": {
+          "SYMBOL": "SLC25A13",
+          "DS_AG": 0,
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_DL": 0
+        },
+        "hgnc_id": "HGNC:10983",
+        "impact": "MODIFIER",
+        "cadd_raw": 6.211221,
+        "uniparc": [
+          "UPI000020F5CE"
+        ],
+        "gene_symbol": "SLC25A13",
+        "gene_symbol_source": "HGNC",
+        "protein_id": "ENSP00000473505",
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "cadd_phred": 34
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000484495.5:n.5_8del",
+        "gene_symbol": "SLC25A13",
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "non_coding_transcript_exon_variant"
+        ],
+        "cdna_end": 8,
+        "cdna_start": 5,
+        "strand": -1,
+        "transcript_id": "ENST00000484495.5",
+        "gene_id": "ENSG00000004864",
+        "variant_allele": "-",
+        "biotype": "protein_coding_CDS_not_defined",
+        "exon": "1/6",
+        "cadd_raw": 6.211221,
+        "impact": "MODIFIER",
+        "spliceai": {
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_DL": 0,
+          "SYMBOL": "SLC25A13",
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DP_DG": 27,
+          "DS_AL": 0,
+          "DP_AG": 7
+        },
+        "hgnc_id": "HGNC:10983"
+      },
+      {
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00000490072.5",
+        "biotype": "protein_coding_CDS_not_defined",
+        "gene_symbol": "SLC25A13",
+        "variant_allele": "-",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "distance": 4361,
+        "cadd_raw": 6.211221,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:10983",
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DP_DG": 27,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10
+        },
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ]
+      },
+      {
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "cadd_raw": 6.211221,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:10983",
+        "spliceai": {
+          "DS_AG": 0,
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0,
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0
+        },
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "distance": 4798,
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00000492869.1",
+        "gene_symbol": "SLC25A13",
+        "biotype": "protein_coding_CDS_not_defined",
+        "variant_allele": "-"
+      },
+      {
+        "cadd_raw": 6.211221,
+        "hgnc_id": "HGNC:10983",
+        "spliceai": {
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DP_DG": 27,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0,
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0
+        },
+        "impact": "MODIFIER",
+        "transcript_id": "ENST00000856214.2",
+        "gene_id": "ENSG00000004864",
+        "biotype": "protein_coding",
+        "variant_allele": "-",
+        "strand": -1,
+        "protein_id": "ENSP00000526273",
+        "cadd_phred": 34,
+        "intron": "5/9",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgvsc": "ENST00000856214.2:c.468+19463_468+19466del",
+        "gene_symbol": "SLC25A13",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00000856215.2",
+        "codons": "cgTATG/cg",
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "cds_end": 855,
+        "strand": -1,
+        "cadd_raw": 6.211221,
+        "impact": "HIGH",
+        "amino_acids": "RM/X",
+        "hgnc_id": "HGNC:10983",
+        "spliceai": {
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "DP_AL": -10
+        },
+        "cds_start": 852,
+        "exon": "9/19",
+        "protein_start": 284,
+        "gene_symbol": "SLC25A13",
+        "hgvsp": "ENSP00000526274.1:p.Met285ProfsTer2",
+        "hgvsc": "ENST00000856215.2:c.852_855del",
+        "gene_symbol_source": "HGNC",
+        "domains": [
+          {
+            "db": "PANTHER",
+            "name": "PTHR45678"
+          }
+        ],
+        "protein_id": "ENSP00000526274",
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "protein_end": 285,
+        "cdna_end": 1080,
+        "cdna_start": 1077
+      },
+      {
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "codons": "cgTATG/cg",
+        "transcript_id": "ENST00000856216.2",
+        "gene_id": "ENSG00000004864",
+        "cds_end": 855,
+        "strand": -1,
+        "impact": "HIGH",
+        "hgnc_id": "HGNC:10983",
+        "cds_start": 852,
+        "amino_acids": "RM/X",
+        "spliceai": {
+          "DP_AG": 7,
+          "DS_AL": 0,
+          "DS_AG": 0,
+          "DP_DG": 27,
+          "DP_AL": -10,
+          "SYMBOL": "SLC25A13",
+          "DS_DL": 0,
+          "DP_DL": -10,
+          "DS_DG": 0
+        },
+        "cadd_raw": 6.211221,
+        "exon": "9/17",
+        "protein_start": 284,
+        "hgvsp": "ENSP00000526275.1:p.Met285ProfsTer2",
+        "hgvsc": "ENST00000856216.2:c.852_855del",
+        "gene_symbol": "SLC25A13",
+        "gene_symbol_source": "HGNC",
+        "protein_id": "ENSP00000526275",
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "protein_end": 285,
+        "cdna_end": 1080,
+        "cdna_start": 1077,
+        "cadd_phred": 34
+      },
+      {
+        "protein_id": "ENSP00000526276",
+        "domains": [
+          {
+            "name": "PTHR45678",
+            "db": "PANTHER"
+          }
+        ],
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "cdna_end": 1026,
+        "cdna_start": 1023,
+        "protein_end": 267,
+        "cadd_phred": 34,
+        "hgvsp": "ENSP00000526276.1:p.Met267ProfsTer2",
+        "hgvsc": "ENST00000856217.2:c.798_801del",
+        "gene_symbol": "SLC25A13",
+        "gene_symbol_source": "HGNC",
+        "impact": "HIGH",
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10
+        },
+        "cds_start": 798,
+        "amino_acids": "RM/X",
+        "hgnc_id": "HGNC:10983",
+        "cadd_raw": 6.211221,
+        "uniparc": [
+          "UPI000226B49C"
+        ],
+        "exon": "8/17",
+        "protein_start": 266,
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "codons": "cgTATG/cg",
+        "transcript_id": "ENST00000856217.2",
+        "gene_id": "ENSG00000004864",
+        "strand": -1,
+        "cds_end": 801
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00000856218.2:c.852_855del",
+        "hgvsp": "ENSP00000526277.1:p.Met285ProfsTer2",
+        "gene_symbol": "SLC25A13",
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "protein_end": 285,
+        "cdna_end": 1080,
+        "cdna_start": 1077,
+        "cadd_phred": 34,
+        "protein_id": "ENSP00000526277",
+        "strand": -1,
+        "cds_end": 855,
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "codons": "cgTATG/cg",
+        "transcript_id": "ENST00000856218.2",
+        "gene_id": "ENSG00000004864",
+        "protein_start": 284,
+        "exon": "9/17",
+        "impact": "HIGH",
+        "amino_acids": "RM/X",
+        "hgnc_id": "HGNC:10983",
+        "cds_start": 852,
+        "spliceai": {
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_AG": 0
+        },
+        "cadd_raw": 6.211221
+      },
+      {
+        "protein_id": "ENSP00000526278",
+        "cadd_phred": 34,
+        "cdna_end": 1080,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "cdna_start": 1077,
+        "protein_end": 285,
+        "hgvsc": "ENST00000856219.2:c.852_855del",
+        "hgvsp": "ENSP00000526278.1:p.Met285ProfsTer2",
+        "gene_symbol": "SLC25A13",
+        "gene_symbol_source": "HGNC",
+        "cadd_raw": 6.211221,
+        "cds_start": 852,
+        "spliceai": {
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DP_DG": 27,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0
+        },
+        "hgnc_id": "HGNC:10983",
+        "amino_acids": "RM/X",
+        "impact": "HIGH",
+        "exon": "9/19",
+        "protein_start": 284,
+        "transcript_id": "ENST00000856219.2",
+        "codons": "cgTATG/cg",
+        "gene_id": "ENSG00000004864",
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "cds_end": 855,
+        "strand": -1
+      },
+      {
+        "protein_id": "ENSP00000526279",
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "protein_end": 267,
+        "cdna_start": 1023,
+        "cdna_end": 1026,
+        "hgvsc": "ENST00000856220.2:c.798_801del",
+        "hgvsp": "ENSP00000526279.1:p.Met267ProfsTer2",
+        "gene_symbol": "SLC25A13",
+        "gene_symbol_source": "HGNC",
+        "cadd_raw": 6.211221,
+        "hgnc_id": "HGNC:10983",
+        "spliceai": {
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_DL": 0,
+          "SYMBOL": "SLC25A13",
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "DP_AL": -10,
+          "DS_AL": 0,
+          "DP_AG": 7
+        },
+        "impact": "HIGH",
+        "amino_acids": "RM/X",
+        "cds_start": 798,
+        "protein_start": 266,
+        "exon": "8/16",
+        "uniparc": [
+          "UPI0003E6BC6F"
+        ],
+        "transcript_id": "ENST00000856220.2",
+        "codons": "cgTATG/cg",
+        "gene_id": "ENSG00000004864",
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "cds_end": 801,
+        "strand": -1
+      },
+      {
+        "strand": -1,
+        "cds_end": 855,
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00000935610.2",
+        "codons": "cgTATG/cg",
+        "biotype": "protein_coding",
+        "variant_allele": "-",
+        "exon": "9/17",
+        "protein_start": 284,
+        "uniparc": [
+          "UPI0003E5F681"
+        ],
+        "cadd_raw": 6.211221,
+        "amino_acids": "RM/X",
+        "hgnc_id": "HGNC:10983",
+        "impact": "HIGH",
+        "cds_start": 852,
+        "spliceai": {
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0,
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0
+        },
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "hgvsc": "ENST00000935610.2:c.852_855del",
+        "hgvsp": "ENSP00000605669.1:p.Met285ProfsTer2",
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "protein_end": 285,
+        "cdna_end": 1080,
+        "cdna_start": 1077,
+        "domains": [
+          {
+            "db": "PANTHER",
+            "name": "PTHR45678"
+          }
+        ],
+        "protein_id": "ENSP00000605669"
+      },
+      {
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "protein_end": 285,
+        "cdna_start": 1077,
+        "cdna_end": 1080,
+        "domains": [
+          {
+            "name": "PTHR45678",
+            "db": "PANTHER"
+          }
+        ],
+        "protein_id": "ENSP00000618456",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "hgvsp": "ENSP00000618456.1:p.Met285ProfsTer2",
+        "hgvsc": "ENST00000948397.2:c.852_855del",
+        "exon": "9/18",
+        "protein_start": 284,
+        "cadd_raw": 6.211221,
+        "cds_start": 852,
+        "hgnc_id": "HGNC:10983",
+        "impact": "HIGH",
+        "spliceai": {
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DP_DG": 27
+        },
+        "amino_acids": "RM/X",
+        "cds_end": 855,
+        "strand": -1,
+        "gene_id": "ENSG00000004864",
+        "codons": "cgTATG/cg",
+        "transcript_id": "ENST00000948397.2",
+        "variant_allele": "-",
+        "biotype": "protein_coding"
+      },
+      {
+        "strand": -1,
+        "cds_end": 761,
+        "gene_id": "ENSG00000004864",
+        "codons": "gTATGa/ga",
+        "transcript_id": "ENST00000991923.1",
+        "biotype": "nonsense_mediated_decay",
+        "variant_allele": "-",
+        "protein_start": 253,
+        "exon": "8/17",
+        "cadd_raw": 6.211221,
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10
+        },
+        "amino_acids": "V*/X",
+        "cds_start": 758,
+        "hgnc_id": "HGNC:10983",
+        "impact": "HIGH",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "hgvsp": "ENSP00000661740.1:p.Val253AspfsTer6",
+        "hgvsc": "ENST00000991923.1:c.758_761del",
+        "cadd_phred": 34,
+        "cdna_end": 972,
+        "consequence_terms": [
+          "frameshift_variant",
+          "stop_lost",
+          "NMD_transcript_variant"
+        ],
+        "cdna_start": 969,
+        "protein_end": 254,
+        "protein_id": "ENSP00000661740"
+      },
+      {
+        "consequence_terms": [
+          "frameshift_variant",
+          "NMD_transcript_variant"
+        ],
+        "cdna_start": 956,
+        "protein_end": 285,
+        "cdna_end": 959,
+        "cadd_phred": 34,
+        "protein_id": "ENSP00000661741",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "hgvsp": "ENSP00000661741.1:p.Met285ProfsTer2",
+        "hgvsc": "ENST00000991924.1:c.852_855del",
+        "uniparc": [
+          "UPI001FB0B306"
+        ],
+        "protein_start": 284,
+        "exon": "9/19",
+        "impact": "HIGH",
+        "amino_acids": "RM/X",
+        "hgnc_id": "HGNC:10983",
+        "spliceai": {
+          "DS_AG": 0,
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0,
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0
+        },
+        "cds_start": 852,
+        "cadd_raw": 6.211221,
+        "cds_end": 855,
+        "strand": -1,
+        "biotype": "nonsense_mediated_decay",
+        "variant_allele": "-",
+        "gene_id": "ENSG00000004864",
+        "codons": "cgTATG/cg",
+        "transcript_id": "ENST00000991924.1"
+      },
+      {
+        "hgvsc": "ENST00000991925.1:c.852_855del",
+        "hgvsp": "ENSP00000661742.1:p.Met285ProfsTer2",
+        "gene_symbol": "SLC25A13",
+        "gene_symbol_source": "HGNC",
+        "protein_id": "ENSP00000661742",
+        "cdna_end": 993,
+        "consequence_terms": [
+          "frameshift_variant",
+          "NMD_transcript_variant"
+        ],
+        "protein_end": 285,
+        "cdna_start": 990,
+        "cadd_phred": 34,
+        "variant_allele": "-",
+        "biotype": "nonsense_mediated_decay",
+        "codons": "cgTATG/cg",
+        "transcript_id": "ENST00000991925.1",
+        "gene_id": "ENSG00000004864",
+        "strand": -1,
+        "cds_end": 855,
+        "hgnc_id": "HGNC:10983",
+        "impact": "HIGH",
+        "spliceai": {
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0,
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0
+        },
+        "cds_start": 852,
+        "amino_acids": "RM/X",
+        "cadd_raw": 6.211221,
+        "exon": "9/18",
+        "protein_start": 284
+      },
+      {
+        "strand": -1,
+        "cds_end": 855,
+        "codons": "cgTATG/cg",
+        "transcript_id": "ENST00001025898.1",
+        "gene_id": "ENSG00000004864",
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "exon": "9/18",
+        "protein_start": 284,
+        "cadd_raw": 6.211221,
+        "amino_acids": "RM/X",
+        "cds_start": 852,
+        "spliceai": {
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_DG": 27,
+          "DP_AL": -10,
+          "DS_AG": 0
+        },
+        "hgnc_id": "HGNC:10983",
+        "impact": "HIGH",
+        "gene_symbol_source": "HGNC",
+        "hgvsc": "ENST00001025898.1:c.852_855del",
+        "hgvsp": "ENSP00000695715.1:p.Met285ProfsTer2",
+        "gene_symbol": "SLC25A13",
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "protein_end": 285,
+        "cdna_end": 1080,
+        "cdna_start": 1077,
+        "protein_id": "ENSP00000695715",
+        "domains": [
+          {
+            "name": "PTHR45678",
+            "db": "PANTHER"
+          }
+        ]
+      },
+      {
+        "cds_end": 855,
+        "strand": -1,
+        "biotype": "nonsense_mediated_decay",
+        "variant_allele": "-",
+        "codons": "cgTATG/cg",
+        "transcript_id": "ENST00001025899.1",
+        "gene_id": "ENSG00000004864",
+        "protein_start": 284,
+        "exon": "9/19",
+        "impact": "HIGH",
+        "cds_start": 852,
+        "hgnc_id": "HGNC:10983",
+        "amino_acids": "RM/X",
+        "spliceai": {
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_DL": 0,
+          "SYMBOL": "SLC25A13",
+          "DP_DG": 27,
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DS_AL": 0,
+          "DP_AG": 7
+        },
+        "cadd_raw": 6.211221,
+        "gene_symbol_source": "HGNC",
+        "hgvsp": "ENSP00000695716.1:p.Met285ProfsTer2",
+        "hgvsc": "ENST00001025899.1:c.852_855del",
+        "gene_symbol": "SLC25A13",
+        "consequence_terms": [
+          "frameshift_variant",
+          "NMD_transcript_variant"
+        ],
+        "protein_end": 285,
+        "cdna_start": 960,
+        "cdna_end": 963,
+        "cadd_phred": 34,
+        "protein_id": "ENSP00000695716"
+      },
+      {
+        "strand": -1,
+        "variant_allele": "-",
+        "biotype": "nonsense_mediated_decay",
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00001025900.1",
+        "uniparc": [
+          "UPI0000424442"
+        ],
+        "exon": "9/18",
+        "impact": "MODIFIER",
+        "spliceai": {
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0,
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0
+        },
+        "hgnc_id": "HGNC:10983",
+        "cadd_raw": 6.211221,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "hgvsc": "ENST00001025900.1:c.*514_*517del",
+        "consequence_terms": [
+          "3_prime_UTR_variant",
+          "NMD_transcript_variant"
+        ],
+        "cdna_end": 957,
+        "cdna_start": 954,
+        "cadd_phred": 34,
+        "protein_id": "ENSP00000695717"
+      },
+      {
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "cdna_start": 1077,
+        "cdna_end": 1080,
+        "protein_end": 285,
+        "protein_id": "ENSP00000781318",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "hgvsc": "ENST00001111513.1:c.852_855del",
+        "hgvsp": "ENSP00000781318.1:p.Met285ProfsTer2",
+        "exon": "9/14",
+        "protein_start": 284,
+        "uniparc": [
+          "UPI001FB0B306"
+        ],
+        "cadd_raw": 6.211221,
+        "amino_acids": "RM/X",
+        "cds_start": 852,
+        "impact": "HIGH",
+        "spliceai": {
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DP_DG": 27
+        },
+        "hgnc_id": "HGNC:10983",
+        "strand": -1,
+        "cds_end": 855,
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00001111513.1",
+        "codons": "cgTATG/cg",
+        "variant_allele": "-",
+        "biotype": "protein_coding"
+      },
+      {
+        "uniparc": [
+          "UPI0000E0ADFB"
+        ],
+        "spliceai": {
+          "SYMBOL": "SLC25A13",
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "DP_AL": -10,
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_DL": 0
+        },
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:10983",
+        "cadd_raw": 6.211221,
+        "distance": 708,
+        "strand": -1,
+        "biotype": "protein_coding",
+        "variant_allele": "-",
+        "transcript_id": "ENST00001111514.1",
+        "gene_id": "ENSG00000004864",
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "cadd_phred": 34,
+        "protein_id": "ENSP00000781319",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13"
+      },
+      {
+        "strand": -1,
+        "distance": 884,
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00001111515.1",
+        "variant_allele": "-",
+        "biotype": "nonsense_mediated_decay",
+        "cadd_raw": 6.211221,
+        "impact": "MODIFIER",
+        "spliceai": {
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_DL": 0,
+          "SYMBOL": "SLC25A13",
+          "DS_AG": 0,
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_AL": 0,
+          "DP_AG": 7
+        },
+        "hgnc_id": "HGNC:10983",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "protein_id": "ENSP00000781320"
+      },
+      {
+        "strand": -1,
+        "distance": 3310,
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00001111516.1",
+        "biotype": "protein_coding",
+        "variant_allele": "-",
+        "cadd_raw": 6.211221,
+        "impact": "MODIFIER",
+        "spliceai": {
+          "SYMBOL": "SLC25A13",
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DP_DG": 27,
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_DL": 0
+        },
+        "hgnc_id": "HGNC:10983",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "cadd_phred": 34,
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "protein_id": "ENSP00000781321"
+      },
+      {
+        "gene_symbol": "SLC25A13",
+        "gene_symbol_source": "HGNC",
+        "protein_id": "ENSP00000781322",
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "cadd_phred": 34,
+        "biotype": "nonsense_mediated_decay",
+        "variant_allele": "-",
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00001111517.1",
+        "strand": -1,
+        "distance": 3310,
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_DG": 27,
+          "DP_AL": -10,
+          "DS_AG": 0,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10
+        },
+        "hgnc_id": "HGNC:10983",
+        "impact": "MODIFIER",
+        "cadd_raw": 6.211221
+      },
+      {
+        "distance": 3326,
+        "strand": -1,
+        "biotype": "protein_coding",
+        "variant_allele": "-",
+        "transcript_id": "ENST00001111518.1",
+        "gene_id": "ENSG00000004864",
+        "spliceai": {
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10,
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "DP_AL": -10
+        },
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:10983",
+        "cadd_raw": 6.211221,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "cadd_phred": 34,
+        "protein_id": "ENSP00000781323"
+      },
+      {
+        "gene_symbol": "SLC25A13",
+        "gene_symbol_source": "HGNC",
+        "protein_id": "ENSP00000800807",
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "cadd_phred": 34,
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001131002.1",
+        "gene_id": "ENSG00000004864",
+        "distance": 3310,
+        "strand": -1,
+        "hgnc_id": "HGNC:10983",
+        "impact": "MODIFIER",
+        "spliceai": {
+          "DS_AL": 0,
+          "DP_AG": 7,
+          "SYMBOL": "SLC25A13",
+          "DS_AG": 0,
+          "DP_AL": -10,
+          "DP_DG": 27,
+          "DS_DL": 0,
+          "DS_DG": 0,
+          "DP_DL": -10
+        },
+        "cadd_raw": 6.211221
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "SLC25A13",
+        "hgvsp": "ENSP00000803781.1:p.Met285ProfsTer2",
+        "hgvsc": "ENST00001139682.1:c.852_855del",
+        "cadd_phred": 34,
+        "protein_end": 285,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "cdna_end": 1080,
+        "cdna_start": 1077,
+        "domains": [
+          {
+            "db": "PANTHER",
+            "name": "PTHR45678"
+          }
+        ],
+        "protein_id": "ENSP00000803781",
+        "strand": -1,
+        "cds_end": 855,
+        "gene_id": "ENSG00000004864",
+        "transcript_id": "ENST00001139682.1",
+        "codons": "cgTATG/cg",
+        "variant_allele": "-",
+        "biotype": "protein_coding",
+        "protein_start": 284,
+        "exon": "9/18",
+        "uniparc": [
+          "UPI0000127BC3"
+        ],
+        "cadd_raw": 6.211221,
+        "hgnc_id": "HGNC:10983",
+        "amino_acids": "RM/X",
+        "impact": "HIGH",
+        "cds_start": 852,
+        "spliceai": {
+          "DP_DG": 27,
+          "DS_AG": 0,
+          "DP_AL": -10,
+          "SYMBOL": "SLC25A13",
+          "DP_AG": 7,
+          "DS_AL": 0,
+          "DP_DL": -10,
+          "DS_DG": 0,
+          "DS_DL": 0
+        }
+      }
+    ],
+    "seq_region_name": "7",
+    "allele_string": "CATA/-",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "clin_sig": [
+          "pathogenic"
+        ],
+        "pubmed": [
+          25741868,
+          35314707,
+          20301360,
+          10369257,
+          11281457,
+          12424587,
+          17880783,
+          19470249,
+          21424115,
+          23022256,
+          35861108,
+          31607264
+        ],
+        "strand": 1,
+        "start": 96189372,
+        "frequencies": {
+          "-": {
+            "gnomadg_eas": 0.005401,
+            "sas": 0,
+            "gnomadg_sas": 0,
+            "amr": 0,
+            "gnomadg_afr": 0,
+            "gnomadg_asj": 0,
+            "gnomade_mid": 0,
+            "gnomade_fin": 0,
+            "gnomade_nfe": 0,
+            "gnomadg_remaining": 0,
+            "gnomade_amr": 0,
+            "gnomade_eas": 0.003779,
+            "gnomadg": 0.000197,
+            "gnomadg_nfe": 0,
+            "gnomadg_fin": 0,
+            "gnomadg_mid": 0,
+            "eas": 0.004,
+            "gnomade_asj": 0,
+            "afr": 0,
+            "gnomade_sas": 0,
+            "gnomadg_amr": 0.0001308,
+            "eur": 0,
+            "af": 0.0008,
+            "gnomade": 0.000106,
+            "gnomade_afr": 0,
+            "gnomadg_ami": 0,
+            "gnomade_remaining": 8.279e-05
+          }
+        },
+        "phenotype_or_disease": 1,
+        "allele_string": "CATAC/C/CATACATAC",
+        "var_synonyms": {
+          "ClinVar": [
+            "RCV005235125",
+            "RCV003417766",
+            "RCV000239614",
+            "RCV000006368",
+            "VCV000225472",
+            "RCV000344746",
+            "RCV000724667",
+            "RCV002503835",
+            "RCV002259321",
+            "RCV001272102"
+          ],
+          "OMIM": [
+            603859.0001
+          ]
+        },
+        "id": "rs80338720",
+        "end": 96189376,
+        "seq_region_name": "7"
+      }
+    ],
+    "id": "7_96189372_CATA/-",
+    "end": 96189375,
+    "most_severe_consequence": "frameshift_variant",
+    "start": 96189372,
+    "input": "7 96189372 96189375 CATA/- 1"
+  }
+]

@@ -20,7 +20,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -55,7 +54,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -90,7 +88,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -125,7 +122,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -162,16 +158,8 @@
         },
         "go_terms": [
           {
-            "identifier": "GO:0004867",
-            "name": "serine-type endopeptidase inhibitor activity",
-            "category": {
-              "code": "F",
-              "name": "molecular_function"
-            }
-          },
-          {
-            "identifier": "GO:0005615",
-            "name": "extracellular space",
+            "identifier": "GO:0005576",
+            "name": "extracellular region",
             "category": {
               "code": "C",
               "name": "cellular_component"
@@ -186,7 +174,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -225,7 +212,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -267,7 +253,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -306,7 +291,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -345,7 +329,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -384,7 +367,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -419,7 +401,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -431,7 +412,7 @@
               ],
               "representative": false,
               "model": "PF00079",
-              "score": 1.6e-123
+              "score": 6.7e-124
             }
           ]
         }
@@ -454,7 +435,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -466,7 +446,7 @@
               ],
               "representative": false,
               "model": "PS00284",
-              "score": 0
+              "score": null
             }
           ]
         }
@@ -489,7 +469,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -501,7 +480,7 @@
               ],
               "representative": true,
               "model": "PTHR11461:SF165",
-              "score": 1.7e-101,
+              "score": 2.1e-101,
               "subfamily": {
                 "accession": "PTHR11461:SF165",
                 "name": "ALPHA-1-ANTITRYPSIN"
@@ -528,7 +507,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -563,7 +541,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [

@@ -1,0 +1,31 @@
+{
+  "_about": "Residues whose role is established by experiments but that UniProt does not annotate as a binding or active site. Used for PM1. Positions are in the numbering of the MANE Select protein. Every entry needs a citation. 'basis' says whether the experiment was done on this protein or on a close homologue. 'tolerated' lists substitutions shown to keep function, for which PM1 is not applied.",
+  "genes": {
+    "ABCB4": [
+      {
+        "residues": [403, 1043],
+        "name": "A-loop tyrosine that stacks against the adenine ring of ATP",
+        "basis": "homology with ABCB1 (P-glycoprotein) Tyr401 and Tyr1044, where another aromatic residue preserves function",
+        "tolerated": ["F", "W"],
+        "source": "Kim et al. 2006, PMID 16768456"
+      }
+    ],
+    "ABCB11": [
+      {
+        "residues": [429, 1087],
+        "name": "A-loop tyrosine that stacks against the adenine ring of ATP",
+        "basis": "homology with ABCB1 (P-glycoprotein) Tyr401 and Tyr1044, where another aromatic residue preserves function",
+        "tolerated": ["F", "W"],
+        "source": "Kim et al. 2006, PMID 16768456"
+      }
+    ],
+    "ATP7B": [
+      {
+        "residues": [1064, 1069],
+        "name": "invariant residue of the ATP-binding N-domain",
+        "basis": "measured on the ATP7B N-domain",
+        "source": "Morgan et al. 2004, PMID 15205462"
+      }
+    ]
+  }
+}

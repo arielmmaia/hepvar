@@ -1,60 +1,64 @@
-"""In-memory job registry. `job.events` is the single source of truth — every SSE
-client iterates that list using its own cursor. We do NOT use a queue: doing so
-caused every event to be yielded twice to a client that connected after the
-events were already in `job.events` (once from the snapshot replay, once from
-the queue), producing a visible loop in the streamed reasoning text."""
+"""Analyses held in memory. They are lost when the server restarts.
+
+`job.events` is the only record of progress: each browser reads it with its own cursor, so
+a late or reconnecting browser sees every event exactly once.
+"""
 from __future__ import annotations
 
 import asyncio
-import time
 import uuid
 from dataclasses import dataclass, field
-from typing import Any
+
+from fastapi import HTTPException
+
+
+MAX_JOBS = 100  # the oldest finished ones are dropped first
 
 
 @dataclass
 class Job:
     id: str
-    variant: dict
     events: list[dict] = field(default_factory=list)
-    new_event: asyncio.Event = field(default_factory=asyncio.Event)
+    changed: asyncio.Event = field(default_factory=asyncio.Event)
+    finished: bool = False
     report: dict | None = None
-    started_at: float = field(default_factory=time.time)
-    finished_at: float | None = None
-    error: str | None = None
-    chat_history: list[dict] = field(default_factory=list)
-    # Audience-mode translations cache. Shape:
-    #   translations[mode]["synthesis"] = "..."
-    #   translations[mode]["cards"][card_name] = "..."
-    # Populated by /api/jobs/{id}/translate; read by the same endpoint to skip
-    # re-running Opus when the user toggles back to a previously-visited mode.
-    translations: dict[str, dict] = field(default_factory=dict)
+    # Rewrites already paid for: (mode, card or None for the whole report) -> text
+    rewrites: dict[tuple[str, str | None], str] = field(default_factory=dict)
+
+    def _wake(self) -> None:
+        # Readers wait on the event they saw before they looked, so none is missed.
+        previous, self.changed = self.changed, asyncio.Event()
+        previous.set()
+
+    async def emit(self, event: dict) -> None:
+        self.events.append(event)
+        self._wake()
+
+    def finish(self) -> None:
+        self.finished = True
+        self._wake()
 
 
 _jobs: dict[str, Job] = {}
 
 
-def create_job(variant: dict) -> Job:
-    job_id = uuid.uuid4().hex[:12]
-    job = Job(id=job_id, variant=variant)
-    _jobs[job_id] = job
+def create_job() -> Job:
+    for old in [j.id for j in _jobs.values() if j.finished][: max(0, len(_jobs) - MAX_JOBS + 1)]:
+        del _jobs[old]
+    job = Job(id=uuid.uuid4().hex)
+    _jobs[job.id] = job
     return job
 
 
-def get_job(job_id: str) -> Job | None:
-    return _jobs.get(job_id)
+def require_job(job_id: str) -> Job:
+    job = _jobs.get(job_id)
+    if job is None:
+        raise HTTPException(404, "This analysis is no longer available. HepVar keeps analyses only while it is running.")
+    return job
 
 
-def make_emitter(job: Job):
-    async def emit(event: dict[str, Any]) -> None:
-        job.events.append(event)
-        # Wake every active stream waiting for new events.
-        job.new_event.set()
-        job.new_event.clear()
-    return emit
-
-
-async def close_job(job: Job) -> None:
-    job.finished_at = time.time()
-    job.new_event.set()
-    job.new_event.clear()
+def require_report(job_id: str) -> tuple[Job, dict]:
+    job = require_job(job_id)
+    if job.report is None:
+        raise HTTPException(425, "The report is not ready yet.")
+    return job, job.report

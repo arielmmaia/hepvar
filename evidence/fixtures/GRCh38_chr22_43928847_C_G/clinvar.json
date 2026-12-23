@@ -1,12 +1,18 @@
 {
-  "clinical_significance": "Conflicting classifications of pathogenicity; risk factor",
-  "review_status": "criteria provided, conflicting classifications",
-  "star_rating": null,
-  "conditions": [
-    "NAFLD1",
-    "Hepatic steatosis",
-    "not provided"
-  ],
-  "last_evaluated": "2024/05/07 00:00",
-  "accession": "VCV000341932"
+  "records": [
+    {
+      "accession": "VCV000341932",
+      "title": "NM_025225.3(PNPLA3):c.444C>G (p.Ile148Met)",
+      "significance": "Conflicting classifications of pathogenicity; risk factor",
+      "review_status": "criteria provided, conflicting classifications",
+      "last_evaluated": "2024-05-07",
+      "conditions": [
+        "NAFLD1",
+        "Steatohepatitis"
+      ],
+      "spdis": [
+        "NC_000022.11:43928846:C:G"
+      ]
+    }
+  ]
 }

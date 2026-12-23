@@ -1,6 +1,6 @@
 {
   "count": 22,
-  "next": "https://www.ebi.ac.uk/interpro/api/entry/all/protein/UniProt/Q30201?cursor=source%7Cs%7Csm00407",
+  "next": null,
   "previous": null,
   "results": [
     {
@@ -20,7 +20,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -55,7 +54,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -90,7 +88,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -129,7 +126,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -204,7 +200,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -246,7 +241,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -285,7 +279,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -325,7 +318,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -364,7 +356,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -403,7 +394,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -442,7 +432,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -481,7 +470,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -520,7 +508,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -555,7 +542,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -590,7 +576,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -602,7 +587,7 @@
               ],
               "representative": false,
               "model": "PF07654",
-              "score": 4.1e-10
+              "score": 4e-10
             }
           ]
         }
@@ -625,7 +610,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -637,7 +621,7 @@
               ],
               "representative": false,
               "model": "PR01638",
-              "score": 0.00524
+              "score": 21.89
             },
             {
               "fragments": [
@@ -649,7 +633,7 @@
               ],
               "representative": false,
               "model": "PR01638",
-              "score": 6.25e-06
+              "score": 43.91
             },
             {
               "fragments": [
@@ -661,7 +645,7 @@
               ],
               "representative": false,
               "model": "PR01638",
-              "score": 3.14e-06
+              "score": 40.09
             },
             {
               "fragments": [
@@ -673,7 +657,7 @@
               ],
               "representative": false,
               "model": "PR01638",
-              "score": 1.99e-05
+              "score": 48.31
             }
           ]
         }
@@ -696,7 +680,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -708,7 +691,7 @@
               ],
               "representative": false,
               "model": "PS00290",
-              "score": 0
+              "score": null
             }
           ]
         }
@@ -731,7 +714,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -743,7 +725,7 @@
               ],
               "representative": false,
               "model": "PS50835",
-              "score": 0
+              "score": null
             }
           ]
         }
@@ -766,7 +748,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -778,7 +759,7 @@
               ],
               "representative": true,
               "model": "PTHR16675:SF172",
-              "score": 4.5e-92,
+              "score": 5.7e-92,
               "subfamily": {
                 "accession": "PTHR16675:SF172",
                 "name": "HEREDITARY HEMOCHROMATOSIS PROTEIN"
@@ -805,7 +786,6 @@
           "source_database": "reviewed",
           "organism": "9606",
           "in_alphafold": true,
-          "in_bfvd": false,
           "entry_protein_locations": [
             {
               "fragments": [
@@ -818,6 +798,74 @@
               "representative": false,
               "model": "SM00407",
               "score": 8.4e-14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SSF48726",
+        "name": "Immunoglobulin",
+        "source_database": "ssf",
+        "type": "homologous_superfamily",
+        "integrated": "IPR036179",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q30201",
+          "protein_length": 348,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 210,
+                  "end": 299,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0048800",
+              "score": 1.96e-27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SSF54452",
+        "name": "MHC antigen-recognition domain",
+        "source_database": "ssf",
+        "type": "homologous_superfamily",
+        "integrated": "IPR011162",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "q30201",
+          "protein_length": 348,
+          "source_database": "reviewed",
+          "organism": "9606",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 27,
+                  "end": 202,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0051534",
+              "score": 3.58e-57
             }
           ]
         }

@@ -1,0 +1,418 @@
+{
+  "hits": [
+    {
+      "pmid": "42069732",
+      "doi": "10.1038/s41598-026-49993-z",
+      "title": "Interpreting rare missense variants in ABCB4 using ACMG recommended in silico tools, bespoke prediction algorithm Vasor and AlphaMissense.",
+      "journal": "Scientific reports",
+      "year": 2026,
+      "abstract": "Intrahepatic Cholestasis of Pregnancy (ICP) is the most common pregnancy-related liver disorder. ABCB4 heterozygous variants are implicated in ICP, but interpretation of rare variants remains challenging, leading to many variants of uncertain significance. This study compares predictions from multiple in silico tools on nine heterozygous missense variants identified in women with ICP. Using the Genomics England Research Environment, 253 women with ICP and whole-genome sequencing data were analysed. Variants with minor allele frequency < 0.05 were filtered, and nine rare missense variants were assessed using SIFT, PolyPhen, CADD, Vasor (ABCB4-specific), and AlphaMissense. Only 44% (4/9) of variants had consistent classification across all tools. Published functional studies often conflicted with predictions. For example, T175A showed no detectable effect in HepG2/HEK293 cells but was classified as likely pathogenic by Vasor and benign by AlphaMissense. Similarly, N510S impacted protein stability functionally and was deemed likely pathogenic by Vasor but benign by AlphaMissense. In silico tools show conflicting predictions for ABCB4 rare variants, highlighting the difficulty of classification without functional or segregation data as well as the heavy reliance on computational predictions.",
+      "language": "en",
+      "relevance_score": 14.0,
+      "matched_aliases": [
+        "ABCB4 AND \"T175A\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": true
+    },
+    {
+      "pmid": "26474921",
+      "doi": "10.1002/hep.28300",
+      "title": "A functional classification of ABCB4 variations causing progressive familial intrahepatic cholestasis type 3.",
+      "journal": "Hepatology (Baltimore, Md.)",
+      "year": 2016,
+      "abstract": "Unlabelled Progressive familial intrahepatic cholestasis type 3 is caused by biallelic variations of ABCB4, most often (\u226570%) missense. In this study, we examined the effects of 12 missense variations identified in progressive familial intrahepatic cholestasis type 3 patients. We classified these variations on the basis of the defects thus identified and explored potential rescue of trafficking-defective mutants by pharmacological means. Variations were reproduced in the ABCB4 complementary DNA and the mutants, thus obtained, expressed in HepG2 and HEK293 cells. Three mutants were either fully (I541F and L556R) or largely (Q855L) retained in the endoplasmic reticulum, in an immature form. Rescue of the defect, i.e., increase in the mature form at the bile canaliculi, was obtained by cell treatments with cyclosporin A or C and, to a lesser extent, B, D, or H. Five mutations with little or no effect on ABCB4 expression at the bile canaliculi caused a decrease (F357L, T775M, and G954S) or almost absence (S346I and P726L) of phosphatidylcholine secretion. Two mutants (T424A and N510S) were normally processed and expressed at the bile canaliculi, but their stability was reduced. We found no defect of the T175A mutant or of R652G, previously described as a polymorphism. In patients, the most severe phenotypes appreciated by the duration of transplant-free survival were caused by ABCB4 variants that were markedly retained in the endoplasmic reticulum and expressed in a homozygous status. Conclusion ABCB4 variations can be classified as follows: nonsense variations (I) and, on the basis of current findings, missense variations that primarily affect the maturation (II), activity (III), or stability (IV) of the protein or have no detectable effect (V); this classification provides a strong basis for the development of genotype-based therapies.",
+      "language": "en",
+      "relevance_score": 13.5,
+      "matched_aliases": [
+        "ABCB4 AND \"T175A\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": true
+    },
+    {
+      "pmid": "26153658",
+      "doi": "10.1111/liv.12910",
+      "title": "Heterozygous ABCB4 mutations in children with cholestatic liver disease.",
+      "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+      "year": 2016,
+      "abstract": "Background & aims Monoallelic defects in ABCB4, which encodes the canalicular floppase for phosphatidylcholine MDR3, have been encountered in association with a variety of hepatobiliary disorders, particularly in adult subjects. In this study, we examined the presence of heterozygous ABCB4 variants in a cohort of children with chronic cholestasis and assessed the pathogenicity of the missense changes identified. Methods Sixty-seven children with chronic liver dysfunction were studied by the sequencing of ABCB4 and multiplex ligation-dependent probe amplification analysis. The molecular defects arising from missense variants were analysed in MDCK-II and AD-293 cells. Results Defects in a single allele of ABCB4 were identified in nine subjects. They included one small insertion (p.I1242Nfs), one nonsense mutation (p.R144X) and six missense changes (p.T175A, p.G228R, p.A250T, p.S320F, p.P352L and p.A934T). In four children, these defects in ABCB4 co-existed with various medical conditions. In vitro phenotyping of the six missense variants revealed that four (T175A, G228R, S320F and A934T) led to reduced MDR3 protein levels. Two mutations (G228R and A934T) resulted in trapping of the protein in the endoplasmic reticulum. Phosphatidylcholine efflux activity was decreased to 56-18% of reference levels for MDR3 mutants T175A, A250T and S320F. The G228R, P352L and A934T mutants were found to be non-functional. Conclusions These results illustrate the varying effects of ABCB4 missense mutations and suggest that even a modest reduction in MDR3 activity may contribute or predispose to the onset of cholestatic liver disease in the paediatric age.",
+      "language": "en",
+      "relevance_score": 11.5,
+      "matched_aliases": [
+        "ABCB4 AND \"T175A\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "28924228",
+      "doi": "10.1038/s41598-017-11626-x",
+      "title": "An expanded role for heterozygous mutations of ABCB4, ABCB11, ATP8B1, ABCC2 and TJP2 in intrahepatic cholestasis of pregnancy.",
+      "journal": "Scientific reports",
+      "year": 2017,
+      "abstract": "Intrahepatic cholestasis of pregnancy (ICP) affects 1/140 UK pregnancies; with pruritus, hepatic impairment and elevated serum bile acids. Severe disease is complicated by spontaneous preterm delivery and stillbirth. Previous studies have reported mutations in hepatocellular transporters (ABCB4, ABCB11). High throughput sequencing in 147 patients was performed in the transporters ABCB4, ABCB11, ATP8B1, ABCC2 and tight junction protein 2 (TJP2). Twenty-six potentially damaging variants were identified with the following predicted protein changes: Twelve ABCB4 mutations - Arg47Gln, Met113Val, Glu161Gly, Thr175Ala, Glu528Glyfs*6, Arg590Gln, Ala601Ser, Glu884Ter, Gly722Ala, Tyr775Met (x2), Trp854Ter. Four potential ABCB11 mutations - Glu297Gly (x3) and a donor splice site mutation (intron 19). Five potential ATP8B1 mutations - Asn45Thr (x3), and two others, Glu114Gln and Lys203Glu. Two ABCC2 mutations - Glu1352Ala and a duplication (exons 24 and 25). Three potential mutations were identified in TJP2; Thr62Met (x2) and Thr626Ser. No patient harboured more than one mutation. All were heterozygous. An additional 545 cases were screened for the potential recurrent mutations of ATP8B1 (Asn45Thr) and TJP2 (Thr62Met) identifying three further occurrences of Asn45Thr. This study has expanded known mutations in ABCB4 and ABCB11 and identified roles in ICP for mutations in ATP8B1 and ABCC2. Possible novel mutations in TJP2 were also discovered.",
+      "language": "en",
+      "relevance_score": 11.5,
+      "matched_aliases": [
+        "ABCB4 AND \"Thr175Ala\"",
+        "ABCB4 AND \"c.523A>G\"",
+        "rs58238559"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "25888430",
+      "doi": "10.1186/s12863-015-0177-0",
+      "title": "Exome sequencing of a family with lone, autosomal dominant atrial flutter identifies a rare variation in ABCB4 significantly enriched in cases.",
+      "journal": "BMC genetics",
+      "year": 2015,
+      "abstract": "Background Lone atrial flutter (AFL) and atrial fibrillation (AF) are common and sometimes consequential cardiac conduction disorders with a strong heritability, as underlined by recent genome-wide association studies that identified genetic modifiers. Follow-up family-based genetic analysis also identified Mendelian transmission of disease alleles. Three affected members were exome-sequenced for the identification of potential causative mutations, which were subsequently validated by direct sequencing in the other 3 affected members. Taqman assay was then used to confirm the role of any mutation in an independent population of sporadic lone AFL/AF cases. Results The family cluster analysis provided evidence of genetic inheritance of AFL in the family via autosomal dominant transmission. The exome-sequencing of 3 family members identified 7 potential mutations: of these, rs58238559, a rare missense genetic variant in the ATP-binding cassette sub-family B, member 4 (ABCB4) gene was carried by all affected members. Further analysis of 82 subjects with sporadic lone AF, 63 subjects with sporadic lone AFL, and 673 controls revealed that the allele frequency for this variation was significantly higher in cases than in the controls (0.05 vs. 0.01; OR = 3.73; 95% CI = 1.16-11.49; P = 0.013). Conclusions rs58238559 in ABCB4 is a rare missense variant with a significant effect on the development of AFL/AF.",
+      "language": "en",
+      "relevance_score": 11.5,
+      "matched_aliases": [
+        "ABCB4 AND \"Thr175Ala\"",
+        "rs58238559"
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "20163776",
+      "doi": "10.14712/fb2010056010009",
+      "title": "Role of common canalicular transporter gene variations in aetiology of idiopathic gallstones in childhood.",
+      "journal": "Folia biologica",
+      "year": 2010,
+      "abstract": "Variations in genes encoding canalicular transportes, for biliary lipids may affect concentrations of biliary lipids in bile and promote cholesterol crystallization and gallstone formation. In our study we investigated the contribution of heterozygosity for common variations considered either potentially pathogenic or susceptibility alleles for cholesterol cholelithiasis in adults (c.523A>G (p.Thr175Ala) and c.1954A>G (p.Arg652Gly) in ABCB4, c.1331T>C (p.Val444Ala) in ABCB11 and c.55 G>C (p.Asp19His) in ABCG8) to the aetiology of paediatric idiopathic gallstone disease. Genotyping was performed in 35 paediatric subjects with idiopathic gallstones with positive family history for gallstones and 150 population controls. The ABCB4 variant p.Thr175Ala was found only in the controls, not in the patients. The frequency of the remaining three variant alleles and the corresponding genotypes did not differ between patients and controls. We conclude that the studied common variations in genes encoding canalicular transporters known to contribute to genetic predisposition to cholesterol gallstones in adulthood do not contribute specifically to the aetiology of paediatric idiopathic gallstones.",
+      "language": "en",
+      "relevance_score": 11.5,
+      "matched_aliases": [
+        "ABCB4 AND \"c.523A>G\"",
+        "ABCB4 AND \"Thr175Ala\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "28176361",
+      "doi": "10.1002/hep.29100",
+      "title": "The ABCB4 p.T175A variant as potential modulator of hepatic fibrosis in patients with chronic liver diseases: Looking beyond the cholestatic realm.",
+      "journal": "Hepatology (Baltimore, Md.)",
+      "year": 2017,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 11.0,
+      "matched_aliases": [
+        "ABCB4 AND \"T175A\""
+      ],
+      "mentions_variant": true,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42996793",
+      "doi": "10.1002/ccr3.73455",
+      "title": "ABCB4 Deficiency Presenting as a Pruritus-Free Continuous Spectrum From Childhood Cholestasis to Adult Cirrhosis: A Case Report.",
+      "journal": "Clinical case reports",
+      "year": 2026,
+      "abstract": "Progressive familial intrahepatic cholestasis type 3 (PFIC3) is caused by biallelic mutations in the ABCB4 gene and typically presents in childhood. However, the full phenotypic spectrum-particularly adult-onset and pruritus-free forms-remains under-recognized. We report the case of a 28-year-old male who presented with pruritus-free decompensated cirrhosis after a 10-year diagnostic delay. Genetic testing revealed compound heterozygous ABCB4 variants [c.249C>A (p.Asp83Glu) and c.1466A>G (p.Asn489Ser)], which were initially classified as variants of uncertain significance (VUS). Proactive family screening identified his asymptomatic 14-year-old sister, who carried the same genotype and exhibited significant gamma-glutamyl transferase (GGT) elevation (142.1 U/L) but no pruritus. Perfect genotype-phenotype cosegregation in the two siblings, combined with the absence of these variants in population databases (PM2 and PP1 criteria per American College of Medical Genetics and Genomics [ACMG] guidelines), provided decisive evidence for reclassifying the VUS as \"Likely Pathogenic.\" This family defines a pruritus-free continuous PFIC3 spectrum and demonstrates that systematic screening of all first-degree relatives upon proband diagnosis is essential for enabling pre-symptomatic intervention. The key learning point is that ABCB4 deficiency should be considered in adults with cryptogenic cirrhosis even without pruritus, and family screening can resolve diagnostic uncertainty while facilitating early therapy.",
+      "language": "en",
+      "relevance_score": 5.0,
+      "matched_aliases": [
+        "ABCB4 AND (\"PFIC3\" OR \"LPAC syndrome\" OR \"ICP\")",
+        "ABCB4 AND (\"case report\" OR mutation OR variant)",
+        "ABCB4 AND \"c.523A>G\""
+      ],
+      "mentions_variant": false,
+      "is_case_report": true,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42728079",
+      "doi": "10.1136/bcr-2025-267798",
+      "title": "Identification of a new, likely pathogenic, heterozygous ABCB4 variant causing low phospholipid-associated cholelithiasis.",
+      "journal": "BMJ case reports",
+      "year": 2026,
+      "abstract": "Low phospholipid-associated cholelithiasis (LPAC) is a cholestatic genetic disorder caused by mutations in the ABCB4 gene, which encodes the multidrug resistance protein 3 (MDR3) that is crucial for bile phospholipid transport. We report a boy in late adolescence presenting with recurrent biliary symptoms post cholecystectomy, elevated cholestatic liver enzymes and a family history of hepatobiliary and pancreatic disease. Genetic testing revealed a novel heterozygous ABCB4 variant (c.833+5G>A). Functional studies demonstrated abnormal mRNA splicing, resulting in reduced MDR3 protein expression. The same variant was also identified in the patient's mother and sister, consistent with autosomal dominant inheritance. Following treatment with ursodeoxycholic acid, the patient achieved clinical and biochemical remission. This case highlights the importance of considering rarer genetic causes, including LPAC, in young patients with symptomatic cholelithiasis, particularly when there is a suggestive family history. Early recognition and targeted therapy can significantly improve clinical outcomes.",
+      "language": "en",
+      "relevance_score": 5.0,
+      "matched_aliases": [
+        "ABCB4 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": true
+    },
+    {
+      "pmid": "35741809",
+      "doi": "10.3390/genes13061047",
+      "title": "Genetic Analysis of ABCB4 Mutations and Variants Related to the Pathogenesis and Pathophysiology of Low Phospholipid-Associated Cholelithiasis.",
+      "journal": "Genes",
+      "year": 2022,
+      "abstract": "Clinical studies have revealed that the ABCB4 gene encodes the phospholipid transporter on the canalicular membrane of hepatocytes, and its mutations and variants are the genetic basis of low phospholipid-associated cholelithiasis (LPAC), a rare type of gallstone disease caused by a single-gene mutation or variation. The main features of LPAC include a reduction or deficiency of phospholipids in bile, symptomatic cholelithiasis at <40 years of age, intrahepatic sludge and microlithiasis, mild chronic cholestasis, a high cholesterol/phospholipid ratio in bile, and recurrence of biliary symptoms after cholecystectomy. Needle-like cholesterol crystals, putatively \u201canhydrous\u201d cholesterol crystallization at low phospholipid concentrations in model and native bile, are characterized in ABCB4 knockout mice, a unique animal model for LPAC. Gallbladder bile with only trace amounts of phospholipids in these mice is supersaturated with cholesterol, with lipid composition plotting in the left two-phase zone of the ternary phase diagram, consistent with \u201canhydrous\u201d cholesterol crystallization. In this review, we summarize the molecular biology and physiological functions of ABCB4 and comprehensively discuss the latest advances in the genetic analysis of ABCB4 mutations and variations and their roles in the pathogenesis and pathophysiology of LPAC in humans, based on the results from clinical studies and mouse experiments. To date, approximately 158 distinct LPAC-causing ABCB4 mutations and variants in humans have been reported in the literature, indicating that it is a monogenic risk factor for LPAC. The elucidation of the ABCB4 function in the liver, the identification of ABCB4 mutations and variants in LPAC patients, and the exploration of gene therapy for ABCB4 deficiency in animal models can help us to better understand the cellular, molecular, and genetic mechanisms underlying the onset of the disease, and will pave the way for early diagnosis and prevention of susceptible subjects and effective intervention for LPAC in patients.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ABCB4 AND \"c.523A>G\""
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "29761167",
+      "doi": "10.1002/hep4.1149",
+      "title": "Phenotypic spectrum and diagnostic pitfalls of ABCB4 deficiency depending on age of onset.",
+      "journal": "Hepatology communications",
+      "year": 2018,
+      "abstract": "Genetic variants in the adenosine triphosphate-binding cassette subfamily B member 4 (ABCB4) gene, which encodes hepatocanalicular phosphatidylcholine floppase, can lead to different phenotypes, such as progressive familial intrahepatic cholestasis (PFIC) type 3, low phospholipid-associated cholelithiasis, and intrahepatic cholestasis of pregnancy. The aim of this multicenter project was to collect information on onset and progression of this entity in different age groups and to assess the relevance of this disease for the differential diagnosis of chronic liver disease. Clinical and laboratory data of 38 patients (17 males, 21 females, from 29 families) with homozygous or (compound) heterozygous ABCB4 mutations were retrospectively collected. For further analysis, patients were grouped according to the age at clinical diagnosis of ABCB4-associated liver disease into younger age (<18 years) or adult age (\u226518 years). All 26 patients diagnosed in childhood presented with pruritus (median age 1 year). Hepatomegaly and splenomegaly were present in 85% and 96% of these patients, respectively, followed by jaundice (62%) and portal hypertension (69%). Initial symptoms preceded diagnosis by 1 year, and 13 patients received a liver transplant (median age 6.9 years). Of note, 9 patients were misdiagnosed as biliary atresia, Alagille syndrome, or PFIC type 1. In the 12 patients with diagnosis in adulthood, the clinical phenotype was generally less severe, including intrahepatic cholestasis of pregnancy, low phospholipid-associated cholelithiasis, or (non)cirrhotic PFIC3. Conclusion: ABCB4 deficiency with onset in younger patients caused a more severe PFIC type 3 phenotype with the need for liver transplantation in half the children. Patients with milder phenotypes are often not diagnosed before adulthood. One third of the children with PFIC type 3 were initially misdiagnosed, indicating the need for better diagnostic tools and medical education. (Hepatology Communications 2018;2:504-514).",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ABCB4 AND \"c.523A>G\""
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "43150187",
+      "doi": "10.1111/liv.71004",
+      "title": "Fifteen-Year Follow-Up of a Family With ABCB4 Deficiency: Variable Manifestations and Treatment of Recurrent Pruritus.",
+      "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+      "year": 2027,
+      "abstract": "Pathogenic variants in ABCB4 cause a broad spectrum of cholestatic liver diseases, ranging from milder phenotypes in heterozygous individuals to progressive familial intrahepatic cholestasis type 3 (PFIC3) in biallelic carriers. We describe the clinical course of a child with PFIC3 and her family harbouring two independent ABCB4 variants over 15 years, including the recent use of an ileal bile acid transporter (IBAT) inhibitor. The index case, diagnosed in infancy with compound heterozygous ABCB4 variants c.286+1G>A and p.Q1181E, initially developed incomplete cirrhosis but achieved histological remission under ursodeoxycholic acid (UDCA) at 3 years of age. Over 15 years, her liver disease remained stable, although recurrent infections were associated with severe cholestatic pruritus flares in the recent past. Two second-degree relatives carrying a heterozygous splice variant ABCB4 c.286+1G>A developed distinct late-onset phenotypes, including intrahepatic cholestasis of pregnancy and LPAC syndrome, highlighting incomplete penetrance and variable expressivity. In 2025, treatment of the index patient with IBAT inhibitor (maralixibat) was followed by resolution of pruritus within days. This long-term family follow-up illustrates the variable clinical course of ABCB4-associated liver disease and the evolving therapeutic landscape of PFIC, in which the introduction of IBAT inhibitors has expanded pharmacological treatment options for patients with refractory pruritus.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ABCB4 AND (\"PFIC3\" OR \"LPAC syndrome\" OR \"ICP\")",
+        "ABCB4 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42326461",
+      "doi": "10.14309/crj.0000000000002188",
+      "title": "Recurrent Intrahepatic Hepatolithiasis Associated With Low-Phospholipid-Associated Cholelithiasis Syndrome: An Underdiagnosed Pathology.",
+      "journal": "ACG case reports journal",
+      "year": 2026,
+      "abstract": "Low-phospholipid-associated cholelithiasis (LPAC) syndrome is a rare ABCB4-related cholestatic disorder characterized by recurrent biliary symptoms and intrahepatic lithiasis. A 55-year-old woman with recurrent intrahepatic hepatolithiasis underwent multiple endoscopic retrograde cholangiopancreatographies with lithotripsy and stenting without durable stone clearance, ultimately requiring right hepatic lobectomy. Postoperative genetic testing identified a heterozygous ABCB4 variant, confirming LPAC syndrome, and ursodeoxycholic acid therapy was initiated with subsequent clinical stability. This case highlights an atypical late-onset LPAC presentation and diagnostic challenges when imaging findings are subtle. LPAC should be considered in recurrent intrahepatic stones regardless of age.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ABCB4 AND (\"PFIC3\" OR \"LPAC syndrome\" OR \"ICP\")",
+        "ABCB4 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42433971",
+      "doi": "10.14309/crj.0000000000002237",
+      "title": "Compensated Cirrhosis in a 40-Year-Old Woman With Progressive Familial Intrahepatic Cholestasis Type 3.",
+      "journal": "ACG case reports journal",
+      "year": 2026,
+      "abstract": "Progressive familial intrahepatic cholestasis type 3 (PFIC3) is caused by mutations in ABCB4 encoding canalicular phospholipid transporter multidrug resistance protein 3, causing advanced liver disease in childhood or early adulthood. We describe a 40-year-old woman with PFIC3 with a relatively indolent disease course. She first presented in childhood with pruritus, with episodes precipitated by estrogen exposure and pregnancy. Genetic testing confirmed compound heterozygous ABCB4 variants. She has well-preserved synthetic function with slow progression to cirrhosis at the age of 40 years. Immunohistochemistry demonstrated canalicular multidrug resistance protein 3 staining. This case illustrates the phenotypic heterogeneity of PFIC3 and highlights delayed disease progression.",
+      "language": "en",
+      "relevance_score": 2.99,
+      "matched_aliases": [
+        "ABCB4 AND (\"PFIC3\" OR \"LPAC syndrome\" OR \"ICP\")",
+        "ABCB4 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42829525",
+      "doi": "10.1002/ccr3.73591",
+      "title": "Low Phospholipid-Associated Cholelithiasis in a Mother-Son Pair Associated With a Novel ABCB4 Frameshift Variant.",
+      "journal": "Clinical case reports",
+      "year": 2026,
+      "abstract": "Low phospholipid-associated cholelithiasis (LPAC) syndrome is a rare inherited disorder caused by ABCB4 mutations with heterogeneous manifestations. We describe two LPAC cases in a mother-son pair, detailing their clinical presentations, diagnostic evaluations, and management. A novel ABCB4 frameshift variant (c.715_716insTT; p.Ser239PhefsTer9) was identified, expanding the genetic spectrum of LPAC syndrome.",
+      "language": "en",
+      "relevance_score": 2.76,
+      "matched_aliases": [
+        "ABCB4 AND (\"PFIC3\" OR \"LPAC syndrome\" OR \"ICP\")",
+        "ABCB4 AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "17562004",
+      "doi": "10.1186/1750-1172-2-29",
+      "title": "Low phospholipid associated cholelithiasis: association with mutation in the MDR3/ABCB4 gene.",
+      "journal": "Orphanet journal of rare diseases",
+      "year": 2007,
+      "abstract": "Low phospholipid-associated cholelithiasis (LPAC) is characterized by the association of ABCB4 mutations and low biliary phospholipid concentration with symptomatic and recurring cholelithiasis. This syndrome is infrequent and corresponds to a peculiar small subgroup of patients with symptomatic gallstone disease. The patients with the LPAC syndrome present typically with the following main features: age less than 40 years at onset of symptoms, recurrence of biliary symptoms after cholecystectomy, intrahepatic hyperechoic foci or sludge or microlithiasis along the biliary tree. Defect in ABCB4 function causes the production of bile with low phospholipid content, increased lithogenicity and high detergent properties leading to bile duct luminal membrane injuries and resulting in cholestasis with increased serum gamma-glutamyltransferase (GGT) activity. Intrahepatic gallstones may be evidenced by ultrasonography (US), computing tomography (CT) abdominal scan or magnetic resonance cholangiopancreatography, intrahepatic hyperechogenic foci along the biliary tree may be evidenced by US, and hepatic bile composition (phospholipids) may be determined by duodenoscopy. In all cases where the ABCB4 genotyping confirms the diagnosis of LPAC syndrome in young adults, long-term curative or prophylactic therapy with ursodeoxycholic acid (UDCA) should be initiated early to prevent the occurrence or recurrence of the syndrome and its complications. Cholecystectomy is indicated in the case of symptomatic gallstones. Biliary drainage or partial hepatectomy may be indicated in the case of symptomatic intrahepatic bile duct dilatations filled with gallstones. Patients with end-stage liver disease may be candidates for liver transplantation.",
+      "language": "en",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "ABCB4 AND \"Thr175Ala\""
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "24914347",
+      "doi": "10.3748/wjg.v20.i19.5867",
+      "title": "ABCB4 mutations underlie hormonal cholestasis but not pediatric idiopathic gallstones.",
+      "journal": "World journal of gastroenterology",
+      "year": 2014,
+      "abstract": "Aim To investigate the contribution of ABCB4 mutations to pediatric idiopathic gallstone disease and the potential of hormonal contraceptives to prompt clinical manifestations of multidrug resistance protein 3 deficiency. Methods Mutational analysis of ABCB4, screening for copy number variations by multiplex ligation-dependent probe amplification, genotyping for low expression allele c.1331T>C of ABCB11 and genotyping for variation c.55G>C in ABCG8 previously associated with cholesterol gallstones in adults was performed in 35 pediatric subjects with idiopathic gallstones who fulfilled the clinical criteria for low phospholipid-associated cholelithiasis syndrome (LPAC, OMIM #600803) and in 5 young females with suspected LPAC and their families (5 probands, 15 additional family members). The probands came to medical attention for contraceptive-associated intrahepatic cholestasis. Results A possibly pathogenic variant of ABCB4 was found only in one of the 35 pediatric subjects with idiopathic cholesterol gallstones whereas 15 members of the studied 5 LPAC kindreds were confirmed and another one was highly suspected to carry predictably pathogenic mutations in ABCB4. Among these 16, however, none developed gallstones in childhood. In 5 index patients, all young females carrying at least one pathogenic mutation in one allele of ABCB4, manifestation of LPAC as intrahepatic cholestasis with elevated serum activity of gamma-glutamyltransferase was induced by hormonal contraceptives. Variants ABCB11 c.1331T>C and ABCG8 c.55G>C were not significantly overrepresented in the 35 examined patients with suspect LPAC. Conclusion Clinical criteria for LPAC syndrome caused by mutations in ABCB4 cannot be applied to pediatric patients with idiopathic gallstones. Sexual immaturity even prevents manifestation of LPAC.",
+      "language": "en",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "ABCB4 AND \"c.523A>G\"",
+        "rs58238559"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "19748751",
+      "doi": "10.1016/j.gcb.2009.07.016",
+      "title": "[Right upper quadrant abdominal pain and fever. Genetic phospholipid deficiency].",
+      "journal": "Gastroenterologie clinique et biologique",
+      "year": 2009,
+      "abstract": "A 35-year-old woman is referred for right upper quadrant abdominal pain and fever. She had a cholecystectomy for gallstones 4 years previously. An aunt has also had a cholecystectomy. Abdominal ultrasound examination shows numerous hyperechoic foci within the liver and some \"comet tail\" artifacts. Because of her age (less than 40), the recurrence of biliary symptoms after cholecystectomy, her family history and the intrahepatic hyperechoic foci, the diagnosis of low phospholipid-associated cholelithiasis (LPAC) syndrome is suspected and confirmed by the demonstration of a point mutation of the ABCB4 gene. Therapy by ursodeoxycholic acid (AUDC) is started. Symptoms improve and they disappear completely within a few weeks. The cause, pathophysiology, diagnosis and treatment are reviewed.",
+      "language": "fr",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "ABCB4 AND LANG:fre"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "19753442",
+      "doi": "10.1590/s0325-00752009000400012",
+      "title": "[Genetic cholestasis].",
+      "journal": "Archivos argentinos de pediatria",
+      "year": 2009,
+      "abstract": "During the last 11 years, advances in molecular genetics have changed our approach to children with intrahepatic cholestasis. Progress in identification of mutated genes now allows genetic diagnosis for several forms of cholestasis previously grouped into PFIC (progressive familial intrahepatic cholestasis). Three distinct forms: PFIC1, PFIC2, and PFIC3 are the result of mutations in the ATP8B1, ABCB11, and ABCB4 genes. The diagnosis is supported on clinical, biochemical and histological features. The therapeutic goals in theses diseases are alleviate symptoms and improve quality of life. Inborn errors of bile acid synthesis represent a subset of familial intrahepatic cholestasis. Replacement therapy with ursodeoxycholic acid and cholic acid avoids progression of the liver injury.",
+      "language": "es",
+      "relevance_score": 2.49,
+      "matched_aliases": [
+        "ABCB4 AND LANG:spa"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "21167428",
+      "doi": "10.1016/j.annpat.2010.08.025",
+      "title": "[Liver disease associated with hereditary defects of hepatobiliary transporters].",
+      "journal": "Annales de pathologie",
+      "year": 2010,
+      "abstract": "The identification of biliary tranporters has enhanced our understanding of bile formation and some liver diseases. In this review, we first describe the main hepatobiliary transporters and their function. Then, some liver diseases related to mutations of biliary tranporters (FIC1/ATP8B1, BSEP/ABCB11, MDR3 /ABCB4 and MRP2/ABCC2) will be described with a focus on the pathological aspects. These diseases include progressive familial intrahepatic cholestasis (PFIC), benign recurrent intrahepatic cholestasis (BRIC), intrahepatic cholestasis of pregnancy, Dubin-Johnson's syndrome and low phospholipid associated cholelithiasis (LPAC).",
+      "language": "fr",
+      "relevance_score": 2.4,
+      "matched_aliases": [
+        "ABCB4 AND LANG:fre"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "41659993",
+      "doi": "10.14218/jcth.2025.00476",
+      "title": "ATP-binding Cassette Transporter Defects and Their Roles in Hepatic Diseases.",
+      "journal": "Journal of clinical and translational hepatology",
+      "year": 2026,
+      "abstract": "ATP-binding cassette (ABC) transporters are transmembrane proteins involved in the translocation of bilirubin, bile acids, phospholipids, and cholesterol into bile canaliculi. Mutations in particular genes encoding these transporters-including BSEP (ABCB11 gene), MDR3 (ABCB4 gene), sterolin-1 and sterolin-2 (ABCG5/8 genes), and MRP2 (ABCC2 gene)-result in a wide spectrum of liver diseases, ranging from benign conditions such as Dubin-Johnson syndrome to more severe presentations like progressive familial intrahepatic cholestasis. The severity of disease is influenced by many factors, including zygosity, mutation type, and environmental modifiers such as hormones, consanguinity, and founder effects. Homozygous and compound heterozygous mutations typically result in severe and early-onset diseases, while heterozygous single-allelic mutants generally result in milder diseases. Next-generation genetic testing has proven to have high diagnostic value and is important for prognostication. With knowledge of the underlying specific mutations, there is also potential for future targeted therapy for many severe diseases. The aim of this review is to update and discuss the hepatic diseases associated with ABC transporter mutations, the genetic and environmental effects that influence the severity of disease, typical presentations of these cholestatic hepatic diseases, diagnostic considerations, and treatment options.",
+      "language": "en",
+      "relevance_score": 2.0,
+      "matched_aliases": [
+        "ABCB4 AND \"T175A\"",
+        "ABCB4 AND (\"PFIC3\" OR \"LPAC syndrome\" OR \"ICP\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "37511794",
+      "doi": "10.3390/jpm13071180",
+      "title": "Influence of the Bile Acid Transporter Genes ABCB4, ABCB8, and ABCB11 and the Farnesoid X Receptor on the Response to Ursodeoxycholic Acid in Patients with Nonalcoholic Steatohepatitis.",
+      "journal": "Journal of personalized medicine",
+      "year": 2023,
+      "abstract": "The prevalence of NAFLD and NASH is increasing worldwide, and there is no approved medical treatment until now. Evidence has emerged that interfering with bile acid metabolism may lead to improvement in NASH. In this study, 28 patients with elevated cholestatic liver function tests (especially GGT) were screened for bile acid gene polymorphisms and treated with UDCA. All patients had a bile acid gene polymorphism in ABCB4 or ABCB11. Treatment with UDCA for 12 months significantly reduced GGT in all patients and ALT in homozygous patients. No difference in fibrosis was observed using FIb-4, NFS, and transient elastography (TE). PNPLA3 and TM6SF2 were the most common NASH-associated polymorphisms, and patients with TM6SF2 showed a significant reduction in GGT and ALT with the administration of UDCA. In conclusion, NASH patients with elevated GGT should be screened for bile acid gene polymorphisms, as UDCA therapy may improve liver function tests. However, no difference in clinical outcomes, such as progression to cirrhosis, has been observed using non-invasive tests (NITs).",
+      "language": "en",
+      "relevance_score": 2.0,
+      "matched_aliases": [
+        "ABCB4 AND \"T175A\"",
+        "rs58238559"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "37208429",
+      "doi": "10.1038/s41598-023-33391-w",
+      "title": "Rare variant contribution to cholestatic liver disease in a South Asian population in the United Kingdom.",
+      "journal": "Scientific reports",
+      "year": 2023,
+      "abstract": "This study assessed the contribution of five genes previously known to be involved in cholestatic liver disease in British Bangladeshi and Pakistani people. Five genes (ABCB4, ABCB11, ATP8B1, NR1H4, TJP2) were interrogated by exome sequencing data of 5236 volunteers. Included were non-synonymous or loss of function (LoF) variants with a minor allele frequency < 5%. Variants were filtered, and annotated to perform rare variant burden analysis, protein structure, and modelling analysis in-silico. Out of 314 non-synonymous variants, 180 fulfilled the inclusion criteria and were mostly heterozygous unless specified. 90 were novel and of those variants, 22 were considered likely pathogenic and 9 pathogenic. We identified variants in volunteers with gallstone disease (n = 31), intrahepatic cholestasis of pregnancy (ICP, n = 16), cholangiocarcinoma and cirrhosis (n = 2). Fourteen novel LoF variants were identified: 7 frameshift, 5 introduction of premature stop codon and 2 splice acceptor variants. The rare variant burden was significantly increased in ABCB11. Protein modelling demonstrated variants that appeared to likely cause significant structural alterations. This study highlights the significant genetic burden contributing to cholestatic liver disease. Novel likely pathogenic and pathogenic variants were identified addressing the underrepresentation of diverse ancestry groups in genomic research.",
+      "language": "en",
+      "relevance_score": 2.0,
+      "matched_aliases": [
+        "ABCB4 AND \"T175A\"",
+        "rs58238559"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "33384548",
+      "doi": "10.3748/wjg.v26.i47.7470",
+      "title": "Molecular overview of progressive familial intrahepatic cholestasis.",
+      "journal": "World journal of gastroenterology",
+      "year": 2020,
+      "abstract": "Cholestasis is a clinical condition resulting from the imapairment of bile flow. This condition could be caused by defects of the hepatocytes, which are responsible for the complex process of bile formation and secretion, and/or caused by defects in the secretory machinery of cholangiocytes. Several mutations and pathways that lead to cholestasis have been described. Progressive familial intrahepatic cholestasis (PFIC) is a group of rare diseases caused by autosomal recessive mutations in the genes that encode proteins expressed mainly in the apical membrane of the hepatocytes. PFIC 1, also known as Byler's disease, is caused by mutations of the ATP8B1 gene, which encodes the familial intrahepatic cholestasis 1 protein. PFIC 2 is characterized by the downregulation or absence of functional bile salt export pump (BSEP) expression via variations in the ABCB11 gene. Mutations of the ABCB4 gene result in lower expression of the multidrug resistance class 3 glycoprotein, leading to the third type of PFIC. Newer variations of this disease have been described. Loss of function of the tight junction protein 2 protein results in PFIC 4, while mutations of the NR1H4 gene, which encodes farnesoid X receptor, an important transcription factor for bile formation, cause PFIC 5. A recently described type of PFIC is associated with a mutation in the MYO5B gene, important for the trafficking of BSEP and hepatocyte membrane polarization. In this review, we provide a brief overview of the molecular mechanisms and clinical features associated with each type of PFIC based on peer reviewed journals published between 1993 and 2020.",
+      "language": "en",
+      "relevance_score": 2.0,
+      "matched_aliases": [
+        "ABCB4 AND \"T175A\""
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "35894240",
+      "doi": "10.1002/hep4.2051",
+      "title": "Clinical phenotype of adult-onset liver disease in patients with variants in ABCB4, ABCB11, and ATP8B1.",
+      "journal": "Hepatology communications",
+      "year": 2022,
+      "abstract": "Variants in ATP8B1, ABCB11, and ABCB4 underlie the most prevalent forms of progressive familial intrahepatic cholestasis. We aim to describe variants in these genes in a cohort of patients with adult-onset liver disease, and explore a genotype-phenotype correlation. Patients with onset of liver disease aged above 18 who underwent sequencing of cholestasis genes for clinical purposes over a 5-year period were identified. Bioinformatic analysis of variants was performed. Liver histology was evaluated in patients with variants. Of the 356 patients tested, at least one variant was identified in 101 (28.4%): 46 ABCB4, 35 ABCB11, and 28 ATP8B1. Patients with ABCB4 variants had chronic liver disease (71.7%) and pregnancy-associated liver dysfunction (75%), with a younger age of onset in more severe genotypes (p = 0.046). ABCB11 variants presented with pregnancy-associated liver dysfunction (82.4%) and acute/episodic cholestasis (40%), with no association between age of onset and genotype severity. ATP8B1 variants were associated with chronic liver disease (75%); however, they were commonly seen in patients with an alternate etiology of liver disease and variants were of low predicted pathogenicity. In adults with suspected genetic cholestasis, variants in cholestasis genes were frequently identified and were likely to contribute to the development of liver disease, particularly ABCB4 and ABCB11. Variants were often in heterozygous state, and they should no longer be considered recessive Mendelian traits. Sequencing cholestasis genes in selected patients with adult-onset disease should be considered, with interpretation in close collaboration with histopathologists and geneticists.",
+      "language": "en",
+      "relevance_score": 2.0,
+      "matched_aliases": [
+        "ABCB4 AND \"c.523A>G\""
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    }
+  ]
+}

@@ -1,308 +1,196 @@
 {
   "hits": [
     {
-      "pmid": "38921036",
-      "doi": "10.3390/cimb46060365",
-      "title": "Obesity as a Confounding Factor in the Diagnosis of Wilson's Disease: Case Report of Two Siblings with the Same Genotype but Different Clinical Courses.",
-      "journal": "Current issues in molecular biology",
-      "year": 2024,
-      "abstract": "Wilson's disease (WD) is a biallelic disease-causing variant in the <i>ATP7B</i> gene on chromosome 13q14.3 that results in copper accumulation in many organs, particularly the liver and brain. The phenotypic spectrum is wide and symptoms at onset can be heterogeneous. We describe two Sicilian siblings, a young man and his elder sister, both compound heterozygous for the variants c.1286-2A>G and c.2668G>A (p.Val890Met) in the <i>ATB7B</i> gene. The male patient presented with liver cirrhosis, which quickly progressed to end-stage liver disease (Child-Pugh score = C10), while his sister had moderate steatotic liver disease (SLD). Our findings highlight that SLD may not always be related to obesity in overweight patients, especially when there are other potential risk factors such as a family history of chronic liver disease, or the persistence of high transaminase despite the adoption of adequate dietary and pharmacological intervention. Screening for conditions such as WD could identify patients at risk of developing SLD and avoid delays in diagnosis. Phenotypic variability in WD is considerable; therefore, further studies are needed to identify which WD patients have a greater risk of developing SLD and determine factors that can predict the severity of the disease.",
-      "language": "it",
-      "relevance_score": 5.5,
-      "matched_aliases": [],
+      "pmid": "42638654",
+      "doi": "10.3389/fneur.2026.1855936",
+      "title": "Wilson disease associated with a novel variant in the ATP7B gene.",
+      "journal": "Frontiers in neurology",
+      "year": 2026,
+      "abstract": "Introduction Wilson disease is an autosomal recessive monogenic disorder caused by mutations in the copper-transporting P-type ATPase beta gene (ATP7B) located on human chromosome 13. This gene encodes copper-transporting P-type ATPase. This article reports a case of Wilson disease with a novel ATP7B deletion variant. Case report We report a case of Wilson disease in a Chinese female patient. Cirrhosis was detected during routine examination at the age of 24 and was accompanied by reduced serum ceruloplasmin levels. At the age of 27, she gradually developed tremors and dystonia. Brain magnetic resonance imaging (MRI) revealed abnormal signals in the basal ganglia. Genetic testing for ATP7B was performed on the patient and her family members. Results Genetic testing revealed that the patient harbored compound heterozygous variants, including a previously reported c.1543+40G>A variant and a novel c.837delT variant in exon 2, which has not been previously reported. The c.1543+40G>A variant is registered in the ClinVar database with conflicting interpretations of pathogenicity (likely pathogenic/likely benign), The c.837delT variant is predicted to result in a frameshift (p.Ile279Metfs*5), introducing a premature termination codon, and is thus likely to impair the function of the copper-transporting P-type ATPase. Conclusion We identified a novel deletion variant in a Wilson disease patient harboring compound heterozygous variants in ATP7B. This finding expands the known spectrum of pathogenic ATP7B variants.",
+      "language": "en",
+      "relevance_score": 5.0,
+      "matched_aliases": [
+        "ATP7B AND (\"Wilson disease\")",
+        "ATP7B AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
       "is_case_report": true,
       "is_functional_study": false
     },
     {
-      "pmid": "41867937",
-      "doi": "10.3389/fped.2026.1763338",
-      "title": "Case Report: Genetic testing reveals Wilson disease with familial hypertriglyceridemia in a 12-year-old boy.",
+      "pmid": "43022588",
+      "doi": "10.3389/fped.2026.1874872",
+      "title": "A case report of Wilson's disease with rare frontal lobe white matter lesions.",
       "journal": "Frontiers in pediatrics",
       "year": 2026,
-      "abstract": "Wilson disease (WD) and familial hypertriglyceridemia (FHTG) are both genetic metabolic diseases, and their comorbidity is extremely rare. This article reports a case of WD with FHTG in a 12-year-old Chinese boy. The patient was diagnosed due to elevated transaminase levels, combined with clinical manifestations, copper metabolism indexes, lipid profile analysis, and genetic testing results (pathogenic mutations of <i>ATP7B</i> and <i>APOA5</i>). The patient was treated using a copper chelating agent to lower copper levels and fibrate drugs to lower lipid levels, which resulted in improvements in his liver function and blood lipid indices. This case serves as a source of reference for the diagnosis and treatment of other similar cases. It not only reveals the potential interaction between copper metabolism disorders and lipid abnormalities, but also highlights the importance of systematic genetic testing to identify comorbid inheritance.",
+      "abstract": "Wilson's disease (WD) is an autosomal recessive disorder of copper metabolism, typically presenting with hepatic dysfunction and bilateral basal ganglia abnormalities on magnetic resonance imaging (MRI). We report an unusual pediatric case of WD in a 13-year-old boy who presented with subtle neuroregression over the course of one year and recent focal seizures. Magnetic resonance imaging revealed prominent frontal-dominant leukoencephalopathy, which initially raised suspicion for Alexander disease. Brain MRI demonstrated extensive, symmetric T2-weighted and FLAIR hyperintensities predominantly affecting the frontal white matter, with involvement extending to the basal ganglia, thalamus, and brainstem. Notable imaging findings included cystic changes within the frontal lesions and areas of restricted diffusion in the cortical and subcortical regions on diffusion-weighted imaging (DWI). The diagnosis was confirmed by the presence of Kayser-Fleischer rings, low serum ceruloplasmin levels, elevated 24-hour urinary copper excretion, and identification of a homozygous pathogenic ATP7B mutation (c.2333G > T). This case demonstrates that WD can radiologically mimic leukodystrophies, underscoring the importance of considering WD in the differential diagnosis of pediatric leukoencephalopathy-even in the absence of classic hepatic or pronounced extrapyramidal findings.",
       "language": "en",
-      "relevance_score": 4.0,
+      "relevance_score": 5.0,
       "matched_aliases": [
-        "ATP7B AND (mutation OR variant OR \"case report\" OR \"PFIC\" OR \"LPAC\")"
+        "ATP7B AND (\"case report\" OR mutation OR variant)"
       ],
+      "mentions_variant": false,
       "is_case_report": true,
       "is_functional_study": false
     },
     {
+      "pmid": "42852440",
+      "doi": "10.3389/fgene.2026.1855858",
+      "title": "Case Report: Co-occurrence of Wilson disease and tuberous sclerosis complex in a Chinese patient.",
+      "journal": "Frontiers in genetics",
+      "year": 2026,
+      "abstract": "Background Wilson disease (WD) and tuberous sclerosis complex (TSC) are rare genetic disorders with distinct pathophysiologies. Their co-occurrence has not been previously reported. When atypical clinical features emerge in a patient with an established genetic diagnosis, comprehensive reassessment, including thorough physical examination and expanded genetic testing, becomes critical. Case presentation We describe a 28-year-old Chinese woman with a confirmed diagnosis of WD who developed focal seizures after substantial clinical improvement during copper chelation therapy. Her seizures were controlled with carbamazepine (600 mg/day), but repeated attempts to withdraw carbamazepine led to seizure recurrence, prompting diagnostic reassessment. Physical examination revealed characteristic TSC stigmata, including facial angiofibromas, periungual fibromas, a shagreen patch, and hypomelanotic macules. Laboratory evaluation demonstrated markedly low serum copper (1.38 \u03bcmol/L) and ceruloplasmin (65.0 mg/L), along with elevated 24-h urinary copper excretion (218.20 \u03bcg/24 h), measured during penicillamine treatment. Imaging showed nodular liver changes, a left renal hamartomatous lesion, bilateral basal ganglia abnormalities, a probable cortical tuber, and subependymal nodules. In January 2025, whole-exome sequencing identified a homozygous pathogenic ATP7B variant (NM_000053.4: c.2333G>T; p.Arg778Leu), confirming WD, and an apparently de novo heterozygous pathogenic TSC2 frameshift variant (NM_000548.5: c.2816dup; p.Ser939ArgfsTer21). The TSC2 variant was absent in both tested parents, but biological parentage was not independently confirmed. Conclusion To our knowledge, this is the first reported case of concomitant WD and TSC. Given their distinct genetic etiologies, including a de novo TSC2 variant in this patient, the co-occurrence is most appropriately interpreted as an exceptionally rare independent dual diagnosis rather than evidence of a biological link. The case highlights diagnostic overshadowing and the importance of renewed physical examination and expanded genetic testing when the clinical course becomes atypical for an established disorder.",
+      "language": "en",
+      "relevance_score": 5.0,
+      "matched_aliases": [
+        "ATP7B AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": true,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42897454",
+      "doi": "10.1186/s12876-026-05159-9",
+      "title": "An incidental heterozygous ATP7B nonsense variant leading to a diagnostic pitfall for Wilson disease: a pediatric case report.",
+      "journal": "BMC gastroenterology",
+      "year": 2026,
+      "abstract": "Background Wilson disease (WD) is an autosomal recessive disorder caused by pathogenic variants in ATP7B, resulting in impaired copper transport and progressive copper accumulation, most prominently affecting the liver. With the growing use of genetic testing, incidental detection of ATP7B pathogenic/likely pathogenic variants in individuals without typical hepatic phenotypes can prompt overdiagnosis and unnecessary investigations. This case highlights the importance of interpreting a single heterozygous ATP7B variant in the context of phenotype and a standardized biochemical diagnostic pathway for WD. Case presentation A 13-year-old Han Chinese boy presented with recurrent brief paroxysmal attacks for > 1 year, markedly worsened over the preceding month. Episodes were triggered by rising from sitting, characterized by transient postural instability with unilateral head deviation and ipsilateral dystonic/choreiform movements, lasted ~ 10 s, and resolved spontaneously. Consciousness was preserved, with no incontinence, convulsions, or postictal symptoms. Interictal neurological examination was normal. Ambulatory EEG monitoring captured three typical attacks without epileptiform discharges or ictal EEG correlates, and brain MRI was unremarkable. A slit-lamp examination revealed no Kayser-Fleischer ring. A low serum copper level (9.43 \u00b5mol/L; reference 10.50-29.90) prompted further evaluation; genetic testing incidentally identified a heterozygous ATP7B variant (NM_000053.4:c.2851 C > T; p.Gln951Ter), reported as likely pathogenic. WD was considered. However, ceruloplasmin was normal (231.6 mg/L; reference 200.0-420.0 mg/L), ceruloplasmin oxidase activity measured by the p-phenylenediamine method was normal (0.372 OD; reference > 0.200 OD), liver biochemistry was normal (ALT 11 U/L, AST 16 U/L, GGT 14 U/L; bilirubin within reference range), and abdominal ultrasound showed a normal liver and biliary tree. Crucially, a follow-up quantitative 24-hour urinary copper test was strictly normal, and parental segregation analysis confirmed that the ATP7B variant represented a paternally inherited heterozygous state without biochemical evidence of Wilson disease, making active Wilson disease highly unlikely. Conclusions This case illustrates a critical diagnostic pitfall: incidental heterozygous ATP7B variants can trigger severe diagnostic anchoring bias. To prevent overdiagnosis, genetic findings must be subordinated to strict phenotype-driven evaluations, formal Leipzig scoring, and definitive biochemical gold standards.",
+      "language": "en",
+      "relevance_score": 5.0,
+      "matched_aliases": [
+        "ATP7B AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": true,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "43163737",
+      "doi": "10.3389/fped.2026.2060093",
+      "title": "Correction: A case report of Wilson's disease with rare frontal lobe white matter lesions.",
+      "journal": "Frontiers in pediatrics",
+      "year": 2026,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 3.5,
+      "matched_aliases": [
+        "ATP7B AND (\"Wilson disease\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": true,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "43085460",
+      "doi": "10.1016/j.clinre.2026.102972",
+      "title": "ATP7B-hepatic stellate cell axis in wilson disease: From copper-induced hepatocyte injury to fibrosis and cirrhosis.",
+      "journal": "Clinics and research in hepatology and gastroenterology",
+      "year": 2026,
+      "abstract": "Background Wilson disease results from pathogenic ATP7B variants that impair copper loading into ceruloplasmin and hepatobiliary copper excretion. Hepatic copper accumulation causes hepatocyte injury, inflammation, fibrosis, and cirrhosis, but the mechanisms linking copper stress to persistent fibrogenesis remain incompletely defined. Objective This critical review evaluates the ATP7B-hepatocyte-immune-hepatic stellate cell (HSC) axis as an integrative framework, distinguishing mechanisms directly demonstrated in Wilson disease from evidence derived from ATP7B-specific, copper-toxicity, and fibrosis models. Evidence synthesis Human Wilson disease evidence supports copper retention, mitochondrial and proteostatic injury, inflammation, matrix remodelling, and fibrosis. Wilson disease-specific experimental studies further implicate hepatocyte TGF-\u03b21, N2 neutrophil programming, Nrf2-SULT1E1-LXR dysregulation, NF-\u03baB-associated inflammation, prion-protein-mediated copper uptake, and microtubule remodelling. Indirect evidence suggests roles for direct copper effects on HSCs, mitochondrial DAMP signalling, inflammasome activation, and extracellular-vesicle communication. However, Wilson-specific evidence remains limited for YAP/TAZ, Wnt signalling, ferroptosis, cuproptosis, hepatocyte extracellular-vesicle cargo, and a direct ATP7B-to-HSC relay. Conclusions Current evidence supports a multicellular ATP7B-copper-hepatocyte-immune-HSC framework rather than a single linear ATP7B-HSC pathway. Therapeutic strategies should be stage-matched, combining restoration of copper homeostasis with control of persistent hepatocyte injury, immune activation, HSC activity, and matrix remodelling.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ATP7B AND (\"Wilson disease\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
       "pmid": null,
-      "doi": "10.21203/rs.3.rs-8649506/v1",
-      "title": "An incidental heterozygous ATP7B nonsense variant leading to a diagnostic pitfall for Wilson disease: a pediatric case report",
+      "doi": "10.64898/2026.11.16.766959",
+      "title": "Wilson disease mechanisms manipulate ATP7B activity",
       "journal": null,
       "year": 2026,
-      "abstract": "<title>Abstract</title>  <p>  <bold>Background</bold>  Wilson disease (WD) is an autosomal recessive disorder caused by pathogenic variants in ATP7B, resulting in impaired copper transport and progressive copper accumulation, most prominently affecting the liver. With the growing use of genetic testing, incidental detection of ATP7B pathogenic/likely pathogenic variants in individuals without typical hepatic phenotypes can prompt overdiagnosis and unnecessary investigations. This case highlights the importance of interpreting a single heterozygous ATP7B variant in the context of phenotype and a standardized biochemical diagnostic pathway for WD.  <bold>Case presentation</bold>  A 13-year-old boy presented with brief paroxysmal attacks for >1 year, markedly worsened over the preceding month. Episodes were triggered by rising from sitting, characterized by transient postural instability with unilateral head deviation and ipsilateral dystonic/choreiform movements, lasted ~10 seconds, and resolved spontaneously. Consciousness was preserved, with no incontinence, convulsions, or postictal symptoms. Interictal neurological examination was normal. Ambulatory EEG monitoring captured three typical attacks without epileptiform discharges or ictal EEG correlates, and brain MRI was unremarkable. A slit-lamp examination revealed no Kayser\u2013Fleischer ring. A low serum copper level (9.43 \u03bcmol/L; reference 10.50\u201329.90) prompted further evaluation; genetic testing incidentally identified a heterozygous ATP7B variant (NM_000053.4:c.2851C>T; p.Gln951Ter), reported as likely pathogenic. WD was considered. However, ceruloplasmin was normal (231.6 mg/L; reference 200.0\u2013420.0), copper oxidase was normal (0.372 OD; >0.200), liver biochemistry was normal (ALT 11 U/L, AST 16 U/L, GGT 14 U/L; bilirubin within reference range), and abdominal ultrasound showed a normal liver and biliary tree. Urinary copper was reported as not elevated (quantitative 24-h value not available). Overall, findings did not support WD.  <bold>Conclusions</bold>  This case illustrates a diagnostic pitfall: incidental heterozygous ATP7B nonsense variants may lead to anchoring bias toward WD in individuals without hepatic phenotypes. WD diagnosis should rely on integrated clinical and standardized copper-metabolism evidence, avoiding attribution based on genetics or a single biochemical abnormality alone.  </p>",
+      "abstract": "Copper is an essential cofactor for enzymes involved in diverse processes including mitochondrial respiration and the metabolism of neurotransmitters, collagen and melanin. However, its redox activity requires tight homeostatic control. The P-type ATPases ATP7A and ATP7B help deliver copper to cuproenzymes, and ATP7B mediates the excretion of excess copper into bile. Pathogenic ATP7B variants cause Wilson disease (WD), leading to copper accumulation in organs including the liver, kidney, and brain, and to disruption of copper-dependent processes. Current treatments primarily reduce systemic copper levels, while emerging gene therapies aim to restore ATP7B function. A complementary therapeutic strategy would be to rescue dysfunctional ATP7B using pharmacological chaperones, but their development is limited by an insufficient understanding of how WD variants perturb ATP7B structure and function. Here, we present a cryo-EM structure of human ATP7B reconstituted in lipid nanodiscs together with coarse-grained molecular dynamics simulations, as well as mutagenesis, functional and sequence analyses. We identify a salt bridge (E754-R969), crucial for the transition between inward- and outward-facing conformations, which is abolished by the R969Q disease variant. Additionally, we find a conserved stabilizing cholesterol-binding site severely disrupted by the WD variant W939C. Furthermore, we present new insights into the dynamics of metal binding domains 5 and 6 hinting at a copper relay mechanism in ATP7B. Together, these findings reveal lipid- and domain-mediated mechanisms of ATP7B regulation and explain how specific WD variants disrupt them, providing a structural framework for mutation-directed therapeutic strategies, including pharmacological chaperones.",
       "language": "en",
-      "relevance_score": 4.0,
+      "relevance_score": 3.0,
       "matched_aliases": [
-        "ATP7B AND (mutation OR variant OR \"case report\" OR \"PFIC\" OR \"LPAC\")"
+        "ATP7B AND (\"Wilson disease\")"
       ],
-      "is_case_report": true,
+      "mentions_variant": false,
+      "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "42032344",
-      "doi": "10.1038/s10038-026-01476-9",
-      "title": "Further delineation of KIDAR syndrome: Two new cases with novel variants, functional analysis of the variants and a comprehensive review.",
-      "journal": "Journal of human genetics",
+      "pmid": "42960203",
+      "doi": "10.1212/nxg.0000000000200421",
+      "title": "Cryptic Presentations of Neurologic Wilson Disease With ATP7B Peptide Assessments.",
+      "journal": "Neurology. Genetics",
       "year": 2026,
-      "abstract": null,
+      "abstract": "Objectives To illustrate the phenotypic variability in neurologic Wilson disease (NWD) and diagnostic value of ATP7B peptide testing in resolving WD cases. Methods We conducted a case series analysis of 3 individuals with suspected NWD. Clinical presentation, diagnostic workup including traditional biomarkers, genetic testing, and ATP7B peptide quantification by immuno-selected reaction monitoring mass spectrometry were reviewed. Results The 3 patients demonstrated diverse neurologic presentations: (1) an adult with coexisting Parkinson disease and WD, exhibiting parkinsonian features with partial response to dopaminergic therapy; (2) a child with early-onset dystonia and neuropsychiatric symptoms; and (3) an adult initially misdiagnosed with multiple sclerosis. In these cases, ATP7B peptide testing revealed either markedly reduced or undetectable levels, confirming WD. Discussion These cases emphasize the diagnostic complexity of NWD. ATP7B peptide analysis via immuno-SRM-MS provided direct evidence of ATP7B protein deficiency and confirmed variant pathogenicity demonstrating its use as a rapid, noninvasive, functionally informative diagnostic adjunct. As the assay is further validated and piloted for newborn screening, it holds promise for improving early detection and clinical outcomes in WD.",
       "language": "en",
-      "relevance_score": 4.0,
+      "relevance_score": 3.0,
       "matched_aliases": [
-        "ATP7B AND (mutation OR variant OR \"case report\" OR \"PFIC\" OR \"LPAC\")",
-        "chr13:51932119"
+        "ATP7B AND (\"Wilson disease\")"
       ],
-      "is_case_report": false,
-      "is_functional_study": true
-    },
-    {
-      "pmid": "38731230",
-      "doi": "10.3390/jcm13092701",
-      "title": "The Dawn and Advancement of the Knowledge of the Genetics of Migraine.",
-      "journal": "Journal of clinical medicine",
-      "year": 2024,
-      "abstract": "<b>Background:</b> Migraine is a prevalent episodic brain disorder known for recurrent attacks of unilateral headaches, accompanied by complaints of photophobia, phonophobia, nausea, and vomiting. Two main categories of migraine are migraine with aura (MA) and migraine without aura (MO). <b>Main body:</b> Early twin and population studies have shown a genetic basis for these disorders, and efforts have been invested since to discern the genes involved. Many techniques, including candidate-gene association studies, loci linkage studies, genome-wide association, and transcription studies, have been used for this goal. As a result, several genes were pinned with concurrent and conflicting data among studies. It is important to understand the evolution of techniques and their findings. <b>Conclusions:</b> This review provides a chronological understanding of the different techniques used from the dawn of migraine genetic investigations and the genes linked with the migraine subtypes.",
-      "language": "pt",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
+      "mentions_variant": false,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "40682316",
-      "doi": "10.1002/mds.30302",
-      "title": "Unravelling the Global Tapestry of Genetic Ataxias: Epidemiology and Genetic Testing Approaches.",
-      "journal": "Movement disorders : official journal of the Movement Disorder Society",
-      "year": 2025,
-      "abstract": "The landscape of genetic ataxias is influenced by migration, population genetics, consanguinity, and founder effects, resulting in significant regional variation. Within the expanding domain of genetic ataxias, knowledge of regional epidemiology is scarce, particularly outside of North America and Europe. Understanding the epidemiology of genetic ataxias, together with deep phenotyping and knowledge of the appropriate ancillary studies, is crucial for the development and deployment of diagnostic testing strategies. This review offers a comprehensive, data-driven overview of 2932 articles with regional epidemiological estimates and the occurrence and prevalence of 548 genes associated with ataxia across 122 countries. Regional differences in epidemiology and phenotypic spectra are highlighted, driving an approach that incorporates complementary diagnostic test results and how these may inform cost-effective, region-specific genetic testing. All data are also publicly available as an online database, the MDSGene Global Genetic Ataxia Resource, accessible at https://www.mdsgene.org/ataxia.html. A phenotype-guided, tailored, and sequential testing approach is proposed, based on regional prevalence, to assist clinicians worldwide in diagnosing individuals with presumed genetic ataxia, of which at least 45 causes are treatable. This approach is particularly important in underserved regions, but also in developed countries where health systems limit access to genetic testing, improving the cost-effectiveness and feasibility of genetic testing in these areas. Future screening studies in high-income settings should adopt a more comprehensive approach, integrating broader genetic testing that covers the full range of genetic ataxias. Capacity building for genetic screening in underserved regions, particularly in Africa, South America, and the Middle East, should be prioritized. \u00a9 2025 International Parkinson and Movement Disorder Society.",
-      "language": "pt",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
+      "pmid": "43160443",
+      "doi": "10.1016/j.jhep.2026.12.003",
+      "title": "Inferred residual function of the partner ATP7B allele is associated with age at onset and serum ceruloplasmin in Wilson disease.",
+      "journal": "Journal of hepatology",
+      "year": 2026,
+      "abstract": "Background & aims Genotype-phenotype studies of Wilson disease (WD) are contradictory. We tested whether, in carriers of a common ATP7B variant, the inferred residual function of the other (partner) allele is associated with age at onset (AAO) and serum ceruloplasmin. Methods Of 1,172 consecutive Chinese patients, 1,114 carried two pathogenic/likely pathogenic ATP7B alleles. AAO was the age at first documented symptom or biochemical abnormality. In carriers of the index allele p.R778L or p.P992L, the partner allele was ranked a priori in six ordinal categories of inferred residual function, from loss-of-function (LOF) to p.T935M, using molecular consequence and published data, not measured activity. Multivariable regression tested p.T935M carriage and the number of LOF alleles (0-2). Results Among 595 p.R778L carriers, median AAO was 11-13 years with the three most severe partner-allele categories and 24 years with p.T935M (Spearman \u03c1 = 0.243); the 283 p.P992L carriers showed the same gradient (\u03c1 = 0.342), persisting in sensitivity analyses. Carriage of p.T935M was associated with later onset (\u03b2 = +8.4 years, 95% CI 6.0-10.8) and LOF alleles with earlier onset (\u03b2 = -2.6 years per allele, 95% CI -3.7 to -1.5; one allele versus none -3.6 years). Serum ceruloplasmin, not used in the ranking, correlated positively with partner-allele category (\u03c1 = 0.363 in p.R778L carriers). The odds of a neurological rather than hepatic presentation were higher with later onset (odds ratio 1.04 per year) but not clearly related to allele class. Conclusions The inferred residual function of the partner allele is a consistent correlate of AAO, supported by serum ceruloplasmin. This allele-level framework may inform expectations in presymptomatic relatives and trial stratification, pending external validation. Impact and implications Translating a genetic diagnosis of Wilson disease into an individualized prognosis remains difficult. Most patients carry two different ATP7B variants. In 1,114 genetically confirmed Chinese patients, 72% of whom carried at least one of the two most common variants in China, p.R778L or p.P992L, we show that in these carriers the other (partner) allele is associated with age at onset: the less copper-transport function the partner allele is inferred to retain, the earlier the disease appears. Serum ceruloplasmin, which was not used to rank the alleles, was also lower when the partner allele was inferred to retain less function. The association with age at onset held in symptomatic patients and after accounting for related individuals. Partly because only a minority of patients carry the alleles associated with late onset, allele-level information explains only a small part of the variation between patients, and the association has not yet been tested outside China. For clinicians, allele-level information may help to set expectations about the timing of onset alongside biochemical monitoring. For trial designers, partner-allele category is a candidate stratification variable that should be tested prospectively.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ATP7B AND (\"Wilson disease\")"
+      ],
+      "mentions_variant": false,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "36152050",
-      "doi": "10.1007/s00415-022-11383-6",
-      "title": "The inherited cerebellar ataxias: an update.",
-      "journal": "Journal of neurology",
-      "year": 2023,
-      "abstract": "This narrative review aims at providing an update on the management of inherited cerebellar ataxias (ICAs), describing main clinical entities, genetic analysis strategies and recent therapeutic developments. Initial approach facing a patient with cerebellar ataxia requires family medical history, physical examination, exclusions of acquired causes and genetic analysis, including Next-Generation Sequencing (NGS). To guide diagnosis, several algorithms and a new genetic nomenclature for recessive cerebellar ataxias have been proposed. The challenge of NGS analysis is the identification of causative variant, trio analysis being usually the most appropriate option. Public genomic databases as well as pathogenicity prediction software facilitate the interpretation of NGS results. We also report on key clinical points for the diagnosis of the main ICAs, including Friedreich ataxia, CANVAS, polyglutamine spinocerebellar ataxias, Fragile X-associated tremor/ataxia syndrome. Rarer forms should not be neglected because of diagnostic biomarkers availability, disease-modifying treatments, or associated susceptibility to malignancy. Diagnostic difficulties arise from allelic and phenotypic heterogeneity as well as from the possibility for one gene to be associated with both dominant and recessive inheritance. To complicate the phenotype, cerebellar cognitive affective syndrome can be associated with some subtypes of cerebellar ataxia. Lastly, we describe new therapeutic leads: antisense oligonucleotides approach in polyglutamine SCAs and viral gene therapy in Friedreich ataxia. This review provides support for diagnosis, genetic counseling and therapeutic management of ICAs in clinical practice.",
-      "language": "pt",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
+      "pmid": "43146348",
+      "doi": "10.3389/fgene.2026.2041914",
+      "title": "A genetic mutation does not equate to a confirmed diagnosis-uncertainty in the interpretation of ATP7B gene variants.",
+      "journal": "Frontiers in genetics",
+      "year": 2026,
+      "abstract": "Wilson's disease (WD) is an autosomal recessive disorder caused by mutations in the ATP7B gene. Although ATP7B genetic testing is widely used for WD diagnosis, misinterpretation of sequencing reports can lead to misdiagnosis. This paper presents four cases highlighting the pitfalls of overreliance on genetic testing without comprehensive interpretation of ATP7B sequencing results, particularly when typical clinical, biochemical, and radiological findings are absent. Through a comparative analysis, three major types of analytical misinterpretation are systematically categorized genetic variants were misclassified as pathogenic mutations because insufficient evidence of pathogenicity prevented their categorization as \"Variants of Uncertain Significance\" (VUS); failure to conduct further segregation analysis resulted in misdiagnosis of WD; and neglect of non-ATP7B gene variants that can present with WD-like clinical features, such as Leukoencephalopathy with vanishing white matter (VWM) and Neurodevelopmental Disorder with Involuntary Movements (NEDIM). The conclusion emphasizes that genetic test results alone cannot serve as the sole basis for WD diagnosis without established clinical, biochemical, and radiological correlation. A rigorous diagnostic process must strictly evaluate mutation pathogenicity according to ACMG guidelines, confirm mutation origin through segregation analysis, and integrate clinical presentation, biochemical, and imaging findings to ensure diagnostic accuracy.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ATP7B AND (\"Wilson disease\")",
+        "ATP7B AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "40593689",
-      "doi": "10.1038/s41525-025-00508-1",
-      "title": "Geno4ME Study: implementation of whole genome sequencing for population screening in a large healthcare system.",
-      "journal": "NPJ genomic medicine",
-      "year": 2025,
-      "abstract": "The Genomic Medicine for Everyone (Geno4ME) study was established across the seven-state Providence Health system to enable genomics research and genome-guided care across patients' lifetimes. We included multi-lingual outreach to underrepresented groups, a novel electronic informed consent and education platform, and whole genome sequencing with clinical return of results and electronic health record integration for 78 hereditary disease genes and four pharmacogenes. Whole genome sequences were banked for research and variant reanalysis. The program provided genetic counseling, pharmacist support, and guideline-based clinical recommendations for patients and their providers. Over 30,800 potential participants were initially contacted, with 2716 consenting and 2017 having results returned (47.5% racial and ethnic minority individuals). Overall, 432 (21.4%) had test results with one or more management recommendations related to hereditary disease(s) and/or pharmacogenomics. We propose Geno4ME as a framework to integrate population health genomics into routine healthcare.",
-      "language": "es",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
+      "pmid": "43194195",
+      "doi": "10.1186/s13287-026-05400-y",
+      "title": "Organoid models for Wilson Disease: copper handling and functional validation.",
+      "journal": "Stem cell research & therapy",
+      "year": 2026,
+      "abstract": "Wilson disease (WD) results from pathogenic ATP7B variants that impair hepatic copper handling. Patient-derived organoids provide expandable systems for studying genotype-linked copper phenotypes. We compare WD organoids, organoids from related copper disorders and supporting cellular models by cellular identity and measured function. We distinguish cell survival, intracellular copper burden, ATP7B localisation, ceruloplasmin copper loading and directional biliary export as complementary readouts. Two human copper-challenge studies tested ductal or progenitor-derived liver organoids under expansion conditions. Reported findings include acute copper sensitivity and, in one study, short-term survival rescue after correction of an ATP7B frameshift. Evidence from human WD organoids remains limited in donor and genotype representation. COMMD1-deficient canine organoids provide related-disease evidence for copper accumulation, gene supplementation and transplantation feasibility. Mouse intestinal enteroids and predominantly two-dimensional hepatocyte-like cells contribute tissue-specific ATP7B and variant-specific mechanistic evidence, respectively. Mature hepatocyte copper handling and directional apical export remain to be validated in human WD liver organoids. Emerging hepatocyte and multicellular platforms offer opportunities to examine polarity, compartment connectivity and cellular interactions relevant to copper handling. Priorities include verified cell identity, culture state and polarity, compartment-resolved copper measurements with mass balance, replication across independent donors and laboratories, and benchmarking against corresponding functional readouts in tissues or animal models. These steps would strengthen mechanistic studies and preclinical comparisons of selected interventions, with clinical predictive value requiring prospective validation against patient outcomes.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ATP7B AND (\"Wilson disease\")"
+      ],
+      "mentions_variant": false,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "40080775",
-      "doi": "10.5935/1518-0557.20240102",
-      "title": "Carrier Frequency of Autosomal Recessive Diseases in a Population Attending a Human Fertility Institute in Colombia.",
-      "journal": "JBRA assisted reproduction",
-      "year": 2025,
-      "abstract": "<h4>Objective</h4>To determine the carrier frequency of X-linked and autosomal recessive diseases in patients attending a human fertility institute in Colombia.<h4>Methods</h4>This retrospective observational study included patients and gamete donors attending a Human Fertility Institute in Colombia between January 2017 and June 2023. Sociodemographic data and results of Next Generation Sequencing laboratory panels for screening of recessive disease-causing mutations were collected and analyzed.<h4>Results</h4>Data from 746 samples were analyzed; 599 (80.3%) were Colombian origin individuals and 147 (19.7%) were foreigners. At least one mutation was detected in 526 (70.5%) individuals. Of note, 893 pathogenic genetic variants were identified.The genetic variants most frequently observed in all the individuals studied were associated with the following diseases (carrier frequency): alpha thalassemia (10.5%), alpha-1 antitrypsin deficiency (10%), congenital adrenal hyperplasia due to 21-hydroxylase deficiency (9.4%), cystic fibrosis (7.3%), spinal muscular atrophy type 1 (5.6%) and Stargardt disease type 1 (5.0%). The most frequent genetic variant observed in the subgroup of Colombian origin individuals was associated with alpha-1 antitrypsin deficiency (11.3%).<h4>Conclusions</h4>Information on the frequency of recessive diseases in Colombia is limited. This pioneering carrier genetic screening identified a high percentage of carriers for at least one recessive autosomal or X-linked in the population evaluated. Screening for recessive mutations could lead to an evolution in family planning programs and a decrease in the number of patients affected by recessive disorders. Furthermore, it could become a routine test not only in cases of assisted reproduction but also in cases of natural gestation.",
-      "language": "es",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "39273284",
-      "doi": "10.3390/ijms25179335",
-      "title": "The Spectrum of Disease-Associated Alleles in Countries with a Predominantly Slavic Population.",
-      "journal": "International journal of molecular sciences",
-      "year": 2024,
-      "abstract": "There are more than 260 million people of Slavic descent worldwide, who reside mainly in Eastern Europe but also represent a noticeable share of the population in the USA and Canada. Slavic populations, particularly Eastern Slavs and some Western Slavs, demonstrate a surprisingly high degree of genetic homogeneity, and, consequently, remarkable contribution of recurrent alleles associated with hereditary diseases. Along with pan-European pathogenic variants with clearly elevated occurrence in Slavic people (e.g., <i>ATP7B</i> c.3207C>A and <i>PAH</i> c.1222C>T), there are at least 52 pan-Slavic germ-line mutations (e.g., <i>NBN</i> c.657_661del and <i>BRCA1</i> c.5266dupC) as well as several disease-predisposing alleles characteristic of the particular Slavic communities (e.g., Polish <i>SDHD</i> c.33C>A and Russian <i>ARSB</i> c.1562G>A variants). From a clinical standpoint, Slavs have some features of a huge founder population, thus providing a unique opportunity for efficient genetic studies.",
-      "language": "es",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "40452835",
-      "doi": "10.3389/fonc.2025.1565692",
-      "title": "Geographic diversity of human liver cancers mirrors global social inequalities.",
-      "journal": "Frontiers in oncology",
-      "year": 2025,
-      "abstract": "Liver cancers show high interindividual and intratumor heterogeneity. Among them, hepatocellular carcinoma (HCCs) represents approximately 90% of liver cancers, followed by intrahepatic cholangiocarcinoma (iCCA; ~10 to 15%), childhood hepatoblastoma, angiosarcoma and hemangioendothelioma (< 1%). More than 80% of HCCs arise in a backdrop of chronic inflammatory liver diseases of diverse etiologies. These underlying liver diseases are major determinants of geographic diversity of HCCs. Across the world, substantial differences in the prevalence of chronic viral hepatitides, alcohol misuse, Metabolic Disfunction-Associated Steatotic Liver Disease (MASLD) and exposure to toxic substances are frequently related to social and economic inequalities. Vulnerable populations are more frequently exposed to infections such as hepatitis B and C viruses that, combined with other risk factors, lead to both vertical and horizontal transmission and, in turn, impact on age and sex-related diversity. In this review, we describe the global landscape of risk factors leading to HCC: MASLD, chronic hepatitis B and C infections, alcohol misuse, exposure to other toxic substances and genetic predispositions. We describe their combined effects on the clinical and epidemiological features of HCCs around the globe. Clinical presentation, incidence and mortality rates of HCCs show therefore great geographic heterogeneity, which is also related to the inequalities in the gross domestic product <i>per capita</i>, the socio-demographic index, the access to health care resources and to the implementation of policies for surveillance and screening of patients at risk. Awareness of the biological and geopolitical sources of HCC diversity will hopefully lead to more efficient international cooperation in the prevention and early management of chronic liver diseases and HCC.",
-      "language": "es",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41517358",
-      "doi": "10.3390/jcm15010106",
-      "title": "Feeding-Triggered Seizures in a Newborn with &lt;i&gt;AP1S1&lt;/i&gt;-Related MEDNIK Syndrome: Expanding the Phenotype of a Hyper-Rare Disease.",
-      "journal": "Journal of clinical medicine",
-      "year": 2025,
-      "abstract": "MEDNIK syndrome (Mental Retardation, Enteropathy, Deafness, Neuropathy, Ichthyosis and Keratodermia) is a severe hyper-rare condition resulting from the biallelic variants in the <i>AP1S1</i> gene, implicated in intracellular trafficking and copper homeostasis. Only 18 affected individuals (seven <i>AP1S1</i> pathogenic variants overall) have been reported to date, with a high early lethality due to life-threatening congenital enteropathy. Seven patients have been empirically treated with zinc. Due to the paucity of literature data, little is known about the clinical course of individuals affected by MEDNIK syndrome, and the possible early association with epilepsy needs to be investigated. We present the first case of Italian origin affected by MEDNIK syndrome carrying a new homozygous <i>AP1S1</i> stop variant, presenting with congenital severe enteropathy and feeding-related seizures, thus representing an early, singular manifestation of the disease. We describe her clinical course and the zinc acetate therapeutic experience. We also reviewed the literature focusing on clinical manifestations (especially neurological), brain neuroimaging and the symptom evolution of patients with <i>AP1S1</i>-related MEDNIK syndrome and discuss possible future therapeutic attempts.",
-      "language": "it",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "38928192",
-      "doi": "10.3390/ijms25126487",
-      "title": "The Role of Copper Overload in Modulating Neuropsychiatric Symptoms.",
-      "journal": "International journal of molecular sciences",
-      "year": 2024,
-      "abstract": "Copper is a transition metal essential for growth and development and indispensable for eukaryotic life. This metal is essential to neuronal function: its deficiency, as well as its overload have been associated with multiple neurodegenerative disorders such as Alzheimer's disease and Wilson's disease and psychiatric conditions such as schizophrenia, bipolar disorder, and major depressive disorders. Copper plays a fundamental role in the development and function of the human Central Nervous System (CNS), being a cofactor of multiple enzymes that play a key role in physiology during development. In this context, we thought it would be timely to summarize data on alterations in the metabolism of copper at the CNS level that might influence the development of neuropsychiatric symptoms. We present a non-systematic review with the study selection based on the authors' judgement to offer the reader a perspective on the most significant elements of neuropsychiatric symptoms in Wilson's disease. We highlight that Wilson's disease is characterized by marked heterogeneity in clinical presentation among patients with the same mutation. This should motivate more research efforts to disentangle the role of environmental factors in modulating the expression of genetic predisposition to this disorder.",
-      "language": "it",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41008575",
-      "doi": "10.3390/biom15091268",
-      "title": "Zinc Therapy in Mild Cognitive Impairment: Cognitive Stabilization in Pharmacodynamically Responsive Patients in the ZINCAiD Trial.",
-      "journal": "Biomolecules",
-      "year": 2025,
-      "abstract": "Dysregulation contributes to Alzheimer's disease (AD) pathophysiology. Zinc therapy promotes enterocyte copper sequestration, potentially reducing systemic copper. Individual biological responses may vary.<h4>Methods</h4>ZINCAiD was a 24-week, randomized, double-blind, placebo-controlled phase II trial assessing zinc therapy in individuals with mild cognitive impairment (MCI) due to AD (EudraCT No.: 2019-000604-15; registered on 26 March 2020). Participants were randomized 2:1 to receive elemental zinc (135 mg/day for 12 weeks, then 65 mg/day) or placebo. Ceruloplasmin was measured at predefined intervals for safety monitoring, blinded to the investigators. Post hoc, \"Zinc Responders\" were defined by \u226520% reduction in ceruloplasmin at week 12. The primary cognitive endpoint was the Cognitive Composite 2 scale (CC2); secondary endpoints included MMSE and CDR-Sob.<h4>Findings</h4>Of the 48 participants randomized, 9 discontinued, primarily due to unrelated clinical deterioration; 39 had complete ceruloplasmin data. Two serious adverse events occurred in the Placebo group. Mild gastrointestinal symptoms occurred in eight participants, with only four leading to dropout. In the primary zinc vs. placebo analysis, no significant differences emerged in cognitive outcomes. A post hoc exploratory analysis stratified participants by pharmacodynamic response: 12 individuals with MCI due to AD (31%) met the criteria for \"Zinc Responder,\" defined by \u226520% reduction in serum ceruloplasmin at week 12. Only Zinc Responders maintained cognitive stability over 24 weeks, whereas the combined group of Zinc Non-Responders and placebo-treated participants showed a significant decline. For the composite cognitive score (CC2), the interaction between visit and response group was significant (<i>p</i> = 0.030), with deterioration observed only in the Non-Responder + Placebo group (\u0394 = -2.72, <i>p</i> < 0.0001 vs. -0.71, <i>p</i> = 0.35 in Responders). Similar patterns were observed for CDR-Sob (interaction <i>p</i> = 0.017) and MMSE (trend <i>p</i> = 0.09).<h4>Interpretation</h4>Zinc therapy stabilized cognition in a pharmacodynamically defined MCI subgroup. These exploratory findings suggest serum ceruloplasmin as a feasible biomarker of target engagement. Larger trials are needed for confirmation.",
-      "language": "it",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "39933775",
-      "doi": "10.15537/smj.2025.46.2.20240997",
-      "title": "Spectrum and classification of &lt;i&gt;ATP7B&lt;/i&gt; variants with clinical correlation in children with Wilson disease.",
-      "journal": "Saudi medical journal",
-      "year": 2025,
-      "abstract": "<h4>Objectives</h4>To study the spectrum and classification of <i>ATP7B</i> variants in Iraqi children with Wilson disease by direct gene sequencing with clinical correlation.<h4>Methods</h4>Fifty-five unrelated children with a clinical diagnosis of Wilson disease (WD) were recruited. Deoxyribonucleic acid was extracted from peripheral blood samples, and variants in the <i>ATP7B</i> gene were identified using next-generation sequencing.<h4>Results</h4>Seventy-six deleterious variants were detected in 97 out of 110 alleles of the <i>ATP7B</i> gene. Thirty (54.5%) patients had 2 disease-causing variants (15 homozygous and 15 compound heterozygous). Twelve (21.8%) patients had one disease-causing variant and one variant of uncertain significance (VUS) with potential pathogenicity. Thirteen (23.6%) patients were carriers of a single disease-causing variant. The most frequent variants, c.3305T>C and c.956delC, were detected in 4 alleles each, followed by c.3741-3742dupCA and c.3694A>C, which were detected in 3 alleles each. Among the 76 variants, 42 were missense, 13 were stop-gain, 9 were frameshift, 1 was an in-frame deletion, and 11 were intronic variants. Notably, the globally common variant H1069Q was not detected in this study.<h4>Conclusion</h4>The mutational spectrum of <i>ATP7B</i> in the Iraqi population is diverse, despite the high rates of consanguinity. It differs from that of neighboring countries. We provided evidence for ten VUS to be reclassified as deleterious, raising questions about the diagnostic criteria for patients with higher Leipzig scores and a single deleterious variant.",
-      "language": "fr",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "36830958",
-      "doi": "10.3390/biomedicines11020420",
-      "title": "A Century of Progress on Wilson Disease and the Enduring Challenges of Genetics, Diagnosis, and Treatment.",
-      "journal": "Biomedicines",
-      "year": 2023,
-      "abstract": "Wilson disease (WD) is a rare, inherited metabolic disorder manifested with varying clinical presentations including hepatic, neurological, psychiatric, and ophthalmological features, often in combination. Causative mutations in the <i>ATP7B</i> gene result in copper accumulation in hepatocytes and/or neurons, but clinical diagnosis remains challenging. Diagnosis is complicated by mild, non-specific presentations, mutations exerting no clear effect on protein function, and inconclusive laboratory tests, particularly regarding serum ceruloplasmin levels. As early diagnosis and effective treatment are crucial to prevent progressive damage, we report here on the establishment of a global collaboration of researchers, clinicians, and patient advocacy groups to identify and address the outstanding challenges posed by WD.",
-      "language": "fr",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "35566651",
-      "doi": "10.3390/jcm11092528",
-      "title": "Eye Involvement in Wilson's Disease: A Review of the Literature.",
-      "journal": "Journal of clinical medicine",
-      "year": 2022,
-      "abstract": "Wilson's disease (WD) is an autosomal recessive genetic disorder due to a mutation of the ATP7B gene, resulting in impaired hepatic copper excretion and accumulation in various tissues. Ocular findings are one of the hallmarks of the disease. Many ophthalmological manifestations have been described and new techniques are currently available to improve their diagnosis and to follow their evolution. We have performed a systematic PubMed search to summarize available data of the recent literature on the most frequent ophthalmological disorders associated with WD, and to discuss the newest techniques used for their detection and follow-up during treatment. In total, 49 articles were retained for this review. The most common ocular findings seen in WD patients are Kayser-Fleischer ring (KFR) and sunflower cataracts. Other ocular manifestations may involve retinal tissue, visual systems and eye mobility. Diagnosis and follow-up under decoppering treatment of these ocular findings are generally easily performed with slit-lamp examination (SLE). However, new techniques are available for the precocious detection of ocular findings due to WD and may be of great value for non-experimented ophthalmologists and non-ophthalmologists practitioners. Among those techniques, anterior segment optical coherence tomography (AS-OCT) and Scheimpflug imaging are discussed.",
-      "language": "fr",
-      "relevance_score": 3.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "35905201",
-      "doi": "10.1097/md.0000000000029313",
-      "title": "Proceedings of the 25th Annual Meeting of the Portuguese Society of Human Genetics (SPGH - Sociedade Portuguesa de Gen\u00e9tica Humana).",
-      "journal": "Medicine",
-      "year": 2022,
-      "abstract": null,
-      "language": "pt",
-      "relevance_score": 2.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": null,
-      "doi": null,
-      "title": "ABSTRACTS",
-      "journal": "Movement disorders clinical practice",
-      "year": 2025,
-      "abstract": null,
-      "language": "pt",
-      "relevance_score": 2.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": null,
-      "doi": null,
-      "title": "Abstracts from the 52nd European Society of Human Genetics (ESHG) Conference: Posters",
-      "journal": "European journal of human genetics : EJHG",
-      "year": 2019,
-      "abstract": null,
-      "language": "pt",
-      "relevance_score": 2.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "38997533",
-      "doi": "10.1007/s11606-024-08820-9",
-      "title": "Dysarthria and Weakness in a Patient with Cirrhosis.",
-      "journal": "Journal of general internal medicine",
-      "year": 2024,
-      "abstract": null,
-      "language": "es",
-      "relevance_score": 2.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "41029868",
-      "doi": "10.1186/s41043-025-01072-1",
-      "title": "Comparative management practices of Wilson disease in Californian and Italian providers.",
-      "journal": "Journal of health, population, and nutrition",
-      "year": 2025,
-      "abstract": null,
-      "language": "it",
-      "relevance_score": 2.5,
-      "matched_aliases": [],
-      "is_case_report": false,
-      "is_functional_study": false
-    },
-    {
-      "pmid": "39056015",
-      "doi": "10.3389/fpsyt.2024.1447188",
-      "title": "Editorial: Physical and medical conditions associated with autism.",
-      "journal": "Frontiers in psychiatry",
-      "year": 2024,
-      "abstract": null,
-      "language": "it",
-      "relevance_score": 2.5,
-      "matched_aliases": [],
+      "pmid": "42866034",
+      "doi": "10.3389/fimmu.2026.1930939",
+      "title": "Experimental models of hepatic injury in Wilson disease: stage-specific mechanisms and translational applications.",
+      "journal": "Frontiers in immunology",
+      "year": 2026,
+      "abstract": "Background Wilson disease (WD) is an autosomal recessive disorder of copper metabolism caused by pathogenic variants in ATP7B, with the liver being one of the earliest and most prominently affected organs. ATP7B dysfunction impairs copper incorporation into ceruloplasmin and biliary copper excretion, resulting in progressive hepatic copper accumulation and a cascade of pathological responses, including proteostasis disturbance, mitochondrial dysfunction, oxidative stress, metabolic remodeling, inflammation, and fibrogenesis. Given the dynamic progression of WD-associated liver injury from early copper dysregulation to chronic hepatitis, fibrosis, cirrhosis, and acute liver failure-like decompensation, appropriate experimental model selection is essential for mechanistic studies and therapeutic development. Methods We conducted a structured narrative review of in vivo and in vitro models of WD-associated hepatic injury, with searches updated through August 2026, and evaluated each model according to genetic fidelity, disease-stage representation, dominant mechanism, tissue complexity, and translational objective. We then developed a stage-, mechanism-, and objective-oriented model-selection framework. Results Different WD models recapitulate distinct stages and features of hepatic injury. Severe Atp7b-deficient rat models, including the LEC rat, are particularly suitable for investigating severe liver injury, mitochondrial copper toxicity, and rapid decoppering interventions. tx-j mice and early-stage Atp7b-/- mice effectively model early hepatic copper accumulation, metabolic remodeling, and epigenetic alterations. Atp7b-/- mice, tx mice, LEC survivors, and Labrador retriever copper-associated hepatitis models are valuable for studying chronic copper hepatopathy, inflammation, and fibrosis. Variant-specific models are most informative for defining mutation-level defects in ATP7B folding, trafficking, stability, or transport and for testing mutation-compatible interventions; they should not be interpreted as establishing deterministic clinical genotype-phenotype relationships. Direct ATP7B-deficient models and copper-overload reference models are treated as distinct experimental categories throughout this Review. For fibrosis research, simple copper-exposed hepatocyte or hepatic stellate cell systems are insufficient to reproduce disease complexity. Conclusions No single experimental model adequately captures the full spectrum of WD-associated hepatic injury. Model selection should be guided by the experimental question across disease stage, mechanistic hypothesis, genetic fidelity, tissue complexity, and translational objective. The most robust strategy is a tiered model-selection and validation pipeline in which genetic fidelity, tissue complexity, and therapeutic endpoint are increased as a finding moves from mechanistic discovery toward preclinical translation. WD-specific multicellular organoid and liver-on-chip systems remain a major unmet methodological need.",
+      "language": "en",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ATP7B AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
       "is_case_report": false,
       "is_functional_study": false
     },
@@ -312,31 +200,207 @@
       "title": "[Adolescent with severe liver disease and positive autoantibodies: when Wilson's disease presents as autoimmune hepatitis].",
       "journal": "Revista de gastroenterologia del Peru : organo oficial de la Sociedad de Gastroenterologia del Peru",
       "year": 2026,
-      "abstract": null,
-      "language": "sp",
-      "relevance_score": 2.5,
+      "abstract": "Wilson's disease (WD) is an autosomal recessive disorder caused by mutations in the ATP7B gene, leading to impaired copper metabolism. Its clinical presentation is heterogeneous and may mimic autoimmune hepatitis (AIH), making timely diagnosis challenging, particularly in adolescents with severe liver disease of unknown origin. A retrospective descriptive study was conducted based on the medical record review of a patient diagnosed with WD and treated at a university referral hospital. The study was approved by the institutional ethics committee (CEPSH-UFSC, approval no. 7.775.798). A 17-year-old female presented with asthenia, jaundice, and behavior changes. Laboratory findings showed positive autoantibodies, hypergammaglobulinemia, and elevated liver enzymes. Imaging studies revealed chronic liver disease with splenomegaly and Kayser-Fleischer rings. She met criteria for probable AIH and WD according to the Leipzig scoring system. Treatment with prednisone and D-penicillamine led to progressive clinical and biochemical improvement. Genetic testing confirmed compound heterozygosity in the ATP7B gene (p.Pro1273Leu/p.Thr1031Ile). Wilson's disease can mimic autoimmune hepatitis and should be considered in adolescents presenting with severe liver disease and positive autoantibodies. Early recognition and disease-specific chelating therapy are essential to prevent irreversible liver damage.",
+      "language": "es",
+      "relevance_score": 3.0,
       "matched_aliases": [
-        "ATP7B AND (mutation OR variant OR \"case report\" OR \"PFIC\" OR \"LPAC\")",
-        "chr13:51932119"
+        "ATP7B AND LANG:spa"
       ],
+      "mentions_variant": false,
       "is_case_report": false,
       "is_functional_study": false
     },
     {
-      "pmid": "41640954",
-      "doi": "10.4254/wjh.v18.i1.115037",
-      "title": "Whole-exome sequencing illuminates unexplained pediatric cholestatic liver disease.",
-      "journal": "World journal of hepatology",
+      "pmid": "30374383",
+      "doi": "10.11604/pamj.2018.30.137.15399",
+      "title": "[Kayser-Fleischer ring in Wilson's disease].",
+      "journal": "The Pan African medical journal",
+      "year": 2018,
+      "abstract": "Wilson's disease is a copper toxicosis characterized by an overload in tissue copper (mainly hepatic, cerebral and pericorneal). It is caused by ATP7B mutations which incorporate copper into ceruloplasmin in the liver and pass out excess copper into the bile. This disease can be adequately treated if diagnosed early. The challenge is to diagnose it in the early stage of liver disease, before it becomes multisystemic. We report the case of a 19-year old female patient with Wilson's disease with multisytemic involvement: mucocutaneous pallor, intermittent hand tremor, that started when she was 16 years, hepatitis complicated by ascites, neurological disorder, such as postural tremor of the arms and the legs. Ophthalmologic examination using the slit-lamp showed Kayser-Fleischer ring in both eyes (A,B) which is a copper deposit in the peripheral corneal endothelium, more precisely on the border area between the cornea and the sclera (C). Laboratory tests showed low ceruloplasmin levels (0.03 g/L), cupremy 0.4 mg/l and urinary copper excretion 11.6 \u03bcmol. Brain MRI revealed generalized signal change, gliosis and atrophy of the thalamus and of the brainstem.",
+      "language": "fr",
+      "relevance_score": 3.0,
+      "matched_aliases": [
+        "ATP7B AND LANG:fre"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "42631261",
+      "doi": "10.14309/crj.0000000000002256",
+      "title": "A Novel Homozygous ATP7B Splice-Site Variant Causes Late-Onset Hepatic Wilson Disease.",
+      "journal": "ACG case reports journal",
       "year": 2026,
-      "abstract": "Unexplained liver disease in infants and children remains a significant diagnostic challenge as the spectrum of noninfectious pediatric liver disease expands. Timely, accurate etiologic assignment remains central to optimal care and resource allocation. Advances in next-generation sequencing, particularly whole-exome sequencing (WES), have transformed evaluation by enabling rapid identification of monogenic disorders that previously eluded standard algorithms. In this editorial, we synthesize recent evidence showing that comprehensive genetic testing substantially improves etiologic diagnosis in pediatric hepatology. WES markedly increases diagnostic yield in infants with cholestasis and in children with cryptogenic aminotransferase elevations, directly influencing management and outcomes. We compare yields across international reports from Asia, North America, and Europe, illustrating how WES and broad gene panels uncover heterogeneous genetic contributors to pediatric liver disease. We also address practical issues, including decreasing costs, faster turnaround times, and the importance of integrating conventional investigations with modern genomics. Finally, we emphasize that while WES is a powerful tool to \"decode\" unexplained disease and guide precision therapies, it must complement, not replace, careful clinical assessment and, in selected cases, liver biopsy. An integrated approach is essential for navigating heterogeneity, avoiding unnecessary procedures, and advancing personalized medicine in pediatric hepatology worldwide to improve outcomes and equity.",
+      "abstract": "Wilson disease (WD) is a rare disorder that may be missed because of atypical presentations. We present a 47-year-old asymptomatic man who was incidentally discovered to have hepatic steatosis and cirrhosis without features of the metabolic syndrome and with normal physical examination and liver function tests. Very low ceruloplasmin and high urine copper prompted evaluation for WD. He had no Kayser-Fleischer rings. Genetic testing revealed a novel homozygous splice-site ATP7B variant (NM_000053.2:c.1707+2dupT p.(?)), the first reported case of homozygosity for this mutation. This case highlights the importance of considering WD in patients with unexplained hepatic steatosis and cryptogenic cirrhosis.",
       "language": "en",
+      "relevance_score": 2.94,
+      "matched_aliases": [
+        "ATP7B AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "32618564",
+      "doi": "10.1684/abc.2020.1574",
+      "title": "[Acute hemolysis crisis revealed a Wilson disease].",
+      "journal": "Annales de biologie clinique",
+      "year": 2020,
+      "abstract": "Wilson disease is a rare inherited disorder of copper metabolism that affects liver and brain due to copper tissue accumulation. The mechanism involved is based on mutations of the ATP7B gene. Children have predominant hepatic manifestations while adult are more often diagnosed by neurological and psychiatric symptoms. However, others features are tubulopathy, articular disorders and hemolytic anemia. We report the diagnostic of Wilson disease in a 14 years old girl and her sibling after investigation of hemolytic anemia, hepatic insufficiency, and hypophosphatemia.",
+      "language": "fr",
+      "relevance_score": 2.86,
+      "matched_aliases": [
+        "ATP7B AND LANG:fre"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "28842499",
+      "doi": "10.1074/jbc.m117.807263",
+      "title": "Human copper transporter ATP7B (Wilson disease protein) forms stable dimers in vitro and in cells.",
+      "journal": "The Journal of biological chemistry",
+      "year": 2017,
+      "abstract": "ATP7B is a copper-transporting P1B-type ATPase (Cu-ATPase) with an essential role in human physiology. Mutations in ATP7B cause the potentially fatal Wilson disease, and changes in ATP7B expression are observed in several cancers. Despite its physiologic importance, the biochemical information about ATP7B remains limited because of a complex multidomain organization of the protein. By analogy with the better characterized prokaryotic Cu-ATPases, ATP7B is assumed to be a single-chain monomer. We show that in eukaryotic cells, human ATP7B forms dimers that can be purified following solubilization. Deletion of the four N-terminal metal-binding domains, characteristic for human ATP7B, does not disrupt dimerization, i.e. the dimer interface is formed by the domains that are conserved among Cu-ATPases. Unlike the full-length ATP7B, which is targeted to the trans-Golgi network, 1-4\u0394MBD-7B is targeted primarily to vesicles. This result and the analysis of differentially tagged ATP7B variants indicate that the dimeric structure is retained during ATP7B trafficking between the intracellular compartments. Purified dimeric species of 1-4\u0394MBD-7B were characterized by a negative stain electron microscopy in the presence of ADP/MgCl2 Single-particle analysis yielded a low-resolution 3D model that provides the first insight into an overall architecture of a human Cu-ATPase, positions of the main domains, and a dimer interface.",
+      "language": "en",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "ATP7B AND (\"Wilson disease\")"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "24720933",
+      "doi": "10.1016/j.gastrohep.2014.02.007",
+      "title": "[Complexity of the diagnosis of Wilson disease in clinical practice: our experience in 15 patients].",
+      "journal": "Gastroenterologia y hepatologia",
+      "year": 2014,
+      "abstract": "Background Wilson disease (WD) is an inherited disorder that causes copper (Cu) accumulation, leading to mainly liver, neurological and/or psychiatric manifestations. In the absence of some of the typical features, diagnosis of WD is difficult and is based on the combination of clinical, biochemical and genetic testing. The aim of this study was to illustrate the complexity of the approach to WD in daily clinical practice. Methods We retrospectively analyzed the medical records of patients with WD, including the clinical presentation, histological and biochemical findings, and follow up after treatment. We also carried out genetic testing, and the Leipzig diagnostic score was applied. Results We included 15 patients. Four were symptomatic, with liver (n=1), neurological (n=1), psychiatric (n=1) and mixed clinical manifestations (n=1), and 11 were presymptomatic, with elevated transaminases (n=8) and family study (n=3). We observed Kayser-Fleischer ring in 2 patients, both without neurologic symptoms. Ceruloplasmin \u2264 5 mg/dL was present in 73%, and 24-hour urinary Cu> 100 \u03bcg in 40%. Liver Cu was >250 \u03bcg/g.d.t. in 85% of the patients. The final diagnosis of WD was given by genetic testing (ATP7B gene mutations) in 5 patients with minimal disease features, including one symptomatic patient (psychiatric symptoms). We identified 5 previously reported mutations (p.M645R, p.R827W, p.H1069Q, p.P768L and p.G869R) and 3 unpublished mutations (p.L1313R, p.I1311T and p.A1179D); the most frequent mutation was p.M645R. After treatment, biochemical parameters (transaminases, urinary cooper) and symptoms improved, except in patients with neurological and psychiatric manifestations. Conclusions Our series illustrates the important role of genetic testing in the diagnosis of WD. The identification of the p.M645R mutation in most of our patients should be kept in mind in the molecular analysis of the ATP7B gene in our region.",
+      "language": "es",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "ATP7B AND LANG:spa"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "21419523",
+      "doi": "10.1016/j.gastrohep.2011.01.001",
+      "title": "[Advances in the molecular diagnosis of Wilson's disease].",
+      "journal": "Gastroenterologia y hepatologia",
+      "year": 2011,
+      "abstract": "Wilso\u0144s disease is an autosomal recessive disorder characterized by toxic copper accumulation in the liver and subsequently in the brain and other organs. Clinical diagnosis is based on the detection of low serum ceruloplasmin concentrations, increased urinary copper excretion, Kayser-Fleisher rings in the cornea, and/or high copper levels in hepatic tissue. Diagnosis can be difficult when the typical symptoms of the disease are absent, a situation that can lead to a lack of prophylactic therapy in these patients. Molecular study has improved the diagnosis of this disease, even in doubtful cases. The present article outlines the various techniques applied in the molecular diagnosis of Wilson's disease and the most commonly described mutations. Currently, direct sequencing of the ATP7B gene is the most widely used method to detect mutations. Molecular study and identification of ATP7B gene mutations allow diagnosis of individuals with Wilson's disease and their relatives, as well as the possibility of genetic counselling and prenatal and preimplantation genetic diagnosis.",
+      "language": "es",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "ATP7B AND LANG:spa"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "23781712",
+      "doi": null,
+      "title": "[Copper intoxication decreases lifespan and induces neurologic alterations in Drosophila melanogaster].",
+      "journal": "Investigacion clinica",
+      "year": 2013,
+      "abstract": "Wilson disease is a hereditary disorder caused by mutations of the ATP7B gene, which leads to intoxication with copper as a result of an unbalance of copper homeostasis. The clinical manifestations resulting from this intoxication are related to the affectation of liver and the encephalon in most cases. Several animal models are currently available for the study of the malady. However, in such models no neurological symptoms are observed, which limits their use for the study of pathogenic effects of this disease on the central nervous system. The aim of the present study was to evaluate if copper feeding could induce a disease state in Drosophila melanogaster to model Wilson disease. The effect of the feeding of copper at the doses of 31 microM and 47 microM on the survival was initially evaluated. Next, behavioral experiments were conducted to determine whether the motor performance was altered by the 47 microM concentration. The results suggest that copper treatment decreases the viability of the flies. In addition, the decrease of viability was associated to an increase and decrease of spontaneous motor activity at early and late stages of the intoxication, respectively. Finally, the role of the dopaminergic neurotransmission system on the observed motor alterations was evaluated. The dopamine precursor L-dopa increased motor activity. In contrast, D2 receptor antagonist, Fluphenazine, was able to block both the increase and decrease of motor activity scores induced by copper. These results suggest that Drosophila melanogaster could be used as a model organism for the study of possible interventions with potential neuroprotective effects in Wilson disease.",
+      "language": "es",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "ATP7B AND LANG:spa"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "21987877",
+      "doi": null,
+      "title": "[A primer on Wilson disease for the general practitioner].",
+      "journal": "Revue medicale suisse",
+      "year": 2011,
+      "abstract": "Wilson disease (WD) is an inherited disorder of hepatic copper excretion leading to toxic accumulation of copper in the liver as well as the brain, cornea, and other organs. The defect is due to mutations of the copper-transporting ATPase ATP7B. Clinical manifestations are highly variable and comprise acute liver failure, chronic hepatitis and cirrhosis as well as neurological or psychiatric symptoms. The Kayser-Fleischer corneal ring is pathognomonic but absent in about 50% of patients with hepatic manifestations alone. A high index of suspicion in clinically compatible situations is key, with a combination of laboratory tests allowing the diagnosis of WD. Treatment is based on the use of chelating agents, D-penicillamine or trientine. Liver transplantation should be considered for patients with acute liver failure or advanced cirrhosis.",
+      "language": "fr",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "ATP7B AND LANG:fre"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "43087730",
+      "doi": "10.3390/biomedicines14112475",
+      "title": "Localization of Pathogenic Variants in the Structure of the ATP7B Gene Defines Distinct Clinical Outcomes in Wilson's Disease.",
+      "journal": "Biomedicines",
+      "year": 2026,
+      "abstract": null,
+      "language": "en",
+      "relevance_score": 2.5,
+      "matched_aliases": [
+        "ATP7B AND (\"case report\" OR mutation OR variant)"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "19209540",
+      "doi": null,
+      "title": "[Wilson's disease in paediatric age: diagnosis and treatment. Recent advances].",
+      "journal": "Recenti progressi in medicina",
+      "year": 2008,
+      "abstract": "Wilson's disease is an autosomal-recessive disorder caused by mutation in the ATP7B gene, with resultant impairment of biliary excretion of copper. Subsequent copper accumulation, first in the liver but ultimately in the brain and other tissues, produces clinical manifestations that may include hepatic, neurological, psychiatric, ophthalmological, and other derangements. This article discusses the recent progress in diagnosis and treatment of this disease in paediatric age.",
+      "language": "it",
+      "relevance_score": 2.3,
+      "matched_aliases": [
+        "ATP7B AND LANG:ita"
+      ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "30924466",
+      "doi": null,
+      "title": "[Wilson disease: The look of medical staff, patients and family members].",
+      "journal": "Revista espanola de salud publica",
+      "year": 2019,
+      "abstract": "Objective Wilson disease (WD) is a rare congenital disease that causes hepatic, neurological or lenticular degeneration due to the accumulation of copper. Sometimes it is incapacitating with implications in the quality of life of those affected and their families. The objective of this work was to identify the needs of medical staff and the social and emotional needs of patients with WD and their families. Methods A qualitative research was developed in the Valencian Region during 2015-2016, five interviews with medical staff and two focus groups were made, one with family members and another with patients using a script divided into: diagnosis, treatment, health care and quality of life. The information was collected in audio/video and transcribed. An analysis of discourse (professional vs family/affected) determining needs was made. Results Medical staff need more knowledge about this pathology. Better educational training for them would facilitate the diagnosis. Families and patients need more information about the guidelines for the treatment's administration and foods that should be excluded from the diet. The correct administration of the treatment will allow those affected to improve their quality of life with a total or partial recovery of their symptoms.. Conclusions Peru has made significant progress in reducing chronic malnutrition in children, but it still represents a health problem due to high prevalence in the sierra and expansion to jungles districts in 2016. Policies and programs should continue and enhance to avoid the high burden of disease that generates malnutrition in the development of children.",
+      "language": "es",
       "relevance_score": 2.0,
       "matched_aliases": [
-        "ATP7B AND (mutation OR variant OR \"case report\" OR \"PFIC\" OR \"LPAC\")"
+        "ATP7B AND LANG:spa"
       ],
+      "mentions_variant": false,
+      "is_case_report": false,
+      "is_functional_study": false
+    },
+    {
+      "pmid": "20036408",
+      "doi": "10.1016/j.neurol.2009.10.008",
+      "title": "[A novel mutation in ATP7B gene associated with severe neurological impairment in Wilson's disease].",
+      "journal": "Revue neurologique",
+      "year": 2010,
+      "abstract": null,
+      "language": "fr",
+      "relevance_score": 2.0,
+      "matched_aliases": [
+        "ATP7B AND LANG:fre"
+      ],
+      "mentions_variant": false,
       "is_case_report": false,
       "is_functional_study": false
     }
-  ],
-  "alias_hash": "cb378e3e10e2f8f5"
+  ]
 }

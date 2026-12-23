@@ -11,9 +11,9 @@
   "uniProtkbId": "PLPL3_HUMAN",
   "entryAudit": {
     "firstPublicDate": "2003-07-03",
-    "lastAnnotationUpdateDate": "2026-01-28",
+    "lastAnnotationUpdateDate": "2026-11-04",
     "lastSequenceUpdateDate": "2002-03-01",
-    "entryVersion": 183,
+    "entryVersion": 186,
     "sequenceVersion": 2
   },
   "annotationScore": 5.0,
@@ -3261,7 +3261,7 @@
       "properties": [
         {
           "key": "NucleotideSequenceId",
-          "value": "NM_025225.2"
+          "value": "NM_025225.3"
         }
       ],
       "isoformId": "Q9NST1-1"
@@ -3292,7 +3292,7 @@
       "properties": [
         {
           "key": "Interactions",
-          "value": "8"
+          "value": "9"
         }
       ]
     },
@@ -3313,6 +3313,16 @@
         {
           "key": "Interactions",
           "value": "5"
+        }
+      ]
+    },
+    {
+      "database": "NDEx",
+      "id": "IQUERY-CP-PNPLA3",
+      "properties": [
+        {
+          "key": "Evidences",
+          "value": "1 NDEx IQuery Curated Pathway"
         }
       ]
     },
@@ -3474,7 +3484,7 @@
       "properties": [
         {
           "key": "antibodies",
-          "value": "241 antibodies from 31 providers"
+          "value": "256 antibodies from 33 providers"
         }
       ]
     },
@@ -3729,7 +3739,7 @@
     },
     {
       "database": "OMA",
-      "id": "VMSYVML",
+      "id": "AAGHCHL",
       "properties": [
         {
           "key": "Fingerprint",
@@ -3909,20 +3919,6 @@
     },
     {
       "database": "GO",
-      "id": "GO:0005737",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "C:cytoplasm"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IBA:GO_Central"
-        }
-      ]
-    },
-    {
-      "database": "GO",
       "id": "GO:0005789",
       "properties": [
         {
@@ -3995,6 +3991,27 @@
           "evidenceCode": "ECO:0000314",
           "source": "PubMed",
           "id": "22560221"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0004623",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:A2-type glycerophospholipase activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "15364929"
         }
       ]
     },
@@ -4117,27 +4134,6 @@
         {
           "key": "GoTerm",
           "value": "F:mono-olein transacylation activity"
-        },
-        {
-          "key": "GoEvidenceType",
-          "value": "IDA:UniProtKB"
-        }
-      ],
-      "evidences": [
-        {
-          "evidenceCode": "ECO:0000314",
-          "source": "PubMed",
-          "id": "15364929"
-        }
-      ]
-    },
-    {
-      "database": "GO",
-      "id": "GO:0004623",
-      "properties": [
-        {
-          "key": "GoTerm",
-          "value": "F:phospholipase A2 activity"
         },
         {
           "key": "GoEvidenceType",
