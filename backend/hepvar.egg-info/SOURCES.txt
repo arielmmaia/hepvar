@@ -1,9 +1,0 @@
-pyproject.toml
-hepvar.egg-info/PKG-INFO
-hepvar.egg-info/SOURCES.txt
-hepvar.egg-info/dependency_links.txt
-hepvar.egg-info/requires.txt
-hepvar.egg-info/top_level.txt
-tests/test_acmg.py
-tests/test_databases.py
-tests/test_variant.py

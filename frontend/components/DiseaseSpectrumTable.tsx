@@ -8,7 +8,7 @@ export function DiseaseSpectrumTable({ spectrum, gene }: { spectrum: DiseaseEnti
       <p className="text-[12px] text-muted italic serif-italic mb-2">
         Clinical entities caused by variants in <span className="font-mono not-italic text-ink2">{gene}</span> — phenotype + inheritance + residual protein activity.
       </p>
-      <table className="w-full text-[12px]">
+      <table className="w-full min-w-[560px] text-[12px] [&_td]:pr-3 [&_th]:pr-3">
         <thead>
           <tr className="text-muted text-[10px] uppercase tracking-[0.18em] border-b hairline font-mono">
             <th className="text-left py-2 pl-1">Condition</th>

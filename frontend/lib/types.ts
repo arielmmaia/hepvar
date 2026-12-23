@@ -1,4 +1,4 @@
-// TypeScript mirror of backend/shared/schemas.py (manually kept in sync — small surface).
+// TypeScript mirror of shared/schemas.py, kept in sync by hand.
 
 export type ACMGLabel = "Pathogenic" | "Likely Pathogenic" | "VUS" | "Likely Benign" | "Benign";
 export type EvidenceStatus = "pending" | "running" | "ok" | "partial" | "missing" | "error";
@@ -60,12 +60,16 @@ export interface VEPAnnotation {
   consequence?: string | null;
   impact?: string | null;
   rs_id?: string | null;
-  clinvar_id?: string | null;
   uniprot_accession?: string | null;
   sift?: { score?: number | null; prediction?: string | null } | null;
   polyphen?: { score?: number | null; prediction?: string | null } | null;
   cadd?: number | null;
-  aa_change?: { ref: string; alt: string; position: number; ref1letter: string; alt1letter: string } | null;
+  alphamissense?: number | null;
+  alphamissense_class?: string | null;
+  spliceai?: { max_delta: number } | null;
+  exon?: string | null;
+  intron?: string | null;
+  aa_change?: { ref: string; alt: string | null; position: number; ref1letter: string; alt1letter: string | null } | null;
   aa_substitution?: AASubstitution | null;
   transcripts?: TranscriptConsequence[];
   gene_strand?: number | null;
@@ -75,14 +79,28 @@ export interface VEPAnnotation {
   coding_alt?: string | null;
 }
 
+export interface PopulationCount {
+  id: string;
+  ac: number;
+  an: number;
+  af: number;
+}
+
 export interface GnomadFreq {
+  found?: boolean;
+  ac?: number | null;
+  an?: number | null;
   af_global?: number | null;
-  af_populations?: Record<string, number>;
+  populations?: PopulationCount[];
   homozygote_count?: number | null;
-  hemizygote_count?: number | null;
-  flags?: string[];
-  has_amr?: boolean;
   notes?: string | null;
+}
+
+export interface ClinVarNeighbour {
+  accession?: string | null;
+  hgvs_p?: string | null;
+  clinical_significance?: string | null;
+  star_rating?: number | null;
 }
 
 export interface ClinVarRecord {
@@ -92,6 +110,7 @@ export interface ClinVarRecord {
   conditions?: string[];
   last_evaluated?: string | null;
   accession?: string | null;
+  same_residue?: ClinVarNeighbour[];
 }
 
 export interface LiteratureHit {
@@ -103,7 +122,7 @@ export interface LiteratureHit {
   abstract?: string | null;
   language: string;
   relevance_score: number;
-  matched_aliases?: string[];
+  mentions_variant?: boolean;
   is_case_report?: boolean;
   is_functional_study?: boolean;
 }
@@ -114,15 +133,12 @@ export interface StructuralAnalysis {
   af_mean_plddt?: number | null;
   variant_residue_plddt?: number | null;
   variant_residue_plddt_band?: string | null;
-  variant_pdb_url?: string | null;
-  variant_method?: "esmfold" | "alphafold" | "none";
-  rmsd_angstrom?: number | null;
   alphamissense_score?: number | null;
   alphamissense_class?: string | null;
-  ddg_kcal_mol?: number | null;
   domain_at_position?: string | null;
-  in_active_site?: boolean;
-  solvent_accessibility?: number | null;
+  functional_site?: string | null;
+  functional_site_source?: string | null;
+  numbering_mismatch?: boolean;
 }
 
 export interface SequenceAnnotation {
@@ -130,25 +146,6 @@ export interface SequenceAnnotation {
   relative: number;
   kind: "variant" | "active_site" | "binding_site" | "domain_start" | "domain_end" | "motif" | "modified" | string;
   label?: string | null;
-}
-
-export interface OrthologResidue {
-  species: string;
-  common_name?: string | null;
-  residue?: string | null;
-  is_gap?: boolean;
-  matches_human?: boolean;
-  perc_id?: number | null;
-}
-
-export interface ConservationPanel {
-  gene_symbol?: string | null;
-  variant_position?: number | null;
-  human_residue?: string | null;
-  n_orthologs?: number;
-  n_match?: number;
-  pct_conserved_at_position?: number | null;
-  species?: OrthologResidue[];
 }
 
 export interface SequenceContext {
@@ -182,9 +179,8 @@ export interface AlphaGenomeModality {
 
 export interface AlphaGenomePrediction {
   splice_delta?: number | null;
-  expression_log2fc?: number | null;
+  expression_delta?: number | null;
   chromatin_accessibility_delta?: number | null;
-  tf_binding_delta?: number | null;
   liver_tracks_used?: string[];
   flags?: string[];
   modalities?: AlphaGenomeModality[];
@@ -204,7 +200,6 @@ export interface LiverContext {
   in_panel?: boolean;
   panel_entry?: Record<string, unknown> | null;
   gtex_liver_tpm?: number | null;
-  hpa_liver_expression?: string | null;
   reactome_pathways?: string[];
   kegg_pathways?: string[];
   disease_spectrum?: DiseaseEntity[];
@@ -213,7 +208,8 @@ export interface LiverContext {
 export interface ACMGCriterion {
   code: string;
   weight: number;
-  applied: boolean;
+  applied: boolean; // false: worth checking by hand, but not counted
+  strength?: string | null;
   rationale?: string | null;
 }
 
@@ -222,7 +218,13 @@ export interface ACMGResult {
   score: number;
   posterior?: number | null;
   confidence?: "High" | "Medium" | "Low";
+  confidence_reason?: string | null;
   criteria: ACMGCriterion[];
+  not_assessed?: { code: string; reason: string }[];
+  points_to_next?: string | null;
+  clinvar_agreement?: "agrees" | "disagrees" | "no_assertion";
+  clinvar_message?: string | null;
+  notes?: string[];
 }
 
 export interface LiftoverInfo {
@@ -247,7 +249,6 @@ export interface EvidencePacket {
   alphagenome?: AlphaGenomePrediction | null;
   structure?: StructuralAnalysis | null;
   sequence_context?: SequenceContext | null;
-  conservation?: ConservationPanel | null;
   liver_context?: LiverContext | null;
   acmg?: ACMGResult | null;
   sources?: { name: string; status: EvidenceStatus; confidence?: string; elapsed_ms?: number; error?: string }[];
@@ -266,16 +267,14 @@ export interface Report {
   variant: VariantInput;
   evidence: EvidencePacket;
   synthesis?: SynthesisSection | null;
+  synthesis_error?: string | null;
   raw_synthesis_markdown?: string | null;
   thinking_log?: string | null;
 }
 
 export type StreamEvent =
-  | { type: "step"; name: string; status: EvidenceStatus; data?: any; elapsed_ms?: number }
+  | { type: "step"; name: string; status: EvidenceStatus; data?: any; error?: string; elapsed_ms?: number }
   | { type: "reasoning_delta"; text: string }
   | { type: "thinking_delta"; text: string }
-  | { type: "synthesis_section"; section: string; text: string }
   | { type: "done"; data: Report }
   | { type: "error"; text: string };
-
-export type ChatEvent = { type: "chat_delta"; text: string } | { type: "chat_done" };

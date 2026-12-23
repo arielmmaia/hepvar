@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "HepVar — Hepatology Variant Intelligence",
-  description: "Clinician-facing rare-variant interpretation for liver disease, powered by Opus 4.7.",
+  description: "Collects, scores and explains public evidence on variants in liver genes.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

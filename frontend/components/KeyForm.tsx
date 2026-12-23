@@ -1,13 +1,14 @@
 "use client";
 import { useState } from "react";
 import clsx from "clsx";
-import { saveKey, type Provider, type ProviderStatus } from "@/lib/setup";
+import { saveKey, validateExistingKey, type Provider, type ProviderStatus } from "@/lib/setup";
 
 interface Meta {
   label: string;
   helpUrl: string;
   helpName: string;
   placeholder: string;
+  why: string;
 }
 
 const PROVIDER_META: Record<Provider, Meta> = {
@@ -15,19 +16,22 @@ const PROVIDER_META: Record<Provider, Meta> = {
     label: "Anthropic API key",
     helpUrl: "https://console.anthropic.com",
     helpName: "Anthropic Console → Settings → API Keys",
-    placeholder: "sk-ant-api03-…",
+    placeholder: "sk-ant-…",
+    why: "Needed for the written explanation and the chat. Paid by use.",
   },
   ncbi: {
     label: "NCBI API key",
     helpUrl: "https://account.ncbi.nlm.nih.gov",
     helpName: "NCBI Account Settings → API Key Management",
-    placeholder: "long alphanumeric (no prefix)",
+    placeholder: "letters and digits",
+    why: "Optional and free. Makes PubMed and ClinVar lookups faster.",
   },
   alphagenome: {
     label: "AlphaGenome API key",
-    helpUrl: "https://aistudio.google.com/app/apikey",
-    helpName: "Google AI Studio → API key (+ AlphaGenome research access)",
+    helpUrl: "https://alphagenome.google/api",
+    helpName: "AlphaGenome → Get API key",
     placeholder: "AIza…",
+    why: "Optional, free for non-commercial research. Adds gene-regulation predictions that are shown but not counted.",
   },
 };
 
@@ -45,6 +49,23 @@ export function KeyForm({
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [reveal, setReveal] = useState(false);
+  const [works, setWorks] = useState(false);
+  const [replacing, setReplacing] = useState(false);
+
+  async function retest() {
+    setBusy(true);
+    setErr(null);
+    setWorks(false);
+    try {
+      const res = await validateExistingKey(provider);
+      if (res.ok) setWorks(true);
+      else setErr(res.error || "The key did not work.");
+    } catch (ex: any) {
+      setErr(ex.message);
+    } finally {
+      setBusy(false);
+    }
+  }
 
   async function submit(e?: React.FormEvent) {
     e?.preventDefault();
@@ -54,13 +75,15 @@ export function KeyForm({
     try {
       const res = await saveKey(provider, value.trim());
       if (!res.ok) {
-        setErr(res.error || "validation failed");
+        setErr(res.error || "The key did not work.");
       } else {
         setValue("");
+        setReplacing(false);
+        setWorks(true);
         onChange();
       }
     } catch (ex: any) {
-      setErr(ex?.message || "request failed");
+      setErr(ex.message);
     } finally {
       setBusy(false);
     }
@@ -89,12 +112,12 @@ export function KeyForm({
         </a>
       </div>
 
-      {ok ? (
-        <p className="text-[12px] text-muted italic serif-italic">
-          configured & validated.{" "}
-          <button onClick={() => onChange()} className="underline hover:text-oxblood">
-            re-test
-          </button>
+      <p className="text-[13px] text-ink2 mb-2">{meta.why}</p>
+      {ok && !replacing ? (
+        <p className="text-[13px] text-muted">
+          {works ? "The key works. " : "A key is saved. "}
+          <button onClick={retest} disabled={busy} className="underline hover:text-oxblood">{busy ? "Testing…" : "Test it"}</button>{" "}
+          <button onClick={() => setReplacing(true)} className="underline hover:text-oxblood">Replace it</button>
         </p>
       ) : (
         <form onSubmit={submit} className="flex gap-2 items-stretch mt-1">
@@ -103,6 +126,7 @@ export function KeyForm({
             value={value}
             onChange={(e) => setValue(e.target.value)}
             placeholder={meta.placeholder}
+            aria-label={meta.label}
             disabled={busy}
             autoComplete="off"
             spellCheck={false}
@@ -114,14 +138,14 @@ export function KeyForm({
             disabled={busy}
             className="rounded-lg border hairline bg-surface px-2 text-[11px] text-muted hover:text-oxblood transition"
           >
-            {reveal ? "hide" : "show"}
+            {reveal ? "Hide" : "Show"}
           </button>
           <button
             type="submit"
             disabled={busy || !value.trim()}
             className="rounded-lg bg-oxblood text-surface px-4 text-[13px] disabled:opacity-50 transition"
           >
-            {busy ? "…" : "validate"}
+            {busy ? "Testing…" : "Save"}
           </button>
         </form>
       )}

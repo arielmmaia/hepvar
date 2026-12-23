@@ -1,6 +1,7 @@
-// Audience-mode storage, hooks, and translate-endpoint client.
+// Who the report is written for: the choice, and the rewritten texts.
 
 import { useEffect, useState, useCallback } from "react";
+import { streamText } from "./api";
 
 export type AudienceMode = "technical" | "clinician" | "patient";
 const KEY = "hepvar.audience";
@@ -36,76 +37,10 @@ export function useAudience(): [AudienceMode, (m: AudienceMode) => void] {
   return [mode, update];
 }
 
-// ----- translate endpoint client -----
+// Finished rewrites of this browser tab, so that switching back is instant.
+const finished = new Map<string, string>();
 
-const API_BASE =
-  (typeof window !== "undefined" && (window as any).__HEPVAR_API__) ||
-  process.env.NEXT_PUBLIC_API_BASE ||
-  "http://localhost:8000";
-
-export interface TranslateRequest {
-  target: "synthesis" | "card";
-  mode: "clinician" | "patient";
-  card?: string;
-}
-
-export async function streamTranslate(
-  jobId: string,
-  req: TranslateRequest,
-  onDelta: (text: string) => void,
-  onDone: () => void,
-): Promise<void> {
-  const r = await fetch(`${API_BASE}/api/jobs/${jobId}/translate`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(req),
-  });
-  if (!r.ok || !r.body) {
-    onDone();
-    return;
-  }
-  const reader = r.body.getReader();
-  const dec = new TextDecoder();
-  let buf = "";
-  const eventSep = /\r?\n\r?\n/;
-  while (true) {
-    const { value, done } = await reader.read();
-    if (done) break;
-    buf += dec.decode(value, { stream: true });
-    const parts = buf.split(eventSep);
-    buf = parts.pop() ?? "";
-    for (const part of parts) {
-      const dataLine = part.split(/\r?\n/).find((l) => l.startsWith("data:"));
-      if (!dataLine) continue;
-      const json = dataLine.slice(5).trim();
-      if (!json) continue;
-      try {
-        const ev = JSON.parse(json);
-        if (ev.type === "text_delta") onDelta(ev.text);
-        else if (ev.type === "text_done") {
-          onDone();
-          return;
-        }
-      } catch {
-        /* ignore */
-      }
-    }
-  }
-  onDone();
-}
-
-// In-tab cache so re-renders don't re-fetch the same translation.
-const _memCache = new Map<string, string>();
-
-function _key(jobId: string, target: string, mode: string, card?: string) {
-  return `${jobId}:${target}:${mode}:${card ?? ""}`;
-}
-
-/**
- * useTranslated — hook that lazily fetches a translation when (jobId, target, mode, card)
- * indicates a non-technical mode. Returns {text, loading, error}. Returns text="" for
- * technical mode (caller falls back to the original technical content).
- */
+/** The text rewritten for `mode`, or "" in technical mode, where the original is shown. */
 export function useTranslated(
   jobId: string | null,
   target: "synthesis" | "card",
@@ -113,45 +48,34 @@ export function useTranslated(
   card?: string,
   enabled: boolean = true,
 ): { text: string; loading: boolean; error: string | null } {
-  const [text, setText] = useState<string>("");
+  const [text, setText] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    setText("");
+    const key = `${jobId}:${target}:${mode}:${card ?? ""}`;
+    const active = enabled && !!jobId && mode !== "technical";
+    const known = active ? finished.get(key) ?? "" : "";
+    setText(known);
     setError(null);
-    if (!enabled || !jobId || mode === "technical") {
-      setLoading(false);
-      return;
-    }
-    const cacheKey = _key(jobId, target, mode, card);
-    const cached = _memCache.get(cacheKey);
-    if (cached) {
-      setText(cached);
-      setLoading(false);
-      return;
-    }
+    setLoading(active && !known);
+    if (!active || known) return;
+
     let cancelled = false;
-    setLoading(true);
-    let buf = "";
-    streamTranslate(
-      jobId,
-      { target, mode: mode as "clinician" | "patient", card },
-      (delta) => {
+    let buffer = "";
+    streamText(`/api/jobs/${jobId}/translate`, { target, mode, card }, (delta) => {
+      buffer += delta;
+      if (!cancelled) setText(buffer);
+    })
+      .then(() => {
+        finished.set(key, buffer);
+        if (!cancelled) setLoading(false);
+      })
+      .catch((e: Error) => {
         if (cancelled) return;
-        buf += delta;
-        setText(buf);
-      },
-      () => {
-        if (cancelled) return;
-        _memCache.set(cacheKey, buf);
+        setError(e.message);
         setLoading(false);
-      },
-    ).catch((e: any) => {
-      if (cancelled) return;
-      setError(e?.message || "translate failed");
-      setLoading(false);
-    });
+      });
     return () => {
       cancelled = true;
     };

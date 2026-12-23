@@ -1,9 +1,13 @@
 "use client";
+import { useState } from "react";
 import clsx from "clsx";
 import type { TranscriptConsequence } from "@/lib/types";
 
 export function TranscriptTable({ transcripts }: { transcripts: TranscriptConsequence[] }) {
+  const [all, setAll] = useState(false);
   if (!transcripts || transcripts.length === 0) return null;
+  const main = transcripts.filter((t) => t.canonical || t.mane_select);
+  const rows = all || main.length === 0 ? transcripts : main;
   return (
     <div className="-mx-1 overflow-x-auto">
       <table className="w-full text-[12px] font-mono">
@@ -17,7 +21,7 @@ export function TranscriptTable({ transcripts }: { transcripts: TranscriptConseq
           </tr>
         </thead>
         <tbody>
-          {transcripts.map((t, i) => (
+          {rows.map((t, i) => (
             <tr key={i} className="border-b hairline/40 hover:bg-bg/40 transition">
               <td className="py-2 pl-1 align-top">
                 <div className="flex items-center gap-1.5">
@@ -46,6 +50,11 @@ export function TranscriptTable({ transcripts }: { transcripts: TranscriptConseq
           ))}
         </tbody>
       </table>
+      {main.length > 0 && transcripts.length > main.length && (
+        <button onClick={() => setAll(!all)} className="mt-3 pl-1 text-[13px] text-oxblood hover:underline">
+          {all ? "Show the main transcript only" : `Show all ${transcripts.length} transcripts`}
+        </button>
+      )}
     </div>
   );
 }

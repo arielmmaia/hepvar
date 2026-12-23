@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export function StructureViewer({ pdbUrl, position, refAa, altAa }: {
   pdbUrl: string | null | undefined;
@@ -8,16 +8,20 @@ export function StructureViewer({ pdbUrl, position, refAa, altAa }: {
   altAa?: string | null;
 }) {
   const ref = useRef<HTMLDivElement>(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     if (!pdbUrl || !ref.current) return;
     let viewer: any = null;
     let cancelled = false;
+    setFailed(false);
 
     (async () => {
       const mod: any = await import("3dmol/build/3Dmol.js");
       const $3Dmol = mod.default ?? mod;
-      const data = await fetch(pdbUrl).then((r) => r.text());
+      const response = await fetch(pdbUrl);
+      if (!response.ok) throw new Error(`AlphaFold DB returned ${response.status}`);
+      const data = await response.text();
       if (cancelled || !ref.current) return;
       viewer = $3Dmol.createViewer(ref.current, {
         backgroundColor: "0xfbf9f4",
@@ -35,7 +39,7 @@ export function StructureViewer({ pdbUrl, position, refAa, altAa }: {
         viewer.zoomTo();
       }
       viewer.render();
-    })();
+    })().catch(() => { if (!cancelled) setFailed(true); });
 
     return () => {
       cancelled = true;
@@ -43,10 +47,10 @@ export function StructureViewer({ pdbUrl, position, refAa, altAa }: {
     };
   }, [pdbUrl, position, refAa, altAa]);
 
-  if (!pdbUrl) {
+  if (!pdbUrl || failed) {
     return (
       <div className="h-[280px] rounded-xl border-2 border-dashed hairline flex items-center justify-center text-muted text-sm italic serif-italic">
-        no AlphaFold reference structure
+        {failed ? "The AlphaFold structure could not be loaded." : "AlphaFold has no structure for this protein."}
       </div>
     );
   }
@@ -54,8 +58,8 @@ export function StructureViewer({ pdbUrl, position, refAa, altAa }: {
   return (
     <div className="relative h-[320px] rounded-xl border hairline overflow-hidden bg-bg">
       <div ref={ref} className="absolute inset-0" />
-      <div className="absolute bottom-2 right-2 font-mono text-[10px] text-muted uppercase tracking-[0.2em]">
-        AlphaFold-EBI · 3Dmol.js
+      <div className="absolute bottom-2 right-2 font-mono text-[10px] text-muted ">
+        AlphaFold prediction, normal protein
       </div>
     </div>
   );

@@ -4,12 +4,10 @@ import { StatusDot } from "./StatusDot";
 import type { EvidenceStatus } from "@/lib/types";
 
 export function EvidenceCard({
-  title, eyebrow, status, elapsedMs, children, accent,
+  title, status, children, accent,
 }: {
   title: string;
-  eyebrow: string;
   status: EvidenceStatus;
-  elapsedMs?: number;
   children?: React.ReactNode;
   accent?: "oxblood" | "teal" | "amber" | "leaf";
 }) {
@@ -29,16 +27,10 @@ export function EvidenceCard({
         "before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] " + accentClass
       }
     >
-      <div className="flex items-baseline justify-between mb-3">
-        <div className="flex items-center gap-2">
-          <StatusDot status={status} />
-          <span className="text-[11px] uppercase tracking-[0.2em] text-muted font-mono">{eyebrow}</span>
-        </div>
-        {elapsedMs !== undefined && (
-          <span className="text-[10px] text-muted font-mono">{elapsedMs}ms</span>
-        )}
-      </div>
-      <h3 className="font-display text-[19px] text-ink leading-snug mb-2">{title}</h3>
+      <h2 className="flex items-center gap-2.5 font-display text-[19px] text-ink leading-snug mb-3">
+        <StatusDot status={status} />
+        {title}
+      </h2>
       <div className="text-[14px] text-ink2 leading-relaxed">{children}</div>
     </motion.div>
   );
